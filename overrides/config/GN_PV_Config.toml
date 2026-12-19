@@ -1,0 +1,13 @@
+
+[Plushes]
+	#Turns on or off plush lootboxes dropping plushes. Default on/true
+	"Loot Box Activation" = true
+
+[Mora]
+	#Turns on or off mobs dropping mora. Default true/on
+	"Mora Dropped By Mobs" = true
+
+[Flowers]
+	#Turning on and off the damage produced by mist/flaming flowers. Default on/true
+	"Plant Effect DMG" = true
+

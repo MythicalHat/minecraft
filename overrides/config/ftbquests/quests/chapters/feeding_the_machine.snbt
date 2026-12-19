@@ -1,0 +1,2366 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "feeding_the_machine"
+	group: "18F0ED1F9A002C08"
+	icon: "gtceu:wetware_processor_mainframe"
+	id: "15E8BBD0CD310663"
+	order_index: 6
+	quest_links: [
+		{
+			id: "688ACEE0FD0E5FED"
+			linked_quest: "115B96B2092D671E"
+			shape: "gear"
+			size: 1.5d
+			x: -3.0d
+			y: -1.75d
+		}
+		{
+			id: "357D42CDD60D4A44"
+			linked_quest: "4FABACAB7C4A74AC"
+			shape: "hexagon"
+			x: -3.0d
+			y: 0.25d
+		}
+		{
+			id: "24661D5DD2B4EE0E"
+			linked_quest: "5ECF0A787D861C89"
+			shape: "hexagon"
+			x: -5.0d
+			y: 0.25d
+		}
+		{
+			id: "3F02009E39E9934C"
+			linked_quest: "1289F9FE461BFE01"
+			shape: "hexagon"
+			x: -5.0d
+			y: 2.25d
+		}
+		{
+			id: "7602F121648F676B"
+			linked_quest: "67663B49B80849C1"
+			shape: "hexagon"
+			x: -5.0d
+			y: 4.25d
+		}
+		{
+			id: "7D8282F098F3A0F6"
+			linked_quest: "01E542E1C9DAF5B4"
+			shape: "gear"
+			size: 2.0d
+			x: -5.0d
+			y: 11.75d
+		}
+		{
+			id: "51714F7845582B70"
+			linked_quest: "38791476E970C57D"
+			shape: "hexagon"
+			x: -3.0d
+			y: -9.0d
+		}
+		{
+			id: "08ED407C598A9039"
+			linked_quest: "2A6E9E7C80754936"
+			x: -7.5d
+			y: -6.5d
+		}
+		{
+			id: "2F00B9AF68AA27B9"
+			linked_quest: "49E9A178F6A52A62"
+			shape: "hexagon"
+			size: 2.0d
+			x: -5.0d
+			y: -1.75d
+		}
+		{
+			id: "68CD20CF674D7CC0"
+			linked_quest: "7E51D15F38C3B356"
+			x: -1.5d
+			y: -7.75d
+		}
+		{
+			id: "3E8AD2962C885A40"
+			linked_quest: "64C33333ECCAABC7"
+			shape: "hexagon"
+			x: -3.0d
+			y: -5.75d
+		}
+		{
+			id: "207E26A342B05F89"
+			linked_quest: "26CA20E74A62FA6E"
+			shape: "hexagon"
+			x: -3.0d
+			y: -3.75d
+		}
+		{
+			id: "37E71BAD3A4303A6"
+			linked_quest: "3C3B5875FCD6B5B7"
+			shape: "hexagon"
+			x: -3.0d
+			y: -7.75d
+		}
+		{
+			id: "746F746973A97FE6"
+			linked_quest: "7A65459E4DFAAC2D"
+			shape: "hexagon"
+			size: 1.5d
+			x: 2.0d
+			y: -7.0d
+		}
+		{
+			id: "03BAC1C5A779EFAE"
+			linked_quest: "425D1C34A82B054D"
+			shape: "hexagon"
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			id: "4CF75DD71CC7BF7C"
+			linked_quest: "7DB174443D7FAFA0"
+			shape: "hexagon"
+			x: -4.5d
+			y: -3.75d
+		}
+		{
+			id: "72AB40B2D5F508E6"
+			linked_quest: "61301FBD825F8280"
+			shape: "hexagon"
+			x: 0.0d
+			y: 7.25d
+		}
+		{
+			id: "2C75892426FCF3CF"
+			linked_quest: "5FE96C30454A0374"
+			shape: "hexagon"
+			size: 1.5d
+			x: 0.75d
+			y: 3.5d
+		}
+		{
+			id: "0235B280EA62E904"
+			linked_quest: "2D47BFA44BDB5E6A"
+			shape: "hexagon"
+			size: 1.5d
+			x: 2.0d
+			y: 9.25d
+		}
+		{
+			id: "6769FF4B998F524C"
+			linked_quest: "6BF4A76C5B84EEE9"
+			shape: "hexagon"
+			x: 4.0d
+			y: 7.25d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["79EFCD8E01384C0C"]
+			description: [
+				"Organic processes require a different kind of sterilization."
+				""
+				"Like with the Cleanroom you'll need to make some filter casings, but this time you're keeping out microbes instead of particles. You'll need &3Fusion MK II&r to get the &6Tritanium&r for them."
+				""
+				"Unfortunately, these filters can't be used on a Cleanroom you can enter - you would contaminate it immediately. They're used in the Sculk Vat instead."
+				""
+				"To run Sterile Cleanroom recipes inside regular multiblocks, you'll need a &6Sterile Cleaning Maintenance Hatch&r."
+				""
+				"&cNote: Sterile Cleaning Hatches do not allow for regular Cleanroom recipes, and putting a multiblock machine with one in a regular Cleanroom will not change that.&r"
+			]
+			id: "04EABD3D2C72D2C5"
+			rewards: [{
+				id: "75F9C602EE54F24E"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2E25B07192462553"
+					item: "gtceu:sterilizing_filter_casing"
+					type: "item"
+				}
+				{
+					id: "5A9B41BE40B77111"
+					item: "gtmutils:sterile_cleaning_maintenance_hatch"
+					type: "item"
+				}
+			]
+			title: "&2A Different Type of Clean"
+			x: 3.75d
+			y: -0.25d
+		}
+		{
+			dependencies: ["12E06D4D898F3E58"]
+			description: [
+				"&6Bacterial Sludge&r will be used in the Wetware processes. It can also replace &6Europium&r when regrowing &6crystal chips&r."
+				""
+				"Combining &6Biomass&r with &6Bacteria&r will grant you Bacterial Sludge."
+				""
+				"You will also get a bit back from growing &6Stem Cells&r later."
+			]
+			icon: "gtceu:bacterial_sludge_bucket"
+			id: "1AC91A3E05215569"
+			rewards: [{
+				id: "56DD546737A03A44"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "1DDC0F9C01889F1E"
+					item: "gtceu:bacterial_sludge_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2B3866629D62E0F1"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2Bacterial Sludge"
+			x: 1.25d
+			y: 1.25d
+		}
+		{
+			dependencies: ["1AC91A3E05215569"]
+			description: [
+				"Use &6Uranium-238&r (or more efficiently, &6Uranium-235&r) to enrich &6Bacterial Sludge&r, and distill it to &6Mutagen&r. You can also use &6Naquadria&r to double your &6Enriched Bacterial Sludge&r yield."
+				""
+				"Mutagen is used in &6Sterilized Growth Medium&r production."
+			]
+			icon: "gtceu:mutagen_bucket"
+			id: "35D128D56DAFDFAA"
+			rewards: [{
+				id: "319936E497A27220"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "43383D2F3008596B"
+					item: "gtceu:mutagen_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7926B6762D5A1A26"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2Mutagen"
+			x: 0.25d
+			y: 1.25d
+		}
+		{
+			dependencies: ["35D128D56DAFDFAA"]
+			description: [
+				"&9Sterilized Growth Medium&r is needed for &6Wetware Circuits&r."
+				""
+				"You'll need to mix &6Mincemeat&r, &2Calcium, Salt, Agar, and Mutagen&r in a mixer to make &9Raw Growth Medium&r, then use a &3Fluid Heater&r to sterilize it. &2This is a significantly more involved process than before.&r"
+				""
+				"Mincemeat comes from pulverizing any kind of animal meat. A &aFisher&r might be useful for this endeavor - especially &bThermal's&r &6Aquatic Entangler&r which can operate passively, produces only &6Fishes&r, and &eaccepts augments&r."
+				""
+				"Alternatively, you might be able to purify &6Rotten Flesh&r and get useful products out of it."
+				""
+				"&2Agar is produced from Mincemeat through multiple steps."
+			]
+			icon: "gtceu:sterilized_growth_medium_bucket"
+			id: "2F6EC962007FA9FB"
+			rewards: [{
+				id: "570C87C6AB20D17E"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "25516F711598DF6D"
+					item: "gtceu:sterilized_growth_medium_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5B9EC715FC008008"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "&2Sterilized Growth Medium"
+			x: -0.75d
+			y: 1.25d
+		}
+		{
+			dependencies: ["0F6B344C265D1FBB"]
+			description: [
+				"The most advanced substrate available, prepared for bleeding-edge bioengineering technology."
+				""
+				"&6Wetware Circuit Boards&r are the basis of &6Neuro Processing Units&r."
+			]
+			icon: "gtceu:wetware_printed_circuit_board"
+			id: "4AC51394FB5152E5"
+			rewards: [{
+				id: "3155328DEAA5495A"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "579DADB2CAAA15FF"
+					item: "gtceu:wetware_circuit_board"
+					type: "item"
+				}
+				{
+					id: "15980E7D9EAF8DA8"
+					item: "gtceu:wetware_printed_circuit_board"
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"2F6EC962007FA9FB"
+				"039F70814051413E"
+				"7D4B29BA4D8CB153"
+			]
+			description: ["Each craft in an &dLuV &3Chemical Reactor&r takes five minutes, so it's probably a good idea to have a machine passively running this recipe. At least you're guaranteed &264 from a craft."]
+			id: "0F6B344C265D1FBB"
+			rewards: [{
+				id: "2197DF9CB672D42E"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "Just ignore the protesters outside your base."
+			tasks: [{
+				id: "360EB81FFBAF3EFD"
+				item: "gtceu:stem_cells"
+				type: "item"
+			}]
+			x: -1.75d
+			y: 2.5d
+		}
+		{
+			dependencies: ["49B872B193268554"]
+			description: [
+				"\"&6Dragon Eggs&r?\" You might ask. Yep."
+				""
+				"The next circuit theme, Wetware, will require a lot of them."
+				""
+				"&6Tier Six Microminers&r are the first option to get some eggs (enough for this quest, as it happens). Later on, you'll also get a much better mission for them using a &6Tier Eight Microminer&r."
+			]
+			id: "039F70814051413E"
+			rewards: [{
+				id: "520DF324FC7B83F9"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				count: 32L
+				id: "6E850ABED9B35D45"
+				item: "minecraft:dragon_egg"
+				type: "item"
+			}]
+			title: "Breaking Some Eggs"
+			x: -1.75d
+			y: 0.25d
+		}
+		{
+			dependencies: [
+				"1CC092A2F2CD4589"
+				"7D4B29BA4D8CB153"
+				"37DC6C37EA24BF4D"
+			]
+			description: [
+				"&6Bathyal Energy Cores&r are your first proper &6Energy Cores&r."
+				""
+				"Just like all future energy cores, they will need to be filled with sculk and then charged."
+				""
+				"Charging can be done in &3Auto Chargers&r from &bGregTech Modern Utilities&r, which function identically to normal &bGregTech&r &3Turbo Chargers&r but with the capability to output charged items."
+			]
+			id: "7C89BC235C988689"
+			rewards: [{
+				count: 2
+				id: "7E797523F3F19768"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "712064FEEFCC29AA"
+				item: "kubejs:bathyal_energy_core"
+				type: "item"
+			}]
+			title: "&9Bathyal Energy Core"
+			x: 5.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5FE96C30454A0374"]
+			description: ["&6Warden Hearts&r are needed in making &6Cryococcus&r."]
+			id: "7FAB6FD0A054443E"
+			rewards: [{
+				id: "2AA894050D239DEE"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "It continues to beat, even after removal from its host."
+			tasks: [{
+				id: "7615C990816E6132"
+				item: "kubejs:warden_heart"
+				type: "item"
+			}]
+			title: "&9Warden Hearts"
+			x: 2.25d
+			y: 4.25d
+		}
+		{
+			dependencies: ["7C89BC235C988689"]
+			description: ["The multiblock uses &6Energy Cores&r to release extremely large amounts of energy at once to craft things."]
+			icon: "gtceu:discharger"
+			id: "713FAECEE5046121"
+			rewards: [{
+				id: "1334EFA413965845"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "What good is a battery if you don't use it?"
+			tasks: [
+				{
+					id: "3C9333ECA3F6B5F9"
+					item: "gtceu:discharger"
+					type: "item"
+				}
+				{
+					count: 85L
+					id: "3591B233996BC2B6"
+					item: "monilabs:cryolobus_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 48L
+					id: "73CD482971E80137"
+					item: "gtceu:laminated_glass"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "10132D5DCDBACC11"
+					item: "gtceu:nonconducting_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1BE6E450ED926496"
+					item: "gtceu:electrolytic_cell"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1E168A2DB47A2CE2"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "177DD054417034DE"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5D02D72348BE8C3B"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2109D42D23BE8BD9"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&9Discharger"
+			x: 3.75d
+			y: 4.25d
+		}
+		{
+			dependencies: ["28CA4E5308EC0BB9"]
+			description: [
+				"The &3Elite Microverse Projector&r is an even more powerful projector required for sending &6Tier Seven&r through &6Tier Ten Microminers&r into microverses."
+				""
+				"With your third tier projector, you are now able to get up to two perfect overclocks on microverse recipes."
+			]
+			icon: "monilabs:elite_microverse_projector"
+			id: "7E3A179376673590"
+			rewards: [{
+				id: "685F19529C786FAC"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "547C12265211338D"
+					item: "monilabs:elite_microverse_projector"
+					type: "item"
+				}
+				{
+					count: 132L
+					id: "55A32096AC5F3262"
+					item: "monilabs:microverse_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 69L
+					id: "6F3A77D019086AE2"
+					item: "gtceu:tempered_glass"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2FC22F81CD746C9E"
+					item: "gtceu:titanium_pipe_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7F9B106DDEC373C4"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "59FEFFE2E73EA881"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "0415B296D1C40752"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "35D08602C9B3A9E0"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -0.75d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"7FAB6FD0A054443E"
+				"713FAECEE5046121"
+			]
+			description: [
+				"&6Cryococcus&r is a powerful material used for crafting high-grade components, items, and machines from &9Sculk&r. It is also able to conduct quite a few amps of &4UHV&r power."
+				""
+				"Five &6Cryolobus Blocks&r can be processed in the Discharger to create an equal output of five &6Cryococcus Blocks&r."
+			]
+			id: "0562D9F4C441EAF9"
+			rewards: [{
+				id: "770D7F5115A71602"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "50929C3F5F044E40"
+				item: "gtceu:cryococcus_block"
+				type: "item"
+			}]
+			title: "&9Cryococcus"
+			x: 3.0d
+			y: 5.25d
+		}
+		{
+			dependencies: [
+				"0562D9F4C441EAF9"
+				"641B049C71B3EB34"
+			]
+			description: [
+				"With &6Cryococcus&r and a bit of &6Americium&r, you can now craft the next tier of energy core, the &6Abyssal Energy Core&r."
+				""
+				"This core is directly used in &6Universal Warp Cores&r and &6Hadal Warp Engines&r, but more importantly can be upgraded into a &6Hadal Energy Core&r."
+			]
+			id: "6ABD83B58FADD4DF"
+			rewards: [{
+				id: "3835B0C85300B9AF"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "69DC07184B74DB07"
+				item: "kubejs:abyssal_energy_core"
+				type: "item"
+			}]
+			title: "&9Abyssal Energy Core"
+			x: 2.0d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"2D47BFA44BDB5E6A"
+				"7D29C79DE1CCA2A2"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&6Neutronium&r is a hyper-dense material normally found in the hearts of neutron stars: the collapsed cores of stars between ten and thirty times the size of the Sun."
+				""
+				"Fun fact: a single neutronium block is approximately 2884 million metric tons and somewhere around 600000K, yet you're somehow capable of holding one with your bare hands. Don't think about it too much."
+				""
+				"Your first neutronium will be obtained from a &6T8&r or &6T9 Microminer&r, or a &3Mk3 Fusion Reactor&r."
+				""
+				"Later on, you might consider using &3Naquadah Chemistry&r or processing &6Alien Scrap&r to boost your Neutronium production."
+			]
+			id: "22E50A6923EBF5CB"
+			rewards: [{
+				count: 5
+				id: "5A61462892D564CB"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "67E4E186D212226D"
+				item: "gtceu:neutronium_ingot"
+				type: "item"
+			}]
+			title: "&2Neutronium Ingot"
+			x: -2.0d
+			y: 9.25d
+		}
+		{
+			dependencies: ["22E50A6923EBF5CB"]
+			description: [
+				"Using &6Neutronium&r boules grants even more wafers per boule and even higher yields from laser engraving."
+				""
+				"These boules will be required for &6HASoC&r and &6UXPIC Wafers&r. "
+				""
+				"HASoCs grant access to cheaper &6Wetware Processors&r, but require a &3Circuit Assembler&r running at &4UHV&r."
+			]
+			id: "485CEA4199AAD352"
+			rewards: [{
+				id: "223E9ECE8A5FA09D"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "5DDE773859BDF9DC"
+					item: "gtceu:neutronium_boule"
+					type: "item"
+				}
+				{
+					id: "57390DF5C20196C5"
+					item: "gtceu:neutronium_wafer"
+					type: "item"
+				}
+			]
+			title: "Neutronium Boules and Wafers"
+			x: -2.75d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"1349044BF8C04A12"
+				"41F1837D7C131898"
+			]
+			description: [
+				"&9The upgraded form of the Soul Binder.&r"
+				""
+				"Accepts any &6Parallel Control Hatch&r, parallelizing up to &e4096x&r with the best hatch!"
+			]
+			icon: "gtceu:quintessence_infuser"
+			id: "0608EE0A3BDE58D5"
+			rewards: [{
+				id: "61D7174842FE7D36"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					id: "0235FA500D9F953C"
+					item: "gtceu:quintessence_infuser"
+					type: "item"
+				}
+				{
+					count: 67L
+					id: "2E43A58DB1519CB2"
+					item: "kubejs:dark_soularium_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 36L
+					id: "5BF59752E9522F50"
+					item: "gtceu:fusion_glass"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "7375E5C90B542A1E"
+					item: "gtceu:tungsten_frame"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "181FE76CD595DF04"
+					item: "enderio:ensouled_chassis"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "47FEFD33C0AFB1A0"
+					item: "gtceu:tungstensteel_pipe_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5DAAF0E79FE953C1"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3608CDF10AC6BB3D"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2B0F9FECA343A6C4"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "6398A2D304D7BBF8"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "02AEBDE898532AD5"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&9Quintessence Infuser"
+			x: 4.25d
+			y: 8.25d
+		}
+		{
+			dependencies: [
+				"01E542E1C9DAF5B4"
+				"22E50A6923EBF5CB"
+				"0B51A633811472A2"
+			]
+			description: [
+				"Upgraded form of the &3Alloy Blast Smelter&r."
+				""
+				"Accepts any &6Parallel Control Hatch&r, parallelizing up to &e4096x&r with the best hatch!"
+				""
+				"If you don't already have &6Neutronium&r, you will need to get some to make this."
+			]
+			id: "1CF77095C203454F"
+			rewards: [{
+				id: "665BEDA5781B8237"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "4EB383E90CD0EFE4"
+				item: "gtceu:mega_alloy_blast_smelter"
+				type: "item"
+			}]
+			title: "&2Mega Alloy Blast Smelter"
+			x: -4.0d
+			y: 9.25d
+		}
+		{
+			dependencies: ["0F6B344C265D1FBB"]
+			description: ["The final tier of Soldering Alloy. Requires &6Stem Cells&r, so you'll need to spend some time dealing with Biochemistry to get some."]
+			icon: "gtceu:living_soldering_alloy_bucket"
+			id: "0B51A633811472A2"
+			shape: "hexagon"
+			subtitle: "Blood for the Machine"
+			tasks: [
+				{
+					id: "0CC9E1168FF66AB9"
+					item: "gtceu:living_soldering_alloy_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "516955CA10698E22"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "Living Solder"
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"227F448DFCC3E8C3"
+				"56FB624B384FFAF5"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"Cryolobus is a complex material needed in vast quantities."
+				""
+				"You can create it by mixing &6Sculk Dust&r with either &6Blue&r or &6Red Steel Dust&r, or by directly smelting &6Warden Tendrils&r."
+			]
+			id: "7F669657313F2E62"
+			rewards: [{
+				id: "070FE43925BDB02B"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "75321CAE019C190A"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:cryolobus_dust"
+							}
+							{
+								Count: 1b
+								id: "kubejs:warden_horn"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "&9Cryolobus Dust"
+			x: 4.75d
+			y: 0.25d
+		}
+		{
+			dependencies: [
+				"28CA4E5308EC0BB9"
+				"7F669657313F2E62"
+			]
+			description: [
+				"You'll need at least &6Naquadah Coil Blocks&r in your blast furnace to smelt &6Cryolobus&r, as well as a healthy supply of certain liquid fuels to reach the immense heat it takes to liquefy."
+				""
+				"Cryolobus gets so hot that it requires the potent coolant &9Gelid Cryotheum&r to aid your &3Vacuum Freezer&r in turning it into usable ingots."
+				""
+				"There are several ways to make Cryolobus: dust can be smelted into ingots, but you can also turn &6Warden Tendrils&r, which contain Cryolobus, directly into ingots. It uses a lot of combustion or gas fuel, but is the best use of excess &6Warden Tendrils&r."
+				""
+				"You've been stockpiling fuel, right?"
+			]
+			id: "1CC092A2F2CD4589"
+			rewards: [{
+				id: "710A5B6480BD5581"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "7D3DF1D033AF6DC9"
+				item: "gtceu:cryolobus_ingot"
+				type: "item"
+			}]
+			title: "&9Cryolobus Ingots"
+			x: 5.25d
+			y: 1.25d
+		}
+		{
+			dependencies: ["1CA3A00393EDD648"]
+			description: ["While it is possible to obtain all your sculk from pillaging nearby Deep Darks or using microminers, the demand for these items will only grow, so it is recommended to switch to using a &3Sculk Vat&r soon for all of your sculk needs."]
+			icon: "gtceu:sculk_bucket"
+			id: "7D4B29BA4D8CB153"
+			rewards: [{
+				id: "58B2869B54067EE8"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "Locally sourced"
+			tasks: [
+				{
+					id: "7795E782E2941DB5"
+					item: "gtceu:sculk_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6B249466F14B15B4"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "Growing Sculk"
+			x: 3.75d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7A65459E4DFAAC2D"]
+			description: ["&6Uranium Rhodium Dinaquadide&r is the &cZPM&r superconductor, and is used to make the &3HPCA&r and &3Research Station&r."]
+			id: "28834638F1487312"
+			rewards: [{
+				id: "077E916B2D91C6AC"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "606F9557E47CAB48"
+				item: "gtceu:uranium_rhodium_dinaquadide_ingot"
+				type: "item"
+			}]
+			title: "Uranium Rhodium Dinaquadide"
+			x: 1.25d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"5BADF536443E712D"
+				"0CEF53164D8B6496"
+			]
+			description: ["With the &3Ultimate Assembler&r, you can assemble &6Tritanium Coils&r."]
+			id: "00011E5DD7EEE8DB"
+			rewards: [{
+				id: "6BC43FE9081A6EED"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "1D2ECD597DC2BDCC"
+				item: "gtceu:uv_assembler"
+				type: "item"
+			}]
+			title: "UV Assembler"
+			x: 4.0d
+			y: 11.75d
+		}
+		{
+			dependencies: ["2A6E9E7C80754936"]
+			dependency_requirement: "one_completed"
+			description: [
+				"Your first few &6Raw Crystal Chips&r must be grown in an &3Autoclave&r from liquid &6Europium&r and &6Exquisite Emeralds&r or &6Exquisite Olivine&r."
+				""
+				"After the first few, you can smash them into pieces using a Forge Hammer, and duplicate them with Europium, or &6Bacterial Sludge&r or &6Mutagen&r later on."
+				""
+				"Bacterial Sludge can later be obtained in the byproducts of getting Stem Cells."
+			]
+			icon: "gtceu:raw_crystal_chip"
+			id: "40E8C7CEE285D702"
+			rewards: [{
+				id: "7BC43EF40ABF0212"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "0AF1261E247D1EAB"
+				item: "gtceu:raw_crystal_chip"
+				type: "item"
+			}]
+			title: "Crystal Growing"
+			x: -7.5d
+			y: -7.75d
+		}
+		{
+			dependencies: ["40E8C7CEE285D702"]
+			description: [
+				"By baking a &6Raw Crystal Chip&r and &6Emerald&r or &6Olivine Plates&r with &9Helium&r in an &3Electric Blast Furnace&r, you can create an &6Engraved Crystal Chip&r."
+				""
+				"This is a material needed for &6Crystal Circuits&r."
+			]
+			hide_dependency_lines: false
+			id: "2E6BA621B265C3A8"
+			rewards: [{
+				id: "0ACBF06A550F17A6"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "2BB38FC1864BA805"
+				item: "gtceu:engraved_crystal_chip"
+				type: "item"
+			}]
+			title: "&2Engraved Crystal Chip"
+			x: -6.0d
+			y: -7.75d
+		}
+		{
+			dependencies: ["2E6BA621B265C3A8"]
+			description: [
+				"&6Crystal CPUs&r are the cores of &6Crystal Circuits&r."
+				""
+				"You'll need an &dLuV &3Laser Engraver&r to craft this."
+			]
+			id: "67833AE5421E10D4"
+			rewards: [{
+				id: "00AC3C5B73180F11"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6FA29D68ACD6B0E5"
+				item: "gtceu:crystal_cpu"
+				type: "item"
+			}]
+			title: "&2Crystal Processing Unit"
+			x: -4.5d
+			y: -7.75d
+		}
+		{
+			dependencies: ["7A65459E4DFAAC2D"]
+			description: [
+				"&2A lighter and unstable Naquadah isotope."
+				""
+				"&6Naquadria&o&r is used in the construction of &6UV components&r, the &3Fusion Reactor MK II&r, and in cracking &6Naquadah Fuel&r products."
+			]
+			id: "5792330C6E5B87A3"
+			rewards: [{
+				id: "6B89F5CC9DB5CF2E"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "07036EFE867BC11D"
+				item: "gtceu:naquadria_ingot"
+				type: "item"
+			}]
+			title: "&2Naquadria"
+			x: 2.75d
+			y: -5.5d
+		}
+		{
+			dependencies: ["1109CFC5D47FC011"]
+			description: [
+				"&2Upgraded forms of the EBF and Vacuum Freezer.&r"
+				""
+				"Accepts any &6Parallel Control Hatch&r, parallelizing up to &e4096x&r with the best hatch!"
+				""
+				"The &aRotary Hearth Furnace&r is quite big!"
+			]
+			id: "2836DDEE49C3CCFB"
+			rewards: [{
+				id: "4CB36CCB71658862"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "2548B1DB7D823360"
+					item: "gtceu:mega_blast_furnace"
+					type: "item"
+				}
+				{
+					id: "6F4BE5E11D2FA90D"
+					item: "gtceu:mega_vacuum_freezer"
+					type: "item"
+				}
+			]
+			title: "&2Upgraded EBF and Freezer"
+			x: 0.25d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7A65459E4DFAAC2D"]
+			description: ["This is the flight of our lives."]
+			id: "747A3DEA569CB6C9"
+			rewards: [{
+				count: 2
+				id: "018B129C225E0193"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			tasks: [{
+				id: "373620DA46014CE2"
+				item: {
+					Count: 1
+					id: "ironjetpacks:jetpack"
+					tag: {
+						Id: "ironjetpacks:dark_soularium"
+					}
+				}
+				type: "item"
+			}]
+			title: "Endgame"
+			x: 0.25d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"04EABD3D2C72D2C5"
+				"1CC092A2F2CD4589"
+			]
+			description: [
+				"The &3Sculk Vat&r is a multiblock capable of growing Sculk products as well as other micro-organisms."
+				""
+				"Recipes run in the Vat will produce less and less output the farther the output hatch is from half full, producing the amount listed in &bEMI&r at exactly 50% and up to 8x less as the hatch approaches completely empty or full. Note that the amount a recipe will produce is decided as soon as the recipe starts.\n&2While an optimal setup maintaining an exact 50% fill level is possible, it is not at all necessary to beat the pack and an approximate setup can still be viable all the way to the end.&r"
+				""
+				"The Vat can also store experience for use in growing Sculk. Do this by inserting &6XP Juice&r into a &6Sculk XP Draining Hatch&r. Every second, the Draining Hatch will deposit all XP Juice it has into the internal buffer of the Vat, and the amount of XP inside the Vat will decay by 1/64 of the amount it currently has stored."
+				""
+				"The amount of XP currently in the Vat can be seen in the Vat's GUI, or read out as a redstone signal using a &6Sculk XP Sensor Hatch&r."
+				""
+				"Some recipes require the amount of XP in the Vat to be within a specific range, shown in &bEMI&r, otherwise the recipe will regress."
+			]
+			icon: "monilabs:sculk_vat"
+			id: "1CA3A00393EDD648"
+			rewards: [{
+				id: "129C89BAC8F66B0E"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "771C1E9BF4BECE4A"
+					item: "monilabs:sculk_vat"
+					type: "item"
+				}
+				{
+					count: 70L
+					id: "2965DB261D887AC8"
+					item: "monilabs:cryolobus_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "64885EE1EF48314D"
+					item: "gtceu:laminated_glass"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "7191C1CEC8E35C7D"
+					item: "gtceu:sterilizing_filter_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "58697D2961848218"
+					item: "gtceu:black_steel_frame"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "57D42FEF73893C78"
+					item: "gtceu:titanium_pipe_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7A4F444247917642"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "387F068FF5E5F58D"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "4ABC5A6E399E143E"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "2A9579879056884B"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 3.75d
+			y: 1.25d
+		}
+		{
+			dependencies: ["04EABD3D2C72D2C5"]
+			description: [
+				"Initially, you will need to obtain &6Bacteria&r either from &6Bio Chaff&r or &6Rotten Sludge&r. Both of these recipes must be run in a machine with a &6Sterile Cleaning Hatch&r."
+				""
+				"After you get a starting amount, it is highly recommended to switch to using the &3Sculk Vat&r for its speed. Just because it can grow Sculk doesn't mean it can't grow measly bacteria."
+				""
+				"Bacteria is used in &6Bacterial Sludge&r and &6Stem Cells&r."
+			]
+			icon: "gtceu:bacteria_bucket"
+			id: "12E06D4D898F3E58"
+			rewards: [{
+				id: "002122E2C7652B0D"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3717795A52860482"
+					item: "gtceu:bacteria_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "25A2B1EE926E3F90"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "Bacteria"
+			x: 2.25d
+			y: 1.25d
+		}
+		{
+			dependencies: ["0562D9F4C441EAF9"]
+			description: ["Using your newly acquired &6Cryococcus&r, you can finally make the last &cZPM&r component."]
+			id: "41F1837D7C131898"
+			rewards: [{
+				id: "0DE4943E4564493D"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "1F128872A9E751D3"
+				item: "gtceu:zpm_field_generator"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 8.25d
+		}
+		{
+			dependencies: ["254D6D1470BC197E"]
+			description: ["&6Crystal Matrix&r is a very strong material made out of carbon nanotubes. You will need this to make &6Warp Engines&r."]
+			id: "44B0AB41C076E779"
+			rewards: [{
+				id: "1536CF45AE4AB897"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6B05842F3722C2C9"
+				item: "monilabs:crystal_matrix_ingot"
+				type: "item"
+			}]
+			title: "Crystal Matrix"
+			x: 0.75d
+			y: 4.75d
+		}
+		{
+			dependencies: ["2D47BFA44BDB5E6A"]
+			description: [
+				"&6Hadal Shards&r are a component in &9Hadal Energy Cores&r and &9Hadal Warp Engines&r."
+				""
+				"They come exclusively from Tier Eight Microminers. You'll need the Tier Seven Microminer for the &6Lair of the Warden Data&r."
+			]
+			id: "235C1E5B2C58B5AF"
+			rewards: [{
+				id: "7ADB865F026B73CB"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "5E20DE67BAF768B6"
+				item: "kubejs:hadal_shard"
+				type: "item"
+			}]
+			title: "&9Hadal Shards"
+			x: 1.0d
+			y: 10.25d
+		}
+		{
+			dependencies: [
+				"61301FBD825F8280"
+				"6ABD83B58FADD4DF"
+				"7FA6B36DCE648C66"
+				"22E50A6923EBF5CB"
+				"0B51A633811472A2"
+			]
+			description: [
+				"&6Hadal Energy Cores&r are the ultimate tier of &6energy core&r, used for the most powerful and advanced items."
+				""
+				"These cores require &6Omnium&r and &6Neutronium&r, must be soldered with &6Living Solder&r, and must be filled with &6Hadal Sculk&r."
+				""
+				"Hope you've got those &6Hadal Shards&r automated."
+			]
+			id: "738A141D31AD7CE3"
+			rewards: [{
+				count: 5
+				id: "284D36F54887F2BB"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "The culmination of so much effort."
+			tasks: [{
+				id: "140C83AB5FE8450E"
+				item: "kubejs:hadal_energy_core"
+				type: "item"
+			}]
+			title: "&9Hadal Energy Core"
+			x: -1.0d
+			y: 6.25d
+		}
+		{
+			dependencies: [
+				"235C1E5B2C58B5AF"
+				"7D29C79DE1CCA2A2"
+			]
+			description: ["Combine &6Hadal Shards&r with various chemicals and a sample of Sculk to create an empowered variant of Sculk that will be used to fill &6Hadal Energy Cores&r and make &6Sculk Bioalloy&r."]
+			icon: "gtceu:hadal_sculk_bucket"
+			id: "7FA6B36DCE648C66"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "275D59A2870C1EBB"
+					item: "gtceu:hadal_sculk_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0B752559E1E62440"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			title: "Hadal Sculk"
+			x: -1.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["41F1837D7C131898"]
+			description: [
+				"The &3Omnic Synthesizer&r…synthesizes &6Omnium&r. The Synthesizer will create one &6Omnium Nugget&r when its progress value reaches 100. Recipes run in the Synthesizer will grant exponentially more progress based on how many other unique recipes have run since that recipe.\n&9For reference, using a few dozen different ingredients gives hundreds of times better yield than using only two.&r"
+				""
+				"Therefore, the best way to produce &6Omnium&r is to input a variety of elements, and not just throw a ton of &6Iron&r, &6Copper&r, and &6Solidified Hydrogen&r into the machine and hope for the best."
+			]
+			icon: "gtceu:omnic_synthesizer"
+			id: "4261BDA34D716EC8"
+			rewards: [{
+				id: "39E939B2D99B5AD3"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [
+				{
+					id: "567872742E26A724"
+					item: "gtceu:omnic_synthesizer"
+					type: "item"
+				}
+				{
+					count: 232L
+					id: "178181F0C9ECFBB1"
+					item: "gtceu:atomic_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 45L
+					id: "581880973EE7DAEF"
+					item: "gtceu:cleanroom_glass"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 35L
+					id: "2BED3771D79FA124"
+					item: "gtceu:advanced_computer_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 28L
+					id: "5FD3003A7F0505B2"
+					item: "gtceu:high_power_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 28L
+					id: "6B39493048AAEFB3"
+					item: "gtceu:computer_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "0CAC3610027E87D5"
+					item: "monilabs:crystal_matrix_frame"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "1BB95D107B994F45"
+					item: "gtceu:naquadah_alloy_frame"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5841529A126F7E5C"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "706F4AB12D744FEF"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "71DA6236934D5D39"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_bus"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1D70ED1A2CE315BC"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&9Omnic Synthesizer"
+			x: 2.0d
+			y: 7.25d
+		}
+		{
+			dependencies: ["1CC092A2F2CD4589"]
+			description: [
+				"If you don't already have them, you will need &6Trinium Coils&r to make the engine for this rocket."
+				""
+				"With a &3Tier Four Rocket&r you can make it to &eGlacio&r. Glacio has &6Naquadah&r, &6Kaemanite&r, &6Stolzite&r, &6Iridosmine&r, and &6Osmiridium&r, as well as &6Gelid Cryotheum&r fluid veins."
+			]
+			id: "77DB862BCC7BF6A5"
+			shape: "hexagon"
+			tasks: [{
+				id: "7F9D02412182850B"
+				item: {
+					Count: 1
+					id: "ad_astra:tier_4_rocket"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 5.75d
+			y: 0.25d
+		}
+		{
+			dependencies: [
+				"15607184B546F5EE"
+				"75810A27FBBBFB77"
+			]
+			description: [
+				"&6Ancient Debris Dust&r can be processed into &6Ardite Dust&r and &6Activated Netherite Scrap&r, used for &6Manyullyn&r and &6Activated Netherite&r respectively."
+				""
+				"There are two paths when processing Ancient Debris Dust, putting it into an &3EBF&r or a &3Chemical Bath&r. The EBF will grant more Activated Netherite Scrap, at the cost of less Ardite, and the other way around for the Chemical Bath."
+				""
+				"Smithing Table recipes can be automated using &6Molecular Assemblers&r."
+			]
+			id: "113E9543ADB1666B"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "25D96E6575B38623"
+					item: "gtceu:activated_netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "6FD8F8677B27349F"
+					item: "gtceu:manyullyn_ingot"
+					type: "item"
+				}
+			]
+			title: "&9Activated Netherite and Manyullyn"
+			x: -0.25d
+			y: 11.0d
+		}
+		{
+			dependencies: ["0562D9F4C441EAF9"]
+			description: ["A complex plating material used to assemble the Tier Nine Microminer."]
+			id: "57D9FA04817CB92F"
+			rewards: [{
+				id: "6ABD44B2AE43E4E3"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "09EF929F3BDB6617"
+				item: "kubejs:quantum_fluxed_eternium_heavy_plating"
+				type: "item"
+			}]
+			title: "Quantum Fluxed Eternium Heavy Plating"
+			x: 4.0d
+			y: 6.25d
+		}
+		{
+			dependencies: ["069773756716E192"]
+			description: ["&6Americium&r can be obtained through fusion in a &3Mk2 Fusion Reactor&r. Soon, you'll be able to use Naquadah Chemistry as an alternate source."]
+			hide_dependency_lines: true
+			id: "641B049C71B3EB34"
+			shape: "hexagon"
+			tasks: [{
+				id: "60D8B98447C02D18"
+				item: "gtceu:americium_ingot"
+				type: "item"
+			}]
+			title: "Americium"
+			x: 2.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["15607184B546F5EE"]
+			description: [
+				"With &6Tritanium Coils&r, you now have the ability to make &6Raw Naquadah Solution&r and therefore &6Activated Naquadah Isotope Blend&r, the starting product of Naquadah Chemistry."
+				""
+				"The process consists of repeatedly distilling and cracking fluids. Cracking is done in &3Fusion Reactors&r, with 4 options of cracking material. Pick whichever one your base can handle best."
+				""
+				"Naquadah Chemistry yields large amounts of a variety of valuable resources. It will serve as your primary source of radioactive elements such as &6Neptunium&r and &6Californium&r, as well as providing quite a bit of other advanced materials such as &6Tritanium&r, &6Darmstadtium&r, and &6Neutronium&r."
+				""
+				"The midproducts of Naquadah Chemistry also have use in the making of Liquid &6Naquadah Fuels&r, made in the &3Naquadah Refinery&r. They can function as your primary power source for the rest of the pack, &6Antimatter Fuel&r being the other option."
+			]
+			icon: "kubejs:naquadah_waste"
+			id: "75810A27FBBBFB77"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "6D4413ED75F73290"
+					item: "kubejs:stabilized_curium"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6C9F5279150C5A28"
+					item: "kubejs:stabilized_californium"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6D858605C97FE646"
+					type: "checkmark"
+				}
+			]
+			title: "Naquadah Chemistry"
+			x: 2.25d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"115B96B2092D671E"
+				"28834638F1487312"
+				"5792330C6E5B87A3"
+			]
+			description: [
+				"Upgrade time! "
+				"…or building a new one, which is probably better."
+				""
+				"Yet again this quest asks for the minimal number of casings. Make an extra &229&r if you don't want more than &a2 Fluid Inputs&r&r and &a1 Fluid Output&r. Don't forget the extra &e31 Fusion Glass&r or &6Fusion Machine Casings&r!"
+				""
+				"&bYes, the Fusion Glass is the same tier as last time, but the Fusion Machine Casings are more expensive.&r"
+				""
+				"Make sure you're using &6ZPM Energy Hatches&r!"
+				""
+				"If you insist on upgrading instead of making a new one, don't dismantle the current one before you're sure you've got everything you need to upgrade it, or you might end up having to rebuild the &3MK I Fusion Reactor&r again."
+				""
+				"The &3MK II Fusion Reactor&r has an energy buffer of &e320M EU&r."
+			]
+			icon: "gtceu:zpm_fusion_reactor"
+			id: "069773756716E192"
+			rewards: [{
+				count: 10
+				id: "27AA4E8C62913D0C"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [
+				{
+					id: "1318C0E509554BEF"
+					item: "gtceu:zpm_fusion_reactor"
+					type: "item"
+				}
+				{
+					count: 48L
+					id: "01C009785BE10D67"
+					item: "gtceu:fusion_casing_mk2"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 31L
+					id: "3679617A11A13CF3"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "gtceu:fusion_casing_mk2"
+								}
+								{
+									Count: 1b
+									id: "gtceu:fusion_glass"
+								}
+							]
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3F8428A9521D1FD9"
+					item: "gtceu:fusion_coil"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					disable_toast: true
+					id: "4774B17376DD0795"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "108B2CA9CB189D61"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "4F996D6D51BF9050"
+					item: "gtceu:zpm_energy_input_hatch"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2Fusion Reactor MK II"
+			x: 2.0d
+			y: -1.75d
+		}
+		{
+			dependencies: ["069773756716E192"]
+			description: ["&6Darmstadtium&r is formed by fusing Arsenic and Ruthenium or processing &6Darmstadtite&r, and is the main material for UV machines."]
+			id: "3FFC053E3E11D586"
+			rewards: [{
+				id: "51F748D4099BAC22"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "33B59563EFF662EE"
+				item: "gtceu:darmstadtium_ingot"
+				type: "item"
+			}]
+			title: "&2Darmstadtium"
+			x: 6.5d
+			y: -1.75d
+		}
+		{
+			dependencies: ["3FFC053E3E11D586"]
+			description: [
+				"&3UV&r stands for &3Ultimate Voltage&r."
+				""
+				"This Hull is made with &6Darmstadtium, Yttrium Barium Cuprate Cables, and Polybenzimidazole&r."
+			]
+			id: "5BADF536443E712D"
+			rewards: [{
+				id: "31762D923359C463"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "1D4F6E06507385B8"
+				item: "gtceu:uv_machine_hull"
+				type: "item"
+			}]
+			title: "&2UV Machine Hulls"
+			x: 6.5d
+			y: 11.75d
+		}
+		{
+			dependencies: ["069773756716E192"]
+			description: [
+				"To make &6Tritanium&r, you first need to make &6Duranium&r. This is done by fusing &6Liquid Gallium&r and &6Radon&r in a &3Fusion Reactor MK I&r or better."
+				""
+				"Once you have Duranium, you can fuse Tritanium in a &3Fusion Reactor MK II&r using the Duranium and &6Liquid Titanium&r."
+				""
+				"If you're having trouble figuring out the right item and fluid ratios for batching up these processes, consider plugging the relevant recipes into &bEMI&r."
+			]
+			id: "79EFCD8E01384C0C"
+			rewards: [{
+				id: "6238A522FF95AD44"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			tasks: [{
+				id: "26D3C433DB615E42"
+				item: "gtceu:tritanium_ingot"
+				type: "item"
+			}]
+			title: "&2Tritanium Ingot"
+			x: 2.0d
+			y: -0.25d
+		}
+		{
+			dependencies: ["00011E5DD7EEE8DB"]
+			description: ["&2Tritanium Coils are the eighth coil material. At 10800K, it's capable of smelting nearly every material."]
+			id: "15607184B546F5EE"
+			rewards: [{
+				id: "4D377BF47452A80F"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "29D1DB4708B2D316"
+				item: "gtceu:tritanium_coil_block"
+				type: "item"
+			}]
+			title: "&2Tritanium Coils"
+			x: 1.0d
+			y: 11.75d
+		}
+		{
+			dependencies: [
+				"3A69EE21B3089929"
+				"28834638F1487312"
+			]
+			description: [
+				"The &3High Performance Computing Array (HPCA)&r is a computer which provides &dComputation Work&r to be used in the &3Research Station&r. The amount of &dComputation Work&r it provides depends on the type of HPCA parts within it. It also needs to receive adequate &dCooling&r provided by Coolers within its structure."
+				""
+				"Connect the &3Computation Data Transmission Hatch&r to the &3Reception Hatch&r on your &3Research Station&r to transfer the &dCWU/t&r produced to it."
+				"{@pagebreak}"
+				"The HPCA accepts almost any combination of &3Computation Components&r, &3Coolers&r, &3Bridges&r and &3Empty Components&r within the 3x3 area behind the &aComputer Heat Vents&r. The suggested components will build a &d16 CWU/t&r HPCA, enough for scanning the &3Fusion Reactor Mk2&r, &6UV Circuits&r, and all &6ZPM Components&r. You can get away with less at first, but you will eventually need to upgrade to this computing power. Refer to &eEMI&r for some other possible setups."
+				""
+				"The &dCWU/t&r of the HPCA is determined by the sum of the outputs of the &3HPCA Computation Components&r within it. Regular &3Computation Components&r produce &d4 CWU/t&r each, and require &d2 Cooling&r each. &3Advanced Computation Components&r, which you do not have access to yet, produce &d16 CWU/t&r each and require &d4 Cooling&r each."
+				""
+				"{@pagebreak}"
+				""
+				"&dCooling&r is provided by &3Cooler&r blocks within the structure. &3Passive Coolers&r provide &d1 Cooling&r each for free, whereas &3Active Coolers&r provide &d2 Cooling&r each with a steady flow of &9Dielectric PCB Coolant&r, provided through an &3Input Hatch&r. If the Cooling within the HPCA is insufficient, the components may be &cdamaged&r from overheating. The physical position of the components within the HPCA does not matter."
+				""
+				"A &3Bridge Component&r may be installed, allowing the HPCA to connect to &3Network Switches&r."
+				""
+				"The energy consumption of the HPCA is determined by the sum of its parts. 'Max Energy' refers to the power draw while the HPCA is computing, while 'Upkeep Energy' refers to the power draw when the HPCA is idling."
+			]
+			icon: "gtceu:high_performance_computation_array"
+			id: "37BE175EEC2ABD59"
+			rewards: [{
+				id: "49662F3AC1BF54B0"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "66058E2583089E93"
+					item: "gtceu:high_performance_computation_array"
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "4DC31C441D81AFA8"
+					item: "gtceu:computer_heat_vent"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 13L
+					id: "2593E8CA09114408"
+					item: "gtceu:advanced_computer_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "671960FED0771DD9"
+					item: "gtceu:computer_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2D706239B6466475"
+					item: "gtceu:computation_transmitter_hatch"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3E264A85174F9B37"
+					item: "gtceu:hpca_computation_component"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3D46E7A04715342E"
+					item: "gtceu:hpca_active_cooler_component"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1B8F146BECFFFC5D"
+					item: "gtceu:hpca_empty_component"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "420D01EB2A05CAA9"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2High Performance Computing Array"
+			x: -1.25d
+			y: -5.5d
+		}
+		{
+			dependencies: ["37BE175EEC2ABD59"]
+			description: [
+				"The &3Research Station&r is an advanced Scanner which consumes &dComputation Work&r provided by connected &3High Performance Computing Arrays&r to research &cZPM&r and higher items."
+				""
+				"The function of this multiblock is similar to the Scanner. Place the &6Data Orb&r or &6Data Module&r into the &3Object Holder&r alongside the item to be scanned. After sufficient &dCWU&r has been drawn, the item will be &cconsumed&r and the corresponding data will be written to the data item. Ensure your &3HPCA&r is supplying sufficient &dCWU/t&r - check the scan recipe in &eEMI&r for how much is required."
+				"{@pagebreak}"
+				"&3Energy&r, &3Maintenance&r, and &3Computation Hatches&r can only replace the 9 &aComputer Casings&r between the &aComputer Heat Vents&r at the back of the structure. The &3Object Holder&r &cmust face&r the &3Research Station&r controller block."
+				""
+				"The Research Station can be accelerated with excess &dCWU/t&r, but it &cdoes not overclock&r with extra &dEU/t&r. Initial recipes run on &dLuV&r power, but &cZPM&r will be required soon, and higher tiers of energy will be required for more advanced scans. As most Research scans take a long time, you should start this process early."
+			]
+			icon: "gtceu:research_station"
+			id: "1109CFC5D47FC011"
+			rewards: [{
+				id: "0D93EA62B529457F"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "3AD27DA0F09B8C56"
+					item: "gtceu:research_station"
+					type: "item"
+				}
+				{
+					count: 49L
+					id: "18B4DC694262045C"
+					item: "gtceu:computer_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 23L
+					id: "0C95764D74768CB4"
+					item: "gtceu:advanced_computer_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 14L
+					id: "7AA21CF7DB131044"
+					item: "gtceu:computer_heat_vent"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "23103B6326C92E62"
+					item: "gtceu:object_holder"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "41A8916DAC27BCD0"
+					item: "gtceu:computation_receiver_hatch"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "22982DA7F6B22654"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2Research Station"
+			x: -1.25d
+			y: -3.5d
+		}
+		{
+			dependencies: ["01E542E1C9DAF5B4"]
+			description: [
+				"This baby can do just about any fusion recipe, notably giving you an alternative method of obtaining &6Neutronium&r."
+				""
+				"The multiblock layout is the same as the MK I and MK II, with the same hatch and casing substitutions permitted."
+				""
+				"Obviously though, this one uses &6Fusion Machine Casing MK &2III&r and only works with &aUV Energy Hatches&r."
+				""
+				"The &3MK III Fusion Reactor&r has an energy buffer of &e640M EU&r."
+			]
+			icon: "gtceu:uv_fusion_reactor"
+			id: "7D29C79DE1CCA2A2"
+			rewards: [{
+				count: 10
+				id: "342B04DA3362D0B9"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "FUSION!"
+			tasks: [
+				{
+					id: "3816F5546D4E770F"
+					item: "gtceu:uv_fusion_reactor"
+					type: "item"
+				}
+				{
+					count: 48L
+					id: "5DA79E1DA2A1487B"
+					item: "gtceu:fusion_casing_mk3"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 31L
+					id: "3679617A11A13CF1"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "gtceu:fusion_casing_mk3"
+								}
+								{
+									Count: 1b
+									id: "gtceu:fusion_glass"
+								}
+							]
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0034F7B9BF08655C"
+					item: "gtceu:fusion_coil"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					disable_toast: true
+					id: "1BD3ACA634093523"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:input_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "7B73EE8124204B6C"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:output_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "59615AB26BAA31DA"
+					item: "gtceu:uv_energy_input_hatch"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2Fusion Reactor MK III"
+			x: -3.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["15607184B546F5EE"]
+			description: [
+				"The &3Network Switch&r combines any number of &3Computation Data Reception Hatches&r into any number of &3Computation Data Transmission Hatches&r. This will be required when the &dCWU/t&r requirements of your &3Research Station&r exceed what a single &3HPCA&r can provide."
+				""
+				"Connect the &3Computation Data Reception Hatches&r&r to your &3HPCAs&r with &3Bridge Components&r within them, and connect a single &3Computation Data Transmission Hatch&r to your &3Research Station&r, and it will receive the sum of &dCWU/t&r from all of your HPCAs!"
+				""
+				"Now, all* &3Assembly Line&r recipes are available to you, given you have the &dCWU/t&r to research them. The most computationally demanding recipe needed to beat the pack, the &6Extradimensional Processor Mainframe&r, requires &d192 CWU/t&r."
+				""
+				"The Network Switch consumes &d7,680 EU/t&r per &3Computation Hatch&r in its structure."
+			]
+			icon: "gtceu:network_switch"
+			id: "75DD12FBC8AA39FC"
+			rewards: [{
+				id: "391ACCFEB29056AC"
+				item: "kubejs:moni_dollar"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "7AA10ECE89BABEEA"
+					item: "gtceu:network_switch"
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "698C9026857CD0F9"
+					item: "gtceu:computer_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2CAF4E12B432094F"
+					item: "gtceu:computation_receiver_hatch"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3D1EA3341AC4C3B6"
+					item: "gtceu:advanced_computer_casing"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "09E3C1019A70EAB5"
+					item: "gtceu:computation_transmitter_hatch"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "5BE697B954607BBC"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:maintenance_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "07059D7A3008D8E7"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "moni:energy_hatch"
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&2Network Switch"
+			x: -2.25d
+			y: 11.75d
+		}
+		{
+			dependencies: ["41F1837D7C131898"]
+			description: [
+				"Once you scan and make your first &6UV Circuits&r and &6ZPM Field Generators&r, you can upgrade your &3HPCA Computing Components&r to &3Advanced Components&r. These produce &d16 CWU/t&r each and require &d4 Cooling&r each."
+				""
+				"With them, you can upgrade a single HPCA to produce &d48 CWU/t&r total - enough for basic &6UV components&r and the &3Network Switch&r, which will allow you to go higher."
+			]
+			id: "0CEF53164D8B6496"
+			rewards: [{
+				id: "4D2596DD65D69A4E"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "59294AD73C598693"
+				item: "gtceu:hpca_advanced_computation_component"
+				type: "item"
+			}]
+			title: "&2Advanced HPCA"
+			x: 4.0d
+			y: 9.25d
+		}
+		{
+			dependencies: ["254D6D1470BC197E"]
+			description: [
+				"As an advanced polymer, &6Polyethyl Cyanoacrylate&r is required for crafting &4UHV&r circuits and machines."
+				""
+				"It's a little different from previous polymers, but you'll be fine."
+			]
+			hide_dependency_lines: true
+			id: "5911900438648430"
+			shape: "hexagon"
+			subtitle: "Krazy Glue"
+			tasks: [{
+				id: "6A6C0D5FFB29C9E1"
+				item: "gtceu:polyethyl_cyanoacrylate_plate"
+				type: "item"
+			}]
+			title: "Polyethyl Cyanoacrylate"
+			x: -3.5d
+			y: 13.25d
+		}
+		{
+			dependencies: ["04EABD3D2C72D2C5"]
+			description: [
+				"&6Sculk Agar&r is a specialized growth medium. It's necessary for advanced applications of Sculk, including &6Sculk Energy Cores&r and &6self-healing biomaterials&r."
+				""
+				"Production requires several odd materials you may not have automatic production for yet, so you'd benefit from starting this sooner rather than later."
+			]
+			id: "37DC6C37EA24BF4D"
+			tasks: [{
+				id: "1F9C0C590E3E5076"
+				item: "gtceu:sculk_agar_dust"
+				type: "item"
+			}]
+			x: 4.75d
+			y: 2.25d
+		}
+	]
+	title: "Feeding the Machine"
+}

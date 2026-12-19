@@ -1,0 +1,12 @@
+
+["Client Configs for TF2 Buff Mercenaries"]
+	#Chance of the jumpscare happening. Lower = more likely.
+	#Range: 1 ~ 1000000
+	"Jumpscare Chance" = 1
+	#How long the jumpscare will stay on screen. In ticks
+	#Range: 1 ~ 600
+	"Jumpscare Duration" = 1
+	#Adjust Volume of the jumpscare.
+	#Range: 0.0 ~ 10.0
+	"Jumpscare Volume" = 0.0
+

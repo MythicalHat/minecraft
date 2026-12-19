@@ -1,0 +1,49 @@
+// My Girlfriend Laura - client configuration (only affects your game).
+// Lines starting with // are comments. Delete a line to restore its default value.
+{
+
+  // What you see.
+  "display": {
+    // Show what Laura says in a bubble above her head.
+    // true or false. Default: true
+    "speechBubbles": true,
+    // How long a speech bubble stays visible.
+    // Range: 1 to 60. Default: 6
+    "bubbleSeconds": 6,
+    // Show what she desires (an item, a place, an activity) above her head.
+    // true or false. Default: true
+    "thoughtBubbles": true,
+    // Play her animations (dances, emotes, idle movements).
+    // true or false. Default: true
+    "animations": true,
+    // Render custom Blockbench models. If false she always uses the default model.
+    // true or false. Default: true
+    "customModels": true,
+    // Download skins from the internet. If false, URL skins show the default skin.
+    // true or false. Default: true
+    "remoteSkins": true,
+    // Hearts, tears, sparkles and other particles.
+    // true or false. Default: true
+    "particles": true,
+    // Show her needs in a small overlay while she is near you.
+    // true or false. Default: false
+    "showNeedsHud": false
+  },
+
+  // Interaction.
+  "controls": {
+    // Right click opens her menu. Sneak + right click always opens her inventory.
+    // true or false. Default: true
+    "menuOnRightClick": true
+  },
+
+  // Downloads.
+  "network": {
+    // Largest skin you accept to download, in kilobytes.
+    // Range: 8 to 8192. Default: 512
+    "maxSkinDownloadKb": 512,
+    // Largest model you accept to receive from a server, in kilobytes.
+    // Range: 16 to 32768. Default: 4096
+    "maxModelDownloadKb": 4096
+  }
+}

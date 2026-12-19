@@ -1,0 +1,127 @@
+{
+  "give_lookbook_on_first_join": true,
+  "photos": {
+    "enabled": true,
+    "paper_cost": 1,
+    "cooldown_ticks": 100,
+    "requests_per_second": 20
+  },
+  "halloween": {
+    "season": "auto",
+    "candy_min": 1,
+    "candy_max": 3
+  },
+  "rubber_ducks": {
+    "spawn_weight": 6,
+    "min_group": 2,
+    "max_group": 4,
+    "tame_chance": 0.33
+  },
+  "style_points": {
+    "collection_unlock": 5,
+    "rubber_duck": 1,
+    "coupon_cost": 25,
+    "set_worn_interval": 6000,
+    "per_active_set": 2,
+    "critic_passed": 15
+  },
+  "vibe_check": {
+    "collection_weight": 10,
+    "daily_points": 3,
+    "leaderboard_size": 10,
+    "drip_weight": 0.7,
+    "per_set": 10,
+    "max_sets": 2
+  },
+  "friends": {
+    "cozy_heal_interval": 60,
+    "cozy_heal_amount": 1.0,
+    "pet_headpat_heal": 1.0,
+    "cosplayer_stay_ticks": 36000,
+    "headpat_cooldown_ticks": 10,
+    "cozy_ticks": 200,
+    "stray_cat_gift_range": 16.0,
+    "cosplayer_check_interval": 24000,
+    "cosplayer_chance": 0.25,
+    "stray_cat_spawn_weight": 6,
+    "stray_cat_gift_chance": 0.7
+  },
+  "pink_creeper": {
+    "player_damage": 0.0,
+    "mob_damage": 0.0,
+    "knockback": 1.2,
+    "radius": 3.5,
+    "spawn_weight": 8,
+    "min_group": 1,
+    "max_group": 1
+  },
+  "mobs": {
+    "fashion_critic": {
+      "health": 80.0,
+      "attack_damage": 7.0,
+      "speed": 0.3,
+      "spawn_weight": 1,
+      "min_group": 1,
+      "max_group": 1
+    },
+    "critic_review": {
+      "effect_ticks": 100,
+      "slowness_level": 1,
+      "spawn_spacing": 128,
+      "idle_despawn_ticks": 6000,
+      "cooldown_ticks": 160,
+      "range": 12.0,
+      "impressed_tier": 3
+    },
+    "sock_goblin": {
+      "health": 10.0,
+      "attack_damage": 0.0,
+      "speed": 0.34,
+      "spawn_weight": 10,
+      "min_group": 1,
+      "max_group": 1
+    },
+    "bug": {
+      "health": 6.0,
+      "attack_damage": 2.0,
+      "speed": 0.32,
+      "spawn_weight": 40,
+      "min_group": 3,
+      "max_group": 5
+    },
+    "caffeinated_zombie": {
+      "health": 20.0,
+      "attack_damage": 3.0,
+      "speed": 0.3,
+      "spawn_weight": 20,
+      "min_group": 1,
+      "max_group": 2
+    },
+    "hissy_cat": {
+      "health": 10.0,
+      "attack_damage": 3.0,
+      "speed": 0.38,
+      "spawn_weight": 15,
+      "min_group": 1,
+      "max_group": 1
+    }
+  },
+  "furniture": {
+    "pet_bed_heal_interval": 60,
+    "pet_bed_heal_amount": 1.0,
+    "fridge_chill_ticks": 1200,
+    "chilled_bonus": 0.5,
+    "insight_duration": 600,
+    "duck_experience": 3,
+    "terminal_btw_cooldown": 6000,
+    "setup_radius": 4,
+    "setup_heal_bonus": 0.25,
+    "duck_cooldown": 1200,
+    "chair_heal_interval": 100,
+    "chair_heal_amount": 1.0,
+    "led_rainbow": true
+  },
+  "keep_cosmetics_on_death": false,
+  "disabled_slots": [],
+  "set_bonuses_enabled": true
+}

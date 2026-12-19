@@ -1,0 +1,8 @@
+
+#Pop-up Emotes, image host api key
+[image_host]
+	#* Image host api key used by the upload button in the 'My Pop-up Emotes' screen. *
+	#* No key is bundled with the mod, get a free one at https://api.imgbb.com/account/api *
+	#* Leave it empty to upload manually and paste the link instead. *
+	apiKey = ""
+

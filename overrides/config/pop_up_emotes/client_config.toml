@@ -1,0 +1,20 @@
+
+#Pop-up Emotes pack config, safe to ship with a modpack
+[mod]
+	moveModButtonToSettings = false
+	#Range: -3840 ~ 3840
+	modButtonOffsetX = 0
+	#Range: -3840 ~ 3840
+	modButtonOffsetY = 0
+
+[data]
+	#If you are using resource pack to change default emotes, set this value to the amount of emotes changed by it to hide mod's default emotes beyond that.
+	#Range: 8 ~ 40
+	resourcePackEmoteAmount = 40
+	#The maximum local pack emotes amount. For server side value see your world's 'serverconfig' folder
+	#Range: 8 ~ 128
+	maxEmoteAmount = 64
+	#This only sets client side local pack limit. For server side value see your world's 'serverconfig' folder.
+	#Range: 1 ~ 256
+	maxPackSizeMB = 128
+

@@ -1,0 +1,16 @@
+#how many seconds player will be a ghost 1 to 2 billion, default is 60 seconds.
+#Range: > 1
+ghostSeconds = 60
+#Xp level which provides immunity to hardcore death effects.  default is 30
+#Range: > 0
+XpImmunityLevel = 30
+#Inventoryloss odds 0 to 100.  default is 33%
+#Range: 0 ~ 100
+"inventoryLossOdds " = 33
+#Armor loss odds 0 to 100.  default is 25%
+#Range: 0 ~ 100
+armorLossOdds = 25
+#Hotbar loss odds 0 to 100.  default is 15%
+#Range: 0 ~ 100
+hotbarLossOdds = 15
+

@@ -1,0 +1,15 @@
+
+#Pop-up Emotes personal config
+[mod]
+	isEnabled = true
+
+[visual]
+	brightEmotes = true
+	ignoreSun = true
+	#Range: 0.5 ~ 1.5
+	emoteScale = 1.0
+	#Range: -1.0 ~ 1.0
+	emoteVerticalOffset = 0.0
+	#Range: -1.0 ~ 1.0
+	myEmoteVerticalOffset = 0.0
+

@@ -1,0 +1,6 @@
+
+#Pop-up Emotes, the player's own emote list
+[emotes]
+	#List of emote image URLs
+	urls = []
+

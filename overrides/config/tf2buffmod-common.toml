@@ -1,0 +1,21 @@
+
+["Common Configs for TF2 Buff Mercenaries"]
+	#Engineer's Health
+	#Range: 1.0 ~ 1000.0
+	"engineer hp" = 125.0
+	#Engineer's Speed
+	#Range: 0.1 ~ 1000.0
+	"engineer speed" = 0.7
+	#Engineer's Damage
+	#Range: 0.1 ~ 1000.0
+	"engineer damage" = 2.0
+	#Soldier's Health
+	#Range: 0.1 ~ 1000.0
+	"soldier hp" = 200.0
+	#Soldier's Speed
+	#Range: 0.1 ~ 1000.0
+	"soldier speed " = 0.5
+	#Bottle Projectile's Damage
+	#Range: 0.1 ~ 1000.0
+	"projectile damage" = 1.0
+

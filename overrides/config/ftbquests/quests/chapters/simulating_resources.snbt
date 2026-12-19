@@ -1,0 +1,503 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "simulating_resources"
+	group: "0D5BFFD0A5E49312"
+	icon: "hostilenetworks:sim_chamber"
+	id: "6D8C988EFB3F7437"
+	order_index: 2
+	quest_links: [
+		{
+			id: "6EE0A9137212A27C"
+			linked_quest: "51FD757E07E397A1"
+			shape: "hexagon"
+			size: 1.5d
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			id: "710EE32CD2237464"
+			linked_quest: "7A716485BBDA8629"
+			shape: "hexagon"
+			size: 1.5d
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			id: "7C96B978ECCC01E4"
+			linked_quest: "5A70898C99B828E3"
+			shape: "hexagon"
+			size: 1.75d
+			x: -0.5d
+			y: -5.0d
+		}
+		{
+			id: "58C105ED6ECB1E6D"
+			linked_quest: "161F61C28DBC5941"
+			shape: "hexagon"
+			size: 1.75d
+			x: 1.5d
+			y: -5.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"6A914B240E1A7BCB"
+				"715BC5C7DAC53B7B"
+			]
+			description: [
+				"Simulating mob kills will occasionally result in &6Predictions&r of that mob's type."
+				""
+				"Putting &6Mob Predictions&r into a &3Loot Fabricator&r will allow you to obtain one of various items related to that mob."
+				""
+				"Like &3Simulation Chambers&r, Loot Fabricators are &anot sided&r, accepting input and allowing extraction from &aall sides&r."
+			]
+			hide_until_deps_visible: true
+			id: "0006FEA1843FEA0A"
+			rewards: [{
+				id: "41BB142FCD5A17DD"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "55E8991AB9A9ED20"
+				item: "hostilenetworks:loot_fabricator"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["715BC5C7DAC53B7B"]
+			description: [
+				"You can combine various items with a &6Model Framework&r for a completed &6Data Model&r that you can run inside the &3Simulation Chamber&r."
+				""
+				"In &9Monifactory&r, all &6data models&r start out at the Self Aware tier."
+			]
+			icon: "hostilenetworks:blank_data_model"
+			id: "73C6E2724EBEC997"
+			rewards: [{
+				id: "6D51757F4B8A104D"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4E993E92512B1386"
+					item: "hostilenetworks:blank_data_model"
+					type: "item"
+				}
+				{
+					id: "7B6FC48A79FB076D"
+					item: "hostilenetworks:prediction_matrix"
+					type: "item"
+				}
+			]
+			title: "Simulated Mobs"
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["72D61AFACC53A34A"]
+			description: ["Just as with Overworldian mob data, there's no huge rush or need to focus on these. Just run them while you work on other projects."]
+			id: "1062A387E899434C"
+			rewards: [{
+				count: 10
+				id: "657734BD98FA415C"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "39BB37A04BD2A17D"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:blaze"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "02A84CAF628AA38A"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:wither_skeleton"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "7CD80AE13126B3DC"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:ghast"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "4A978A377C6FDB16"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:zombified_piglin"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			title: "&4Nether&r Mobs"
+			x: -0.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["2201391DEEBE79E4"]
+			description: [
+				"There's no rush to craft all these, but they do provide a good source of some of the basic resources in exchange for Power. &bGregtech&r wires automatically convert 1 EU into 4 RF/FE but can pull &linfinite&r amps to make sure to limit your power supply to your wires' amperage."
+				""
+				"Look at what the &6Prediction&r for each mob provides, and set up simulators for all the ones you're interested in. If your power can handle it, it can even be advantageous to run several of the same model."
+			]
+			id: "61E018C3BAB05818"
+			rewards: [{
+				count: 10
+				id: "37D51103CDBEF3CF"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "392C69C0A027A256"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:zombie"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "5AE0806274510B68"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:creeper"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "3D6D1F055EE8FCCF"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:witch"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "044CAD01DB09EE97"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:skeleton"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "1FE91F62FA6DBFDC"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:spider"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "29EBB069295CAC7A"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:guardian"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "4353BDD964D462FA"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:slime"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			title: "&2Overworld&r Mobs"
+			x: -4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["73C6E2724EBEC997"]
+			description: [
+				"Provide your &3Simulation Chamber&r with power and &6Pulsating Prediction Matrices&r. Then insert a &6Data Model&r of your choice. The Simulation Chamber will consume Prediction Matrices and a decent amount of power to begin simulating mob kills. This will generate &6Overworldian Matter&r and may occasionally provide you with &6Mob Predictions&r."
+				""
+				"&6Overworldian Matter&r can be eaten to gain experience, or combined with other materials to obtain drops from Overworld mobs, as well as other forms of matter. With these drops and the other kinds of matter, you can then create Data Models for lots of other mob types!"
+			]
+			id: "2201391DEEBE79E4"
+			rewards: [{
+				id: "1009ACAEC97F01D9"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "26B7583E7E5E6B17"
+				item: "hostilenetworks:overworld_prediction"
+				type: "item"
+			}]
+			title: "&2Overworld&r Matter"
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2201391DEEBE79E4"]
+			description: [
+				"&6Overworldian Matter&r and &6Netherrack&r can be crafted into &6Hellish Matter&r."
+				""
+				"Netherrack can be obtained by combining a &6Dust Block&r and &cLava&r in a &3Chemical Reactor&r."
+			]
+			id: "72D61AFACC53A34A"
+			rewards: [{
+				id: "364D96E3EA9A4952"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "6C1AAFF54A2ADB45"
+				item: "hostilenetworks:nether_prediction"
+				type: "item"
+			}]
+			title: "&4Nether&r Matter"
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["72D61AFACC53A34A"]
+			description: ["&6Hellish Matter&r and &6Ender Pearls&r can be crafted into Extraterrestrial Matter."]
+			id: "09F8678BBA41D15E"
+			rewards: [{
+				id: "1F5EA736BD59C447"
+				item: "kubejs:moni_nickel"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "561690BFD67351E7"
+				item: "hostilenetworks:end_prediction"
+				type: "item"
+			}]
+			title: "&5End&r Matter"
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["09F8678BBA41D15E"]
+			description: ["Some of these simulations will start to consume tremendous amounts of power at this point, so if you're finding it a struggle, don't be afraid to hold off on progressing through these data models until a later time."]
+			id: "637953544CE66BDB"
+			rewards: [{
+				count: 10
+				id: "13A8E2F02B97AC09"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4F5F5198F39BABCA"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:enderman"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "1BA5BE35C701AC5C"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:shulker"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "2D300F4677701B59"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:wither"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "1C75BB7AF0616CD8"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:ender_dragon"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "0A2B07B076638423"
+					item: {
+						Count: 1
+						id: "hostilenetworks:data_model"
+						tag: {
+							data_model: {
+								id: "hostilenetworks:warden"
+							}
+						}
+					}
+					match_nbt: true
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			title: "&8End&r Mobs"
+			x: 3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"645B1DCB3DA7198A"
+				"3BD20358F137E7C6"
+				"5BE3E37772FAF6CB"
+			]
+			description: [
+				"A &3Simulation Chamber&r from &bHostile Neural Networks&r (&bHNN&r) allows you to farm mobs in a totally environmentally (and server) friendly way!"
+				""
+				"Simulated mobs can even be used to provide you with many of the basic resources you'll need (such as &6iron&r, &6gold&r, &6tin&r, &6copper&r, &6diamonds&r and much more!), through pristine matter."
+				""
+				"Setting up &bHNN&r automation during the early game is &avery important&r as it gives you access to infinite quantities of many resources!"
+				""
+				"&3Simulation Chambers&r are not sided, so you can input and output from any side."
+				""
+				"&9You no longer need to train &6data models&9, all &6data models&9 start out as Self Aware!"
+				""
+				"Yes, you can also use it for generating power &ousing &6Diamonds&r."
+			]
+			hide_until_deps_visible: true
+			id: "715BC5C7DAC53B7B"
+			optional: true
+			rewards: [{
+				id: "518DD0C9237B4DBC"
+				item: "kubejs:moni_quarter"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "15A06F5EF4CADA4C"
+				item: "hostilenetworks:sim_chamber"
+				type: "item"
+			}]
+			title: "&9Simulating Mobs"
+			x: -0.5d
+			y: -1.0d
+		}
+	]
+	title: "Simulating Resources"
+}
