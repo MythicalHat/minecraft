@@ -14,7 +14,7 @@ Install it in CurseForge with **Create Custom Profile → Import** and pick `Mon
 
 | Area | Source |
 |---|---|
-| KubeJS scripts and assets, FTB Quests (chapters, theme), GregTech/MoniLabs/AE2/Thermal/EnderIO configs, `config-overrides` (Normal/Hard/Expert), `.mode`, `packmode.json`, `defaultconfigs` (Lost Cities, FTB, etc.) | **Monifactory**, unchanged (verified identical) |
+| KubeJS scripts and assets, FTB Quests (chapters, theme), GregTech/MoniLabs/AE2/Thermal/EnderIO configs, `config-overrides` (Normal/Hard/Expert), `.mode`, `packmode.json`, `defaultconfigs` (Lost Cities, FTB, etc.) | **Monifactory**, unchanged (verified identical). One script was added in its own folder, `kubejs/server_scripts/merge_fixes/` (see Tomie below) |
 | Title screen (FancyMenu layout, slideshow, music, button textures, UI themes, FancyMenu options) | **Freak Craft** |
 | Loading screen | **Freak Craft**: Forge early window at 1024×768 plus Freak's resource packs. Monifactory's Drippy loading overlay was removed |
 | Resource packs, the enabled resource-pack order, graphics settings, keybinds (`options.txt`) | **Freak Craft** |
@@ -87,6 +87,25 @@ Sophisticated Backpacks and Core stay on Monifactory's files because Sophisticat
 ## Changed for compatibility
 - **Carry On:** added Monifactory's tech mods to the block blacklist so they can't be picked up. Moving GT multiblocks, AE2 networks and storage blocks with Carry On can duplicate or break them. Blacklisted: `gtceu`, `monilabs`, `ae2`, `expatternprovider`, `megacells`, `advanced_ae`, `enderio`, `thermal`, `functionalstorage`, `sophisticatedstorage`, `laserio`, `pipez`, `packagedauto`/`packagedex*`, `extendedcrafting`, `ad_astra`, `hostilenetworks`, Project Red, CB Multipart, `lootr`, `framedblocks`, `waystones` and others.
 - **Keybinds:** unbound Just Zoom's "open options" key, which was on **B** and clashed with opening a Sophisticated Backpack.
+
+## Gameplay stress test (Dec 20, 2026)
+These tests ran on the dedicated server, with Forge 47.4.28 and a Lost Cities world.
+- **Every modded creature (1,268 types):** each was summoned in batches of 60 near spawn and left to run.
+  - With the Tomie fix below, every batch stayed at **20 TPS** with no errors.
+- **Tomie (OtakoMod), fixed:** every time a Tomie dies, the mod spawns **two** new ones, with no limit. Mob farms, GregTech turrets, lava or a big fight make that grow exponentially. During testing, one `/kill` removed 1,437 Tomies and the server fell to 5 TPS.
+  - She spawns naturally in dark forests and badlands, so players will meet her.
+  - `kubejs/server_scripts/merge_fixes/tomie_cap.js` refuses new Tomies once 6 are within 48 blocks. Her "she always comes back" gimmick still works in normal fights.
+  - Verified: 8 rounds of killing stayed at 6 or fewer, where 256 would have spawned otherwise. Tomies over the cap that were already saved in a world are removed when their chunk loads.
+  - To change the limit, edit `TOMIE_CAP_MAX` in that file.
+- **Known, not fixed: `witheria:vertical_laser_shooter`.** Summoning this entity by hand with `/summon` gives it infinite speed and crashes the server.
+  - Nothing in Witheria spawns it during play (no boss attack, item or spawn egg), so only an admin running that exact command can trigger it.
+  - Don't `/summon` it.
+- **`/reload`:** all 159 KubeJS server scripts reload with 0 errors. About 74,000 recipes rebuild in roughly 30 seconds.
+- **World generation:** fresh chunks generated with no errors: 169 in the Overworld, 81 in the Nether and 81 in the End.
+- **Freak Craft structures in the Lost Cities world:** `/locate` finds 76 of 88. The other 12 are End-only (two Explorify structures) or rare/biome-specific (vampire castle, Melkor's Keep, the Touhou maid buildings, Human Companions houses, Just Monika).
+- **Machines:** GregTech, AE2, Thermal, Sophisticated Storage and MoniLabs machines placed fine (still 20 TPS) and were still there after a save, stop and restart.
+- **Client:** loaded all 368 mod IDs plus every KubeJS startup and client script with 0 errors, and loaded Freak Craft's resource packs, including the inventory picture and sound packs, in Freak Craft's order.
+  - It couldn't draw a frame here: HeadlessMC's no-graphics mode can't run Embeddium, so the title screen and joining a server are untested.
 
 ## Kept, with notes
 These are mild shortcuts or balance changes that I judged acceptable. Remove any you don't want.
