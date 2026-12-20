@@ -6,7 +6,7 @@
 
 **Base:** Minecraft 1.20.1, Forge 47.4.28. Both packs already used this Forge version.
 
-**Result:** 403 mods. 220 come from Monifactory and 183 are only in Freak Craft. 38 mods were in both packs; each appears once.
+**Result:** 402 mods. 220 come from Monifactory and 182 are only in Freak Craft. 38 mods were in both packs; each appears once.
 
 Install it in CurseForge with **Create Custom Profile → Import** and pick `Monifactory-x-Freak-Craft-0.14.1-fc1.0.1.zip`. Give the game **10–12 GB of RAM**.
 
@@ -76,6 +76,7 @@ Sophisticated Backpacks and Core stay on Monifactory's files because Sophisticat
 | Xaero's Minimap / World Map | Duplicates JourneyMap + FTB Chunks. Monifactory's JourneyMap integration shows GT ore veins. |
 | Corail Tombstone | Conflicts with Monifactory's Corpse mod: two grave systems fight over death drops. |
 | Inventory Sorter | Duplicates Inventory Tweaks Refoxed. Both sort on middle-click. |
+| New Cars [Immersive Vehicles] | An add-on for Immersive Vehicles, which neither pack includes, so it never did anything. Its CurseForge download also returns 404, which stops Prism from importing the pack. |
 
 ### From Monifactory (so the look comes from Freak Craft)
 | Mod | Why |
@@ -105,7 +106,7 @@ These are mild shortcuts or balance changes that I judged acceptable. Remove any
 ## Server pack and test results (Dec 20, 2026)
 The pack comes as two zips:
 - **`...-client.zip`:** import this into CurseForge (manifest + overrides), as before.
-- **`...-server.zip`:** a dedicated server. It downloads Forge and the 332 server mods from CurseForge's CDN and checks each file's SHA-1 against the exact jar that was tested. See `README-SERVER.md` inside.
+- **`...-server.zip`:** a dedicated server. It downloads Forge and the 331 server mods from CurseForge's CDN and checks each file's SHA-1 against the exact jar that was tested. See `README-SERVER.md` inside.
 
 **What was tested:** the server was booted on Forge 47.4.28 / Java 17 (Temurin), and a Lost Cities world was generated.
 - **Server boot:** reaches `Done` in about 110 s on a 2-core machine.
