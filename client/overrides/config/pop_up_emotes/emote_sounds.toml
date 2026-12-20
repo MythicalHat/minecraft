@@ -1,0 +1,6 @@
+
+#Pop-up Emotes, sound per emote
+[sounds]
+	#Emote sounds, emoteIdSha1:soundId.
+	entries = []
+

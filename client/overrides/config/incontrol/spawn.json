@@ -1,0 +1,8 @@
+[
+  {
+    "mob": "minecraft:*",
+    "result": "default",
+    "mincount": 0,
+    "maxcount": 150
+  }
+]

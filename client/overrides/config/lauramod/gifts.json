@@ -1,0 +1,61 @@
+// My Girlfriend Laura - gifts and food.
+// "match" is an item id, an #item_tag or @music_disc (any item a jukebox can play).
+// The first matching entry is used.
+// affection: -1000 to 1000. fun: 0 to 100. tier: GROSS, MEH, NICE, GREAT or AMAZING (picks her reaction).
+// returnChance: chance (0 to 1) that she gives you something back (from returnGifts).
+// food: nutrition if she can eat an item that is not normally edible (the cake for example).
+{
+  "gifts": [
+    { "match": "minecraft:cake", "affection": 35, "fun": 30, "tier": "AMAZING", "returnChance": 0.3, "food": 14 },
+    { "match": "minecraft:diamond", "affection": 40, "fun": 20, "tier": "AMAZING", "returnChance": 0.25 },
+    { "match": "minecraft:emerald", "affection": 25, "fun": 15, "tier": "GREAT", "returnChance": 0.2 },
+    { "match": "minecraft:amethyst_shard", "affection": 15, "fun": 15, "tier": "GREAT", "returnChance": 0.15 },
+    { "match": "minecraft:golden_apple", "affection": 30, "fun": 10, "tier": "GREAT", "returnChance": 0.2 },
+    { "match": "minecraft:enchanted_golden_apple", "affection": 80, "fun": 30, "tier": "AMAZING", "returnChance": 0.5 },
+    { "match": "minecraft:gold_ingot", "affection": 12, "fun": 5, "tier": "NICE", "returnChance": 0.1 },
+    { "match": "minecraft:pink_dye", "affection": 10, "fun": 10, "tier": "NICE", "returnChance": 0.1 },
+    { "match": "minecraft:pink_tulip", "affection": 15, "fun": 12, "tier": "GREAT", "returnChance": 0.15 },
+    { "match": "minecraft:poppy", "affection": 12, "fun": 10, "tier": "NICE", "returnChance": 0.2 },
+    { "match": "#minecraft:small_flowers", "affection": 10, "fun": 10, "tier": "NICE", "returnChance": 0.15 },
+    { "match": "#minecraft:tall_flowers", "affection": 12, "fun": 10, "tier": "NICE", "returnChance": 0.15 },
+    { "match": "minecraft:cookie", "affection": 8, "fun": 8, "tier": "NICE", "returnChance": 0.05 },
+    { "match": "minecraft:pumpkin_pie", "affection": 12, "fun": 10, "tier": "GREAT", "returnChance": 0.1 },
+    { "match": "minecraft:sweet_berries", "affection": 6, "fun": 5, "tier": "NICE", "returnChance": 0.05 },
+    { "match": "minecraft:glow_berries", "affection": 8, "fun": 8, "tier": "NICE", "returnChance": 0.05 },
+    { "match": "minecraft:honey_bottle", "affection": 10, "fun": 8, "tier": "NICE", "returnChance": 0.1 },
+    { "match": "@music_disc", "affection": 20, "fun": 25, "tier": "GREAT", "returnChance": 0.2 },
+    { "match": "minecraft:name_tag", "affection": 5, "fun": 5, "tier": "MEH", "returnChance": 0.0 },
+    { "match": "minecraft:totem_of_undying", "affection": 50, "fun": 20, "tier": "AMAZING", "returnChance": 0.4 },
+    { "match": "minecraft:rotten_flesh", "affection": -25, "fun": 0, "tier": "GROSS", "returnChance": 0.0 },
+    { "match": "minecraft:spider_eye", "affection": -20, "fun": 0, "tier": "GROSS", "returnChance": 0.0 },
+    { "match": "minecraft:poisonous_potato", "affection": -15, "fun": 0, "tier": "GROSS", "returnChance": 0.0 },
+    { "match": "minecraft:dirt", "affection": -5, "fun": 0, "tier": "MEH", "returnChance": 0.0 },
+    { "match": "minecraft:stick", "affection": -2, "fun": 2, "tier": "MEH", "returnChance": 0.0 },
+    { "match": "minecraft:bone", "affection": -10, "fun": 0, "tier": "GROSS", "returnChance": 0.0 }
+  ],
+  "foods": {
+    "favorites": [
+      "minecraft:cake", "minecraft:cookie", "minecraft:pumpkin_pie", "minecraft:sweet_berries",
+      "minecraft:glow_berries", "minecraft:honey_bottle", "minecraft:golden_apple", "minecraft:cooked_salmon",
+      "minecraft:mushroom_stew", "minecraft:golden_carrot"
+    ],
+    "disliked": [
+      "minecraft:rotten_flesh", "minecraft:spider_eye", "minecraft:poisonous_potato", "minecraft:pufferfish",
+      "minecraft:beef", "minecraft:porkchop", "minecraft:chicken", "minecraft:mutton", "minecraft:rabbit",
+      "minecraft:cod", "minecraft:salmon", "minecraft:tropical_fish", "minecraft:dried_kelp"
+    ]
+  },
+  "returnGifts": [
+    { "item": "minecraft:poppy", "count": 1, "weight": 20 },
+    { "item": "minecraft:cornflower", "count": 1, "weight": 12 },
+    { "item": "minecraft:cookie", "count": 3, "weight": 15 },
+    { "item": "minecraft:apple", "count": 2, "weight": 12 },
+    { "item": "minecraft:bread", "count": 2, "weight": 10 },
+    { "item": "minecraft:torch", "count": 8, "weight": 8 },
+    { "item": "minecraft:iron_ingot", "count": 2, "weight": 6 },
+    { "item": "minecraft:gold_ingot", "count": 1, "weight": 4 },
+    { "item": "minecraft:experience_bottle", "count": 2, "weight": 4 },
+    { "item": "minecraft:emerald", "count": 1, "weight": 2 },
+    { "item": "minecraft:diamond", "count": 1, "weight": 1 }
+  ]
+}

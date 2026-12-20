@@ -1,0 +1,23 @@
+
+[Entity]
+	#Sets how long tag lasts with a tamed Axouli. 20 = 1 second (DEFAULT: 480)
+	"Axouli Tag Length" = 480.0
+	#Sets the 1/# chance that the Accountress will spawn when a sculk shrieker that can summon a Warden goes off. PLEASE NOTE that this value is added by 2, because the spawn check triggers more than once (Default: 5)
+	"Accountress spawn chance" = 5.0
+
+	[Entity.Shade]
+		#Change how many particles shade emits on their tick update (Default: 4)
+		"Shade Tick Particle Amount" = 4.0
+		#Disable Shade particles entirely (Default: false)
+		"Disable Shade Particle Effects" = false
+		#Disable Shade Wisp particles entirely (Default: false)
+		"Disable Shade Wisp Particle Effects" = false
+
+[Blocks]
+	#Determines if the altar vessel will apply it's effects to everyone in the world even if they aren't near it (DEFAULT: false)
+	"Altar Vessel Global Effects" = false
+
+[Other]
+	#Controls the amount of particles summoned when the player is struck by lightning with the conduction enchantment. Set to 0 to disable. (Default: 15)
+	"Lightning conduction particle amount" = 15.0
+

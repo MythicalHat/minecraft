@@ -102,6 +102,50 @@ These are mild shortcuts or balance changes that I judged acceptable. Remove any
 4. **Default world type is Lost Cities** (from Monifactory). Freak Craft's structures and mobs still spawn outside the cities.
 5. **Mob density.** Freak Craft adds a lot of mobs. Its Spawn Balance and Spawncap Control configs are kept.
 
+## Server pack and test results (Dec 20, 2026)
+The pack comes as two zips:
+- **`...-client.zip`:** import this into CurseForge (manifest + overrides), as before.
+- **`...-server.zip`:** a dedicated server. It downloads Forge and the 332 server mods from CurseForge's CDN and checks each file's SHA-1 against the exact jar that was tested. See `README-SERVER.md` inside.
+
+**What was tested:** the server was booted on Forge 47.4.28 / Java 17 (Temurin), and a Lost Cities world was generated.
+- **Server boot:** reaches `Done` in about 110 s on a 2-core machine.
+- **KubeJS:** 46/46 startup and 158/158 server scripts loaded with **0 errors**, the same as stock Monifactory.
+- **Errors compared to stock Monifactory:** nothing new comes from Monifactory's content. The new log lines all come from Freak Craft mods' own data that refers to mods not in the pack (Touhou Little Maid Spell loot tables, Valentine's Pepsi advancements, Spawn Balance Utility mob lists, a few tags). Freak Craft has the same lines on its own, and they're harmless.
+- **Two crashes found and fixed:** **Rainbows!** and **Enhanced Celestials 2: Shader Support** crash a dedicated server, so they're client-only now.
+- **Fresh install:** `install.sh` was run in an empty folder and the result booted with `start.sh`.
+- **Not tested here:** `install.bat`/`install.ps1` (Windows) and the client itself (no display available). The client is where the FancyMenu/MoniLabs risk is.
+
+**Client-only mods** (in the client pack, left out of the server):
+- AmbientSounds 6 (by CreativeMD)
+- BadOptimizations (by thosea)
+- Chisels & Bits - For Forge (by AlgorithmX2, OrionOnline, ChiselsAndBits)
+- Cinematic Zoom (by KubePixel)
+- Clapping Cat Meme (by wagenboi)
+- Distant Horizons: A Level of Detail mod (by James_Seibel)
+- Embeddium (by FiniteReality)
+- Enchantment Descriptions (by DarkhaxDev)
+- Enhanced Celestials 2: Shader Support (by Corgi_Taco)
+- ExtraAE2RecipeTransfers (by esoterica)
+- FancyMenu (by Keksuccino)
+- Forge CIT (by tfarecnim)
+- GregTech Molecule Drawings (by RubenVerg)
+- Hud Texts (by AntrolGamingOfficial)
+- Just Zoom (by Keksuccino)
+- Legendary Tooltips [Neo/Forge] (by Grend_G)
+- Oculus (by Asek3)
+- Pop-up Emotes (by Catomon)
+- Project Red - Illumination (by MrTJP, covers1624)
+- Rainbows! (by Verph)
+- Sound Physics Remastered (by henkelmax)
+- WATERMeDIA: Multimedia API (by SrRapero720)
+- Zume (by Nolij)
+- [EMF] Entity Model Features [Fabric & Forge] (by Traben)
+- [ETF] Entity Texture Features - [Fabric & Forge] (by Traben)
+
+Chisels & Bits, Project Red Illumination and GregTech Molecule Drawings are optional in Monifactory itself. CurseForge installs them disabled, and Monifactory's official server pack leaves them out too.
+
+**Server memory:** use at least **10 GB** (`user_jvm_args.txt`). On 7 GB the server ran out of memory during loading.
+
 ## First launch checklist
 1. Allocate 10–12 GB. The first boot can take **5–10 minutes** while KubeJS and GregTech build recipes. A frozen-looking loading screen is normal.
 2. On the title screen, click **Pack Mode** (bottom-left) if you want Hard or Expert. The game restarts after you switch. Normal is the default.

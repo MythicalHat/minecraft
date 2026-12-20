@@ -1,0 +1,463 @@
+// My Girlfriend Laura - common and server configuration.
+// Reload in game with /laura reload (operators only).
+// Lines starting with // are comments. Delete a line to restore its default value.
+{
+
+  // Core settings.
+  "general": {
+    // Name given to a newly summoned Laura. Players can rename her with /laura name or a name tag.
+    // Text. Default: "Laura"
+    "defaultName": "Laura",
+    // Maximum health points. Version 1.x used 1000.
+    // Range: 1 to 100000. Default: 100
+    "maxHealth": 100.0,
+    // Free health regenerated every second, without eating. 0 = she must eat to heal (see the needs section). Version 1.x used 20.
+    // Range: 0 to 10000. Default: 0
+    "regenPerSecond": 0.0,
+    // If true, Laura never takes damage.
+    // true or false. Default: false
+    "invulnerable": false,
+    // Base walking speed attribute (a player walks at about 0.1, a villager at 0.5).
+    // Range: 0.05 to 1.5. Default: 0.4
+    "movementSpeed": 0.4,
+    // Base attack damage, before the weapon she holds.
+    // Range: 0 to 1000. Default: 4
+    "attackDamage": 4.0,
+    // How many companions one player can have. Each one is bound to the player who summoned her.
+    // Range: 1 to 100. Default: 3
+    "maxPerPlayer": 3,
+    // Limit for the whole world or server. 0 = no limit. 1 = a single Laura for everybody, like version 1.x.
+    // Range: 0 to 10000. Default: 0
+    "maxPerWorld": 0,
+    // Names given to your second, third... companion (the first one gets defaultName).
+    // List of text values. Default: ["Emma","Chloe","Lea","Jade","Lina","Mia","Zoe","Luna","Ines","Rose"]
+    "extraNames": [
+      "Emma",
+      "Chloe",
+      "Lea",
+      "Jade",
+      "Lina",
+      "Mia",
+      "Zoe",
+      "Luna",
+      "Ines",
+      "Rose"
+    ],
+    // What happens when she dies. GRAVE: build a Laura's Gravestone and lay a flower on it to bring her back (default).
+    // TIMER: she comes back next to you after respawnDelaySeconds. NONE: she is gone for good and drops her things.
+    // With GRAVE and TIMER she keeps her memories and her inventory.
+    // One of: GRAVE, TIMER, NONE. Default: GRAVE
+    "reviveMode": "GRAVE",
+    // Delay before she comes back in TIMER mode.
+    // Range: 0 to 3600. Default: 30
+    "respawnDelaySeconds": 30,
+    // Items that can be laid on a gravestone to bring her back.
+    // List of text values. Default: ["#minecraft:small_flowers","#minecraft:flowers"]
+    "reviveItems": [
+      "#minecraft:small_flowers",
+      "#minecraft:flowers"
+    ],
+    // Rows of 9 slots in her personal inventory.
+    // Range: 1 to 6. Default: 3
+    "inventoryRows": 3,
+    // Affection lost when she is dismissed (she comes back at the next summon).
+    // Range: 0 to 1000. Default: 20
+    "dismissAffectionPenalty": 20
+  },
+
+  // How players get a Laura.
+  "summoning": {
+    // Say "I feel lonely" (in any supported language) to summon her.
+    // true or false. Default: true
+    "chatSummon": true,
+    // Permission level required for /laura summon and the chat summon. 0 = everyone.
+    // Range: 0 to 4. Default: 0
+    "summonPermissionLevel": 0,
+    // Cooldown between two summons for the same player.
+    // Range: 0 to 86400. Default: 5
+    "summonCooldownSeconds": 5
+  },
+
+  // Following her partner.
+  "follow": {
+    // She starts walking to you when you are further than this (blocks).
+    // Range: 2 to 64. Default: 7
+    "startDistance": 7.0,
+    // She stops when she is this close.
+    // Range: 1 to 32. Default: 3.5
+    "stopDistance": 3.5,
+    // She only teleports next to you when she is further than this (blocks). Closer than that, she walks.
+    // Range: 8 to 1024. Default: 128
+    "teleportDistance": 128.0,
+    // Also teleport when she has been stuck for stuckSeconds, even closer than teleportDistance.
+    // When off, she only tells you she is stuck; calling her ("come") still brings her if no path exists.
+    // true or false. Default: false
+    "teleportWhenStuck": false,
+    // She follows you to the Nether, the End and other dimensions.
+    // true or false. Default: true
+    "followAcrossDimensions": true,
+    // She tells you when she cannot reach you.
+    // true or false. Default: true
+    "complainWhenStuck": true,
+    // How long she must be stuck before complaining.
+    // Range: 3 to 600. Default: 10
+    "stuckSeconds": 10
+  },
+
+  // The "stay at home" mode.
+  "home": {
+    // How far she wanders around her home.
+    // Range: 2 to 64. Default: 12
+    "radius": 12,
+    // When sent home from further than this, she teleports instead of walking.
+    // Range: 8 to 100000. Default: 48
+    "teleportDistance": 48,
+    // At home, she lies down in a nearby bed at night.
+    // true or false. Default: true
+    "sleepAtNight": true
+  },
+
+  // Behaviors and random events. Set a timer to 0 to disable it.
+  "personality": {
+    // Average minutes between two random messages.
+    // Range: 0 to 1440. Default: 10
+    "chatterMinutes": 10,
+    // Average minutes between two "Do you still love me?" questions.
+    // Range: 0 to 1440. Default: 15
+    "loveCheckMinutes": 15,
+    // Time you have to answer her.
+    // Range: 5 to 600. Default: 30
+    "loveAnswerSeconds": 30,
+    // She complains about rain, thunder and dark nights.
+    // true or false. Default: true
+    "weatherComplaints": true,
+    // Rare fart sound with a smoke puff. Yes, really.
+    // true or false. Default: true
+    "farts": true,
+    // Average minutes between two farts.
+    // Range: 1 to 1440. Default: 20
+    "fartMinutes": 20,
+    // Now and then she playfully hits you, then apologizes.
+    // true or false. Default: true
+    "playfulHit": true,
+    // Minutes between two playful hits.
+    // Range: 1 to 1440. Default: 60
+    "playfulHitMinutes": 60,
+    // Villagers run away from her when she walks around with you.
+    // true or false. Default: true
+    "jealousOfVillagers": true,
+    // She dances when a jukebox plays music nearby.
+    // true or false. Default: true
+    "danceToJukebox": true,
+    // She greets you when you join the world.
+    // true or false. Default: true
+    "greetOnJoin": true,
+    // She worries when your health is low.
+    // true or false. Default: true
+    "worryWhenOwnerHurt": true,
+    // Health fraction under which she worries.
+    // Range: 0.05 to 0.95. Default: 0.3
+    "ownerHealthThreshold": 0.3,
+    // When you are hurt and hungry, she gives you food from her inventory.
+    // true or false. Default: true
+    "feedOwner": true,
+    // When you die near her, she collects your items and gives them back.
+    // true or false. Default: true
+    "keepOwnerItemsOnDeath": true,
+    // Celebrate every N in-game days together. 0 disables it.
+    // Range: 0 to 3650. Default: 7
+    "anniversaryDays": 7,
+    // Hits from her partner before she sulks.
+    // Range: 1 to 100. Default: 3
+    "hitsBeforeSulking": 3,
+    // How long she sulks if you do not apologize.
+    // Range: 1 to 1440. Default: 3
+    "sulkMinutes": 3,
+    // Affection when she is summoned (0 to 1000).
+    // Range: 0 to 1000. Default: 500
+    "startAffection": 500,
+    // Now and then she plays an animation on her own (claps, snaps her fingers, hums, twirls, sneezes...) with its sound.
+    // true or false. Default: true
+    "spontaneousEmotes": true,
+    // Average seconds between two spontaneous animations.
+    // Range: 10 to 3600. Default: 90
+    "spontaneousEmoteSeconds": 90
+  },
+
+  // Her needs and desires, like a real (and very demanding) partner.
+  // Needs go from 100 (satisfied) to 0 (desperate). The minutes below are the time a need takes to go from full to empty.
+  "needs": {
+    // Enable hunger, energy, fun, attention and hygiene. If false she never needs anything (and heals with regenPerSecond only).
+    // true or false. Default: true
+    "enabled": true,
+    // How demanding she is. CHILL: calm companion. NORMAL. NEEDY. UNBEARABLE: the real experience (default).
+    // One of: CHILL, NORMAL, NEEDY, UNBEARABLE. Default: UNBEARABLE
+    "annoyance": "UNBEARABLE",
+    // Hunger: feed her (right click with food) or let her eat from her inventory.
+    // Range: 1 to 10080. Default: 40
+    "hungerMinutes": 40,
+    // Energy: she recovers it by sleeping.
+    // Range: 1 to 10080. Default: 60
+    "energyMinutes": 60,
+    // Fun: dancing, music, gifts, exploring new places, emotes.
+    // Range: 1 to 10080. Default: 30
+    "funMinutes": 30,
+    // Attention: talk to her, hug her, kiss her, compliment her, stay close.
+    // Range: 1 to 10080. Default: 20
+    "attentionMinutes": 20,
+    // Hygiene: water, rain or a bath refresh her.
+    // Range: 1 to 10080. Default: 120
+    "hygieneMinutes": 120,
+    // Health regenerated every second while her hunger is above 60.
+    // Range: 0 to 1000. Default: 0.5
+    "healWhenFedPerSecond": 0.5,
+    // She slowly loses health when her hunger is at 0.
+    // true or false. Default: true
+    "starvationHurts": true,
+    // If false, starvation never takes her below 1 health.
+    // true or false. Default: false
+    "starvationCanKill": false,
+    // She eats the food stored in her inventory when she is hungry.
+    // true or false. Default: true
+    "autoEat": true,
+    // When starving, she looks for food in nearby chests and barrels.
+    // true or false. Default: true
+    "searchFoodInContainers": true,
+    // When starving and next to her partner, she steals food from their inventory.
+    // true or false. Default: true
+    "stealFood": true,
+    // She regularly wants something: an item, a place, an activity. Fulfil it before the deadline!
+    // true or false. Default: true
+    "desires": true,
+    // Average minutes between two desires.
+    // Range: 1 to 1440. Default: 12
+    "desireMinutes": 12,
+    // Time you have to fulfil a desire.
+    // Range: 1 to 1440. Default: 15
+    "desireDeadlineMinutes": 15,
+    // When she is unhappy she sometimes refuses an order (asking twice always works). The chance depends on the annoyance level.
+    // true or false. Default: true
+    "refuseOrders": true,
+    // She comments on what you do: mining, fighting, eating without her, going AFK...
+    // true or false. Default: true
+    "commentActivities": true,
+    // She gets jealous when you chat with other players.
+    // true or false. Default: true
+    "jealousOfPlayers": true,
+    // Minutes without moving before she decides you are ignoring her.
+    // Range: 1 to 1440. Default: 5
+    "afkMinutes": 5,
+    // The same kind of gift or favorite food makes her fonder only once in this time, per companion.
+    // In between she still takes the gift and eats the food, and a wish is still fulfilled, but she gains no affection and gives nothing back. 0 = no limit.
+    // Range: 0 to 86400. Default: 300
+    "giftCooldownSeconds": 300,
+    // A hug makes her fonder only once in this time, and so does a kiss, per companion.
+    // In between she still hugs and kisses back, her need for attention is still met and the advancements still count. 0 = no limit.
+    // Range: 0 to 86400. Default: 60
+    "cuddleCooldownSeconds": 60
+  },
+
+  // Fighting.
+  "combat": {
+    // PASSIVE: she avoids monsters. DEFENSIVE: she protects you. AGGRESSIVE: she also attacks nearby monsters.
+    // One of: PASSIVE, DEFENSIVE, AGGRESSIVE. Default: PASSIVE
+    "defaultMode": "PASSIVE",
+    // She hits back anyone (except her partner) who hits her, unless she is PASSIVE.
+    // true or false. Default: true
+    "retaliate": true,
+    // She may fight other players, their companions and their pets, to defend her partner or herself.
+    // Only where the server allows it: never when PvP is off, never against a teammate without friendly fire.
+    // false = she never fights a player or anything that belongs to a player.
+    // true or false. Default: true
+    "attackPlayers": true,
+    // Where the server forbids fights between two players (PvP off, same team without friendly fire),
+    // the other player, their companions and their pets cannot hurt her either. Creative mode players still can.
+    // true or false. Default: true
+    "shieldWithoutPvp": true
+  },
+
+  // Asking Laura to bring you things.
+  "fetch": {
+    // Enable the fetch action.
+    // true or false. Default: true
+    "enabled": true,
+    // Search radius around her, in blocks.
+    // Range: 4 to 64. Default: 24
+    "radius": 24,
+    // She may take the item from nearby chests, barrels and other containers.
+    // true or false. Default: true
+    "fromContainers": true,
+    // She may harvest blocks listed in the lauramod:fetch_harvestable block tag (logs, flowers, crops...). Respects the mobGriefing game rule.
+    // true or false. Default: true
+    "breakBlocks": true,
+    // She replants the crops she harvests.
+    // true or false. Default: true
+    "replantCrops": true,
+    // Maximum number of items per request.
+    // Range: 1 to 576. Default: 64
+    "maxItems": 64,
+    // She gives up after this time.
+    // Range: 10 to 600. Default: 60
+    "timeoutSeconds": 60
+  },
+
+  // Jobs: lumberjack (fells trees) and farmer (takes care of a field). Both respect the mobGriefing game rule.
+  "work": {
+    // Enable jobs.
+    // true or false. Default: true
+    "enabled": true,
+    // Default size of her work area around the place you give the order.
+    // Range: 3 to 64. Default: 10
+    "defaultRadius": 10,
+    // Largest work area a player can ask for.
+    // Range: 3 to 64. Default: 24
+    "maxRadius": 24,
+    // Only fell trees that have natural leaves, never logs used in builds.
+    // true or false. Default: true
+    "onlyNaturalTrees": true,
+    // Also clear the leaves of a felled tree (drops saplings, apples and sticks right away).
+    // true or false. Default: true
+    "breakLeaves": true,
+    // Plant a sapling where the tree stood.
+    // true or false. Default: true
+    "replantSaplings": true,
+    // Safety limit: logs cut in one tree.
+    // Range: 1 to 2000. Default: 200
+    "maxLogsPerTree": 200,
+    // As a farmer, sow empty farmland with seeds from her inventory.
+    // true or false. Default: true
+    "plantEmptyFarmland": true,
+    // As a farmer, use bone meal from her inventory on growing crops.
+    // true or false. Default: true
+    "useBoneMeal": true,
+    // Store the harvest in a chest or barrel inside the work area.
+    // true or false. Default: true
+    "depositInChests": true,
+    // Keep working at night instead of going to bed.
+    // true or false. Default: false
+    "workAtNight": false,
+    // Work speed. 200 = twice as fast.
+    // Range: 10 to 1000. Default: 100
+    "speedPercent": 100
+  },
+
+  // Gagging her with hay (right click her with a gag item).
+  "gag": {
+    // Enable the gag.
+    // true or false. Default: true
+    "enabled": true,
+    // Items that gag her. Item ids or #tags.
+    // List of text values. Default: ["minecraft:hay_block"]
+    "gagItems": [
+      "minecraft:hay_block"
+    ],
+    // Items that remove the gag. Sneaking with an empty hand works too.
+    // List of text values. Default: ["minecraft:shears"]
+    "ungagItems": [
+      "minecraft:shears"
+    ],
+    // She removes the gag herself after this time. 0 = never.
+    // Range: 0 to 86400. Default: 300
+    "durationSeconds": 300,
+    // Affection lost when gagged.
+    // Range: 0 to 1000. Default: 15
+    "affectionPenalty": 15
+  },
+
+  // Chat and languages.
+  "dialogue": {
+    // Proximity chat: she only hears you, and you only hear her, within this distance in blocks and in the same dimension.
+    // Commands (/laura come, /laura where) and Laura's Heart still work from anywhere.
+    // Range: 4 to 512. Default: 64
+    "chatRange": 64,
+    // If true, chat orders must contain her name ("Laura, follow me").
+    // true or false. Default: false
+    "requireName": false,
+    // Language used when a player's language has no dialogue file.
+    // Text. Default: "en_us"
+    "fallbackLanguage": "en_us",
+    // If false she understands chat in each player's own language plus English (fewer false matches). If true, in every language she knows.
+    // true or false. Default: false
+    "matchAllLanguages": false,
+    // Force one dialogue language for everyone (for example fr_fr). Empty = each player's own language.
+    // Text. Default: ""
+    "forcedLanguage": "",
+    // false: files in config/lauramod/dialogues add lines to the built-in ones. true: they replace them.
+    // true or false. Default: false
+    "customDialoguesReplace": false,
+    // Color of her name in chat (a Minecraft color name or #RRGGBB).
+    // Text. Default: "light_purple"
+    "nameColor": "light_purple",
+    // Show what she says in a bubble above her head.
+    // true or false. Default: true
+    "speechBubbles": true
+  },
+
+  // Skins players can give her.
+  "skins": {
+    // Skin of a newly summoned Laura. builtin:<name>, server:<file name>, url:<link> or player:<name>.
+    // Text. Default: "builtin:laura"
+    "defaultSkin": "builtin:laura",
+    // Allow skins from an internet address.
+    // true or false. Default: true
+    "allowUrlSkins": true,
+    // Domains allowed for URL skins (sub-domains included). Put "*" to allow every domain.
+    // List of text values. Default: ["textures.minecraft.net","i.imgur.com","s.namemc.com","namemc.com","mc-heads.net","minotar.net","crafatar.com","raw.githubusercontent.com","cdn.discordapp.com","media.discordapp.net"]
+    "urlDomainWhitelist": [
+      "textures.minecraft.net",
+      "i.imgur.com",
+      "s.namemc.com",
+      "namemc.com",
+      "mc-heads.net",
+      "minotar.net",
+      "crafatar.com",
+      "raw.githubusercontent.com",
+      "cdn.discordapp.com",
+      "media.discordapp.net"
+    ],
+    // Allow copying the skin of any Minecraft account by name.
+    // true or false. Default: true
+    "allowPlayerNameSkins": true,
+    // Allow players to upload a skin file to the server (drag and drop in the skin screen).
+    // true or false. Default: true
+    "allowUploads": true,
+    // Maximum size of a skin file, in kilobytes.
+    // Range: 8 to 4096. Default: 256
+    "maxSkinKb": 256,
+    // Skin files one player may keep on the server. Uploading a file with the same name replaces it.
+    // Range: 1 to 1000. Default: 10
+    "maxUploadsPerPlayer": 10,
+    // Allow players other than her partner to change her skin.
+    // true or false. Default: false
+    "othersCanChangeSkin": false
+  },
+
+  // Custom Blockbench models (.bbmodel or .geo.json) from config/lauramod/models.
+  "models": {
+    // Allow custom models.
+    // true or false. Default: true
+    "allowCustomModels": true,
+    // Allow players to upload their own model files to the server.
+    // true or false. Default: false
+    "allowUploads": false,
+    // Maximum size of a model file, in kilobytes.
+    // Range: 16 to 16384. Default: 2048
+    "maxModelKb": 2048,
+    // Model files one player may keep on the server. Uploading a file with the same name replaces it.
+    // Range: 1 to 1000. Default: 3
+    "maxUploadsPerPlayer": 3,
+    // Model of a newly summoned Laura. Empty = the player-like default model.
+    // Text. Default: ""
+    "defaultModel": ""
+  },
+
+  // Who can do what.
+  "permissions": {
+    // Allow other players to open her menu and give her orders.
+    // true or false. Default: false
+    "othersCanInteract": false,
+    // Permission level required for /laura reload and /laura admin.
+    // Range: 0 to 4. Default: 2
+    "reloadPermissionLevel": 2
+  }
+}
