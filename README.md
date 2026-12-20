@@ -41,7 +41,7 @@ Both packs shipped these files. Gameplay and compatibility settings come from Mo
 Monifactory uses FancyMenu for more than its title screen. It also runs the **Pack Mode Switcher** (Normal/Hard/Expert), the restart prompts and the credits screen. These need MoniLabs' custom FancyMenu actions.
 
 - **Removed:** `moni-main.txt` (the Monifactory title screen) and `moni-startup.txt` (the Drippy loading overlay).
-- **Added:** Freak Craft's `title_freakscreen_layout.txt` and its assets.
+- **Added:** Freak Craft's `title_freakscreen_layout.txt` and its assets, converted to FancyMenu 3.8.1's layout format. The slideshow background, buttons, images and music are kept. The falling-leaves overlay was dropped, because overlays only exist in FancyMenu 3.9.
 - **Kept from Monifactory:** `custom_gui_screens.txt`, `pack_mode_switcher_layout.txt`, `restart-game_layout_*.txt`, `pack_credit_screen_layout.txt`, `moni-other.txt`, `moni-main-bases.txt`, plus their assets and locals.
 - **New:** a **"Pack Mode"** button in the bottom-left of Freak Craft's title screen. It opens Monifactory's Pack Mode Switcher, which the old title screen used to provide.
 - The pack-mode, restart and credits screens still look like Monifactory. They're functional screens, not the main menu.
@@ -52,7 +52,7 @@ The rule was to keep the newer file (CurseForge file IDs only increase, so a hig
 | Mod | Monifactory file | Freak Craft file | Used |
 |---|---|---|---|
 | Collective | 9280926 | 9374378 | Freak Craft's (newer) |
-| FancyMenu | 7256735 | 9002946 | Freak Craft's (newer). Freak Craft's title layout needs it |
+| FancyMenu | 7256735 (3.8.1) | 9002946 (3.9.14) | **Monifactory's (older)**. 3.9.14 requires WATERMeDIA 3.x, but Monifactory's WaterFrames needs WATERMeDIA 2.1.37, so the game refused to start. 3.8.1 is also the version MoniLabs' pack-mode switcher was built for |
 | Sophisticated Backpacks | 7591542 | 9373688 | **Monifactory's (older)**. Exception, see below |
 | Sophisticated Core | 7591502 | 9373650 | **Monifactory's (older)**. Exception, see below |
 | 34 others | same file | same file | n/a |
@@ -81,7 +81,7 @@ Sophisticated Backpacks and Core stay on Monifactory's files because Sophisticat
 ### From Monifactory (so the look comes from Freak Craft)
 | Mod | Why |
 |---|---|
-| Drippy Loading Screen | Only drew Monifactory's branded loading screen, which Freak Craft doesn't have. It's also tied to the older FancyMenu. |
+| Drippy Loading Screen | Only drew Monifactory's branded loading screen. Freak Craft uses the plain Forge loading screen with its resource packs. |
 | Dark Mode Everywhere | Recolors every GUI dark, which overrides Freak Craft's GUI theme and resource packs. |
 
 ## Changed for compatibility
@@ -97,7 +97,7 @@ These are mild shortcuts or balance changes that I judged acceptable. Remove any
 - **Boss mods** (Souls-like Bosses, Exoframe, Mokel's Kinora, LegendRelics): they drop strong weapons but don't affect tech progression.
 
 ## Known risks and incompatibilities
-1. **FancyMenu upgrade vs MoniLabs.** MoniLabs registers the Pack Mode Switcher actions against Monifactory's older FancyMenu. If the game crashes with `fancymenu` or `monilabs` in the trace, or the Pack Mode buttons do nothing, set FancyMenu back to file **7256735**. Freak Craft's title screen may lose a few elements if you do.
+1. **FancyMenu:** resolved by staying on 3.8.1 (see versions above). If the title screen looks wrong or the Pack Mode button does nothing, send `latest.log`.
 2. **Shaders are on by default** (Solas) and **Distant Horizons** is installed. Combined with GregTech, expect heavy GPU and CPU load. If FPS is poor, toggle shaders off (K by default; see keybinds below) or turn Distant Horizons off in its settings.
 3. **Keybind clashes from Freak Craft's `options.txt`:** **G** (Curios, Wildfire Gender, Femboy/Laura emotes, Building Gadgets menu), **K** (shader toggle, Laura menu, LegendRelicLib), **C**, **H** and **J** (LegendRelicLib vs JourneyMap). Fix them in Controls (the Controlling mod has a conflict filter).
 4. **Default world type is Lost Cities** (from Monifactory). Freak Craft's structures and mobs still spawn outside the cities.
@@ -114,7 +114,8 @@ The pack comes as two zips:
 - **Errors compared to stock Monifactory:** nothing new comes from Monifactory's content. The new log lines all come from Freak Craft mods' own data that refers to mods not in the pack (Touhou Little Maid Spell loot tables, Valentine's Pepsi advancements, Spawn Balance Utility mob lists, a few tags). Freak Craft has the same lines on its own, and they're harmless.
 - **Two crashes found and fixed:** **Rainbows!** and **Enhanced Celestials 2: Shader Support** crash a dedicated server, so they're client-only now.
 - **Fresh install:** `install.sh` was run in an empty folder and the result booted with `start.sh`.
-- **Not tested here:** `install.bat`/`install.ps1` (Windows) and the client itself (no display available). The client is where the FancyMenu/MoniLabs risk is.
+- **Client dependency check:** all 356 client jars were checked the way Forge checks them at startup, including optional dependencies that are present. Nothing is missing or the wrong version. (This check reproduced the FancyMenu/WATERMeDIA crash before the fix.)
+- **Not tested here:** `install.bat`/`install.ps1` (Windows) and actually launching the client (no display available).
 
 **Client-only mods** (in the client pack, left out of the server):
 - AmbientSounds 6 (by CreativeMD)
