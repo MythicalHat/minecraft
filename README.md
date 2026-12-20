@@ -123,6 +123,19 @@ The actual client was run against the dedicated server: a real Microsoft account
 - **Test-only settings, not shipped:** shaders off, Connectivity `disconnectTimeout` raised to 600 and render distance 8. These were only needed because client and server shared one slow 7 GB machine.
 - **Not testable here:** sound (no audio device). At 1280×720 the Freak Craft logo is cropped at the top, because Freak Craft's layout was designed for 1440p; it fits at 1080p and above.
 
+## Automation and race-condition tests (Dec 20, 2026)
+These ran on the dedicated server using `tools/racelab.py` and `tools/racelab2.py`. Every test counted items exactly, with no players online.
+- **Chunk loading races:**
+  - **Setup:** three 7-hopper lines carried 320 items each across a chunk border into a vanilla chest, a Sophisticated Storage chest and a Functional Storage drawer. At the same time, four GregTech LV electric furnaces on creative power smelted 32 items each, on both sides of the border, with auto-output into chests.
+  - **Stress:** the border chunk was unloaded and reloaded **50 times** while all of this ran.
+  - **Result:** every line delivered exactly 320 and every furnace exactly 32. The server stayed at 20 TPS.
+- **Hard crash mid-work (`kill -9` one second after a background save):** the world came back from the previous completed save, so recent progress was rolled back. **No items were duplicated or lost.** This is normal Minecraft behavior; stop the server with `stop`, and FTB Backups is included.
+- **Breaking a furnace mid-recipe:** it dropped exactly its contents plus the machine. The one item being smelted is consumed when the recipe starts, which is normal for GregTech.
+- **Pistons:** they can't move GregTech machines, the AE2 controller, Sophisticated/Functional Storage, vanilla chests or GregTech super chests, so storage can't be duplicated by pushing it.
+- **Place/break spam:** 300 machine and storage blocks were placed and removed in 8.5 s. No leftover block data, and the server stayed at 20 TPS.
+- **TNT next to full chests, a GregTech machine and a Sophisticated chest:** exactly 1,728 diamonds and 1,728 emeralds dropped, plus every block.
+- **Not covered:** fast clicking in GUIs (shift-click spam, closing a GUI while the machine is broken). That needs a player client.
+
 ## Kept, with notes
 These are mild shortcuts or balance changes that I judged acceptable. Remove any you don't want.
 - **FTB Ultimine:** vein mining (key: `` ` ``).
