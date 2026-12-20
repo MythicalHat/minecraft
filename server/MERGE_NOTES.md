@@ -134,7 +134,17 @@ These ran on the dedicated server using `tools/racelab.py` and `tools/racelab2.p
 - **Pistons:** they can't move GregTech machines, the AE2 controller, Sophisticated/Functional Storage, vanilla chests or GregTech super chests, so storage can't be duplicated by pushing it.
 - **Place/break spam:** 300 machine and storage blocks were placed and removed in 8.5 s. No leftover block data, and the server stayed at 20 TPS.
 - **TNT next to full chests, a GregTech machine and a Sophisticated chest:** exactly 1,728 diamonds and 1,728 emeralds dropped, plus every block.
-- **Not covered:** fast clicking in GUIs (shift-click spam, closing a GUI while the machine is broken). That needs a player client.
+
+### Real-client GUI tests (Dec 20, 2026)
+A real signed-in client ran on the server in survival, with clicks and keys sent through xdotool. Every item was counted after each test (`tools/racegui.py`).
+- **Vanilla chest, 1,728 iron ingots:** shift-clicked out, back and out again as fast as the client accepts input. **1,728/1,728.**
+- **Shift-click spam while a hopper drains the same chest:** counted with the hopper locked, **1,728/1,728**.
+- **Chest destroyed with its screen open:** half shift-clicked out, a stack held on the cursor, the chest destroyed, then the stale screen spam-clicked. Inventory plus drops: **1,728/1,728**.
+- **Sophisticated Storage chest:** three rounds of shift-click spam, then destroyed with a stack on the cursor and the stale screen clicked. **320/320**.
+- **GregTech LV electric furnace screen:** items shift-clicked in, smelted, input and output slots spam-clicked, then the machine destroyed with its screen open. **128/128** (cobblestone + stone).
+- **Notes:**
+  - A Sophisticated Storage chest replaced by `/setblock` (or broken without its own pick-up behavior) drops its contents on the ground, unlike a vanilla chest. That's expected, not a duplication.
+  - After a server-side `/clear` while items are being picked up, the client can briefly show **ghost items** that the server says aren't there. They disappear on the next inventory sync (opening any screen), so they can't be used.
 
 ## Kept, with notes
 These are mild shortcuts or balance changes that I judged acceptable. Remove any you don't want.
