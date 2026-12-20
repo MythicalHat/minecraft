@@ -6,7 +6,7 @@
 
 **Base:** Minecraft 1.20.1, Forge 47.4.28. Both packs already used this Forge version.
 
-**Result:** 402 mods. 220 come from Monifactory and 182 are only in Freak Craft. 38 mods were in both packs; each appears once.
+**Result:** 401 mods. 220 come from Monifactory and 181 are only in Freak Craft. 38 mods were in both packs; each appears once.
 
 Install it in CurseForge with **Create Custom Profile → Import** and pick `Monifactory-x-Freak-Craft-0.14.1-fc1.0.1.zip`. Give the game **10–12 GB of RAM**.
 
@@ -76,6 +76,7 @@ Sophisticated Backpacks and Core stay on Monifactory's files because Sophisticat
 | Xaero's Minimap / World Map | Duplicates JourneyMap + FTB Chunks. Monifactory's JourneyMap integration shows GT ore veins. |
 | Corail Tombstone | Conflicts with Monifactory's Corpse mod: two grave systems fight over death drops. |
 | Inventory Sorter | Duplicates Inventory Tweaks Refoxed. Both sort on middle-click. |
+| Mutant Iceologer | Every player who joins a server gets kicked: the mod sends empty player data at login (`Cannot invoke CompoundTag... because "nbt" is null`). Found in the real client/server join test. |
 | New Cars [Immersive Vehicles] | An add-on for Immersive Vehicles, which neither pack includes, so it never did anything. Its CurseForge download also returns 404, which stops Prism from importing the pack. |
 
 ### From Monifactory (so the look comes from Freak Craft)
@@ -107,6 +108,21 @@ These tests ran on the dedicated server, with Forge 47.4.28 and a Lost Cities wo
 - **Client:** loaded all 368 mod IDs plus every KubeJS startup and client script with 0 errors, and loaded Freak Craft's resource packs, including the inventory picture and sound packs, in Freak Craft's order.
   - It couldn't draw a frame here: HeadlessMC's no-graphics mode can't run Embeddium, so the title screen and joining a server are untested.
 
+## Real client + server join test (Dec 20, 2026)
+The actual client was run against the dedicated server: a real Microsoft account, Mesa software OpenGL 4.5 on a virtual display, both on one machine.
+- **What works:**
+  - **Title screen:** Freak Craft's title screen, with the **Pack Mode** button opening Monifactory's Normal/Hard/Expert switcher.
+  - **Joining:** joining via "Goon Together" (Multiplayer), then MCA's first-join character screens.
+  - **In game:** the Lost Cities world, Freak Craft's HUD, JourneyMap, and the **Freak Craft inventory picture** with EMI and the Femboy Mod cosmetics panel.
+  - **Gameplay:** GregTech and AE2 blocks, modded mobs fighting and creepers exploding. The server stayed at 20 TPS with no server errors.
+- **Fixed after the test found it:**
+  1. **Title screen buttons missing.** FancyMenu 3.9 writes `advanced_posx/posy/width/height = -2147483648` to mean "not set", and 3.8.1 reads that as a position 2 billion pixels off-screen. All 18 of those lines were removed from `title_freakscreen_layout.txt`.
+  2. **"Mismatched mod channel list".** Chisels & Bits, Hud Texts and Project Red Illumination have to be on **both** sides, so they're now in the server pack. Chisels & Bits, Project Red Illumination and Spawncap Control Utility are now **required** in the client manifest, so no launcher installs them disabled.
+  3. **"Missing tag femboymod:ears / femboymod:bugs".** This is a Femboy Mod bug that breaks joining *any* server, Freak Craft alone included: it syncs its set bonuses, cosmetic stats and drip damage to clients during login, before the client has tags. `kubejs/data/femboymod/femboymod/` overrides the 7 affected files with explicit item and mob lists instead of tags; the effect is identical. If Femboy Mod is updated, re-run `tools/fix_femboy_registries.py`.
+  4. **Mutant Iceologer removed** (see "Mods left out").
+- **Test-only settings, not shipped:** shaders off, Connectivity `disconnectTimeout` raised to 600 and render distance 8. These were only needed because client and server shared one slow 7 GB machine.
+- **Not testable here:** sound (no audio device). At 1280×720 the Freak Craft logo is cropped at the top, because Freak Craft's layout was designed for 1440p; it fits at 1080p and above.
+
 ## Kept, with notes
 These are mild shortcuts or balance changes that I judged acceptable. Remove any you don't want.
 - **FTB Ultimine:** vein mining (key: `` ` ``).
@@ -125,7 +141,7 @@ These are mild shortcuts or balance changes that I judged acceptable. Remove any
 ## Server pack and test results (Dec 20, 2026)
 The pack comes as two zips:
 - **`...-client.zip`:** import this into CurseForge (manifest + overrides), as before.
-- **`...-server.zip`:** a dedicated server. It downloads Forge and the 331 server mods from CurseForge's CDN and checks each file's SHA-1 against the exact jar that was tested. See `README-SERVER.md` inside.
+- **`...-server.zip`:** a dedicated server. It downloads Forge and the 333 server mods from CurseForge's CDN and checks each file's SHA-1 against the exact jar that was tested. See `README-SERVER.md` inside.
 
 **What was tested:** the server was booted on Forge 47.4.28 / Java 17 (Temurin), and a Lost Cities world was generated.
 - **Server boot:** reaches `Done` in about 110 s on a 2-core machine.

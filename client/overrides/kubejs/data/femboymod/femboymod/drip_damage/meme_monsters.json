@@ -1,0 +1,14 @@
+{
+  "attackers": [
+    "femboymod:caffeinated_zombie",
+    "femboymod:hissy_cat"
+  ],
+  "multiplier_by_tier": [
+    1.0,
+    0.95,
+    0.85,
+    0.75,
+    0.65,
+    0.55
+  ]
+}

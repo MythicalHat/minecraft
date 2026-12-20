@@ -1,0 +1,54 @@
+{
+  "pieces": [
+    [
+      "femboymod:cat_ears",
+      "femboymod:fox_ears",
+      "femboymod:bunny_ears",
+      "femboymod:bear_ears",
+      "femboymod:wolf_ears",
+      "femboymod:cat_ear_headphones"
+    ],
+    [
+      "femboymod:oversized_hoodie",
+      "femboymod:cat_ear_hoodie",
+      "femboymod:pumpkin_hoodie"
+    ],
+    "femboymod:pleated_skirt",
+    [
+      "femboymod:programming_socks",
+      "femboymod:fishnet_tights"
+    ]
+  ],
+  "scaling_per_tier": 0.1,
+  "effects": [
+    {
+      "effect": {
+        "type": "femboymod:attribute",
+        "attribute": "minecraft:generic.movement_speed",
+        "amount": 0.05,
+        "operation": "add_multiplied_total"
+      }
+    },
+    {
+      "effect": {
+        "type": "femboymod:particles",
+        "particle": {
+          "type": "minecraft:heart"
+        },
+        "interval": 30,
+        "count": 1,
+        "spread": 0.4
+      }
+    },
+    {
+      "effect": {
+        "type": "femboymod:follow_passive",
+        "radius": 8,
+        "speed": 1.0,
+        "interval": 10,
+        "stop_distance": 3.0,
+        "max_followers": 3
+      }
+    }
+  ]
+}

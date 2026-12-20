@@ -11,7 +11,7 @@
    - **Windows:** double-click `install.bat`.
    - **Linux/macOS:** run `./install.sh`.
 
-   It downloads Forge 1.20.1-47.4.28 and the 331 server mods from CurseForge's CDN, and checks every file against the exact version that was tested. If a download fails, just run it again. It only fetches what's missing.
+   It downloads Forge 1.20.1-47.4.28 and the 333 server mods from CurseForge's CDN, and checks every file against the exact version that was tested. If a download fails, just run it again. It only fetches what's missing.
 3. Start the server once with `start.bat` (Windows) or `./start.sh` (Linux/macOS). It stops and creates `eula.txt`. Change it to `eula=true` to accept the [Minecraft EULA](https://aka.ms/MinecraftEULA).
 4. Start it again. The first boot takes a few minutes while KubeJS and GregTech build recipes.
 

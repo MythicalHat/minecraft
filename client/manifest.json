@@ -353,7 +353,7 @@
     {
       "projectID": 231095,
       "fileID": 7620767,
-      "required": false
+      "required": true
     },
     {
       "projectID": 912099,
@@ -1078,7 +1078,7 @@
     {
       "projectID": 229046,
       "fileID": 6868147,
-      "required": false
+      "required": true
     },
     {
       "projectID": 1528726,
@@ -1446,11 +1446,6 @@
       "required": true
     },
     {
-      "projectID": 947258,
-      "fileID": 5945048,
-      "required": true
-    },
-    {
       "projectID": 776121,
       "fileID": 7928803,
       "required": true
@@ -1483,7 +1478,7 @@
     {
       "projectID": 657824,
       "fileID": 4594067,
-      "required": false
+      "required": true
     },
     {
       "projectID": 527361,

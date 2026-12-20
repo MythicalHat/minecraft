@@ -1,0 +1,29 @@
+{
+  "drip": 16,
+  "effects": [
+    {
+      "effect": {
+        "type": "femboymod:glow_hostiles",
+        "radius": 24
+      }
+    },
+    {
+      "effect": {
+        "type": "femboymod:damage_bonus",
+        "targets": [
+          "minecraft:skeleton",
+          "minecraft:stray",
+          "minecraft:wither_skeleton",
+          "waifucraft:bogged_waifu",
+          "waifucraft:skeleton_waifu",
+          "waifucraft:stray_waifu",
+          "waifucraft:wither_skeleton_waifu",
+          "hmag:skeleton_girl",
+          "hmag:stray_girl",
+          "hmag:wither_skeleton_girl"
+        ],
+        "multiplier": 1.25
+      }
+    }
+  ]
+}

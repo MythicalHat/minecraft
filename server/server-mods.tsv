@@ -63,7 +63,6 @@ https://edge.forgecdn.net/files/5126/446/MobCatcher-Forge-1.20.1-1.3.1.jar	2fb45
 https://edge.forgecdn.net/files/5078/298/MobLassos-v8.0.1-1.20.1-Forge.jar	0586f2cdfe31d98824e4acf1556f9e070b5453da	MobLassos-v8.0.1-1.20.1-Forge.jar
 https://edge.forgecdn.net/files/7071/708/MonstersGirls_1.3.4.3_1.20.1.jar	422e7f88686f74a84116785ddf55622b4b22eb4b	MonstersGirls_1.3.4.3_1.20.1.jar
 https://edge.forgecdn.net/files/5338/457/MouseTweaks-forge-mc1.20.1-2.25.1.jar	d751153e722a4e014691c83f39f5b07c6ec5333c	MouseTweaks-forge-mc1.20.1-2.25.1.jar
-https://edge.forgecdn.net/files/5945/48/Mutant%20Iceologer%202.0.2.jar	b6922c916f99ccacdce04b22e334c30709a533c0	Mutant Iceologer 2.0.2.jar
 https://edge.forgecdn.net/files/7892/948/NaturesCompass-1.20.1-1.12.0-forge.jar	a8589de59cdd8fed9c29610e624063a2990e422b	NaturesCompass-1.20.1-1.12.0-forge.jar
 https://edge.forgecdn.net/files/5760/231/Not%20Enough%20Recipe%20Book-FORGE-0.4.1%2B1.20.1.jar	c0806369f4257149664904db44efc60bd1785c17	Not Enough Recipe Book-FORGE-0.4.1+1.20.1.jar
 https://edge.forgecdn.net/files/6274/623/OctoLib-FORGE-0.5.0.1%2B1.20.1.jar	9eab28baff36942e1c924489e34753df10f40208	OctoLib-FORGE-0.5.0.1+1.20.1.jar
@@ -76,6 +75,7 @@ https://edge.forgecdn.net/files/7731/17/Patchouli-1.20.1-85-FORGE.jar	d4614507d6
 https://edge.forgecdn.net/files/6274/231/Placebo-1.20.1-8.6.3.jar	e85f53de2e582a79ce25ff1df1e7b5b5fc08440f	Placebo-1.20.1-8.6.3.jar
 https://edge.forgecdn.net/files/4650/325/Prism-1.20.1-forge-1.0.5.jar	bcb4bbb1052f49ed4fe6e7d5d7f91f68d45c3fe3	Prism-1.20.1-forge-1.0.5.jar
 https://edge.forgecdn.net/files/6868/143/ProjectRed-1.20.1-4.21.0-core.jar	3c7a62527958c199fb30a08b37f1a634dfb6a715	ProjectRed-1.20.1-4.21.0-core.jar
+https://edge.forgecdn.net/files/6868/147/ProjectRed-1.20.1-4.21.0-illumination.jar	a1818c65f001d2dd7bfb16fab3c8c94c9abb0fbb	ProjectRed-1.20.1-4.21.0-illumination.jar
 https://edge.forgecdn.net/files/6868/148/ProjectRed-1.20.1-4.21.0-integration.jar	1b36e0dd14c852c76e8b719ecdf269f65dd5fc5d	ProjectRed-1.20.1-4.21.0-integration.jar
 https://edge.forgecdn.net/files/6868/149/ProjectRed-1.20.1-4.21.0-transmission.jar	df540136f2ddb27c046ff71a1058716152f3065f	ProjectRed-1.20.1-4.21.0-transmission.jar
 https://edge.forgecdn.net/files/9130/247/PuzzlesLib-v8.1.36-1.20.1-Forge.jar	d2e79bc84f0f2e75e3212ab236af08528117b213	PuzzlesLib-v8.1.36-1.20.1-Forge.jar
@@ -137,6 +137,7 @@ https://edge.forgecdn.net/files/5955/879/cherishedworlds-forge-6.1.7%2B1.20.1.ja
 https://edge.forgecdn.net/files/9194/435/chiikawa-forge-1.20.1-0.1.3-all.jar	041707c0b2580fcab1bac252dad4d27200041d02	chiikawa-forge-1.20.1-0.1.3-all.jar
 https://edge.forgecdn.net/files/5813/138/chipped-forge-1.20.1-3.0.7.jar	25ee2a0846059d8f21d28b94b7e0229b60cb5499	chipped-forge-1.20.1-3.0.7.jar
 https://edge.forgecdn.net/files/6639/933/chisel_chipped_integration-v1.1.6-1.20.1.jar	d8f3a48f768585a3f2b513f037929ac1e9f37b94	chisel_chipped_integration-v1.1.6-1.20.1.jar
+https://edge.forgecdn.net/files/7620/767/chisels-and-bits-forge-20.1.20.jar	aa88d268371df1d65abcf355ad2d69fa0ce7c603	chisels-and-bits-forge-20.1.20.jar
 https://edge.forgecdn.net/files/8462/759/chloride-FORGE-mc1.20.1-v1.8.1.jar	b42ae912055a962aeae80b97f08ee3517542026a	chloride-FORGE-mc1.20.1-v1.8.1.jar
 https://edge.forgecdn.net/files/7476/570/citadel-2.6.3-1.20.1.jar	fb0b1fa96ce28e4be77b38ad95d83c3da7ec8316	citadel-2.6.3-1.20.1.jar
 https://edge.forgecdn.net/files/9050/749/classical_music_disc-0.5-forge-1.20.1.jar	c0cd608d5247e0d8a774f8812760929c7b66f7c8	classical_music_disc-0.5-forge-1.20.1.jar
@@ -199,6 +200,7 @@ https://edge.forgecdn.net/files/8652/565/gtopt-0.1.4.jar	98cdf8043433541e751dd1a
 https://edge.forgecdn.net/files/8204/776/guideme-20.1.15.jar	3d432fc99cefcfd17a12635d2d220f09a069f1c7	guideme-20.1.15.jar
 https://edge.forgecdn.net/files/8819/859/hmag-forge-mc1.20.1-9.0.38.jar	b3b654e321c5843758383730f3b97e276270a3a1	hmag-forge-mc1.20.1-9.0.38.jar
 https://edge.forgecdn.net/files/5781/508/hotdog_delight-0.3.jar	ce5b9ac4115054d2abb50bc9c8b211a838557cd9	hotdog_delight-0.3.jar
+https://edge.forgecdn.net/files/5955/62/hud_texts_v3.2_1.20.1_%5bFORGE%5d.jar	378dce93f96682f82109f5ec446833c82edab288	hud_texts_v3.2_1.20.1_[FORGE].jar
 https://edge.forgecdn.net/files/8465/155/huge-structure-blocks-forge-1.1.10.jar	a79c4645c1bfda2a18c8a019db1137f4353604af	huge-structure-blocks-forge-1.1.10.jar
 https://edge.forgecdn.net/files/5992/891/humancompanions-1.20.1-1.7.6.jar	52adf33a80e42bbd16d288a83c002b7f60708d85	humancompanions-1.20.1-1.7.6.jar
 https://edge.forgecdn.net/files/6000/481/iChunUtil-1.20.1-Forge-1.0.3.jar	6e7f110cb4ef9c22bf557cd54248546548d56c66	iChunUtil-1.20.1-Forge-1.0.3.jar

@@ -1,0 +1,22 @@
+{
+  "drip": 20,
+  "effects": [
+    {
+      "effect": {
+        "type": "femboymod:attribute",
+        "attribute": "minecraft:player.block_break_speed",
+        "amount": 0.15,
+        "operation": "add_multiplied_base"
+      }
+    },
+    {
+      "effect": {
+        "type": "femboymod:damage_bonus",
+        "targets": [
+          "femboymod:bug"
+        ],
+        "multiplier": 1.5
+      }
+    }
+  ]
+}

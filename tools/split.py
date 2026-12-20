@@ -8,10 +8,10 @@ allm, sides, out = Path(sys.argv[1]), json.load(open(sys.argv[2])), Path(sys.arg
 # client-only: Monifactory's own server-pack exclusions (minus Collective, which Freak's server mods need)
 # plus Freak Craft mods that are purely rendering / sound / HUD / zoom.
 CLIENT_ONLY_NAMES = [
-    "BadOptimizations", "Chisels & Bits", "Embeddium", "ExtraAE2RecipeTransfers", "FancyMenu", "Forge CIT",
-    "GregTech Molecule Drawings", "Legendary Tooltips", "Oculus", "Project Red - Illumination", "WATERMeDIA", "Zume",
+    "BadOptimizations", "Embeddium", "ExtraAE2RecipeTransfers", "FancyMenu", "Forge CIT",
+    "GregTech Molecule Drawings", "Legendary Tooltips", "Oculus", "WATERMeDIA", "Zume",
     "Cinematic Zoom", "Just Zoom", "Sound Physics Remastered", "AmbientSounds", "[EMF] Entity Model Features",
-    "[ETF] Entity Texture Features", "Distant Horizons", "Hud Texts", "Enchantment Descriptions", "Pop-up Emotes",
+    "[ETF] Entity Texture Features", "Distant Horizons", "Enchantment Descriptions", "Pop-up Emotes",
     "Clapping Cat Meme", "Rainbows", "Enhanced Celestials 2: Shader Support",
 ]
 def is_client(v):
