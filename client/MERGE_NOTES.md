@@ -212,7 +212,7 @@ Goal: hold the client at **5–7 GB of total RAM** in mid/late-game play.
 **What changed in the pack**
 | Change | Why |
 |---|---|
-| New resource pack **Moni x Freak Low-Memory Textures** at the top of the list | Several Freak Craft mods and packs ship 2048–4096 px block, item, painting and bed textures, and one has an 11,776 px animation strip. Minecraft packs these into its texture atlases, so the block atlas and the bed atlas were each 16384×8192. The pack holds downscaled copies of 167 such textures: blocks/items 256 px (animations 256 px per frame), paintings and beds 512 px, vanilla GUI screens 1024 px. The **Freak inventory picture (1024 px) is not changed**. Mod GUIs and mob skins are untouched. |
+| New resource pack **Moni x Freak Low-Memory Textures** at the top of the list | Several Freak Craft mods and packs ship 2048–4096 px block, item, painting and bed textures, and one has an 11,776 px animation strip. Minecraft packs these into its texture atlases, so the block atlas and the bed atlas were each 16384×8192. The pack holds downscaled copies of 166 such textures: blocks/items 256 px (animations 256 px per frame), paintings and beds 512 px, vanilla GUI screens 1024 px. The **Freak inventory picture (1024 px) is not changed**. Mod GUIs and mob skins are untouched. |
 | Distant Horizons: worker threads 12 → **4**, LOD radius 256 → **128** chunks | Freak Craft's settings were very heavy. |
 | Vanilla render / simulation distance 16/12 → **12/8** | Distant Horizons draws the far terrain. Fewer real chunks are kept in memory. You can raise these in Video Settings. |
 | `recommendedRam` 10240 → **5120** | Monifactory's 10 GB was far more than the client needs (Freak Craft used 6969). |

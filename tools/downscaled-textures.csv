@@ -1,0 +1,167 @@
+source,texture,original,new
+BrizzlesAnimePaintings,painting/burning_city.png,640x512,512x410
+BrizzlesAnimePaintings,painting/dark_moon.png,640x512,512x410
+BrizzlesAnimePaintings,painting/dog_girl.png,640x512,512x410
+BrizzlesAnimePaintings,painting/dragonball_duo.png,640x512,512x410
+BrizzlesAnimePaintings,painting/goku.png,640x512,512x410
+BrizzlesAnimePaintings,painting/kakashi_dogs.png,640x512,512x410
+BrizzlesAnimePaintings,painting/mewtwo_like.png,512x640,410x512
+BrizzlesAnimePaintings,painting/naruto_fire.png,640x512,512x410
+BrizzlesAnimePaintings,painting/new_manga_cover.png,640x512,512x410
+BrizzlesAnimePaintings,painting/pikachu_graffiti.png,640x512,512x410
+BrizzlesAnimePaintings,painting/pirate_in_tavern.png,640x512,512x410
+BrizzlesAnimePaintings,painting/power_char.png,640x512,512x410
+BrizzlesAnimePaintings,painting/ready_to_fight.png,640x512,512x410
+BrizzlesAnimePaintings,painting/sad_war.png,640x512,512x410
+BrizzlesAnimePaintings,painting/sasuke_naga.png,640x512,512x410
+BrizzlesAnimePaintings,painting/superhero.png,640x512,512x410
+BrizzlesAnimePaintings,painting/training_by_night.png,640x512,512x410
+bunny_girl_senpai_paintings,painting/bunny_girls.png,606x391,512x330
+bunny_girl_senpai_paintings,painting/futaba_blushing.png,623x351,512x288
+bunny_girl_senpai_paintings,painting/key_visual.png,291x518,288x512
+bunny_girl_senpai_paintings,painting/lunch.png,591x333,512x288
+bunny_girl_senpai_paintings,painting/mai_1x_2.png,334x594,288x512
+bunny_girl_senpai_paintings,painting/mai_bunnygirl.png,331x587,289x512
+bunny_girl_senpai_paintings,painting/rio_futaba.png,567x567,512x512
+bunny_girl_senpai_paintings,painting/sakuta.png,587x587,512x512
+bunny_girl_senpai_paintings,painting/sakuta_and_mai.png,566x319,512x289
+bunny_girl_senpai_paintings,painting/sakuta_and_mai_2x_1.png,612x344,512x288
+bunny_girl_senpai_paintings,painting/sakuta_and_mai_night.png,637x359,512x289
+bunny_girl_senpai_paintings,painting/sakuta_slap.png,518x292,512x289
+bunny_girl_senpai_paintings,painting/tie.png,566x319,512x289
+DDLC,item/corruptedmonika.png,566x604,240x256
+DDLC,item/logo_de_ddlc_plus.png,500x500,256x256
+DDLC,item/newcorruptedmonikaspawn.png,378x521,192x256
+DDLC,item/newmonika.png,515x610,224x256
+DDLC,item/newnatsuki2.png,549x600,240x256
+DDLC,item/newyuri.png,489x590,208x256
+DDLC,item/sayorinewmodel.png,503x591,224x256
+DDLC,painting/all.png,1024x576,512x288
+DDLC,painting/all_selfie.png,728x410,512x288
+DDLC,painting/m.png,751x1064,361x512
+DDLC,painting/m_2.png,1190x1684,362x512
+DDLC,painting/monika_face.png,640x360,512x288
+DDLC,painting/monika_wallpaper.png,1920x1080,512x288
+DDLC,painting/n.png,828x1171,362x512
+DDLC,painting/n_2.png,1024x1450,362x512
+DDLC,painting/natsuki_face.png,736x414,512x288
+DDLC,painting/natsuki_wallpaper.png,900x506,512x288
+DDLC,painting/s_2.png,1190x1684,362x512
+DDLC,painting/sa.png,1024x1450,362x512
+DDLC,painting/sayori_face.png,736x414,512x288
+DDLC,painting/sayori_wallpaper.png,1920x1080,512x288
+DDLC,painting/y.png,1190x1684,362x512
+DDLC,painting/y_2.png,1190x1684,362x512
+DDLC,painting/yuri_face.png,1920x1080,512x288
+DDLC,painting/yuri_wallpaper.png,1920x1080,512x288
+dokidokicraft,block/classtexture.png,2048x2048,256x256
+dokidokicraft,block/texture_estadarte.png,2048x2048,256x256
+dokidokicraft,block/texture_mesa.png,512x512,256x256
+dokidokicraft,block/texture_palco_estandarte.png,1024x1024,256x256
+dokidokicraft,block/texturequadoesimples2.png,512x512,256x256
+dokidokicraft,block/texturequador.png,512x512,256x256
+dokidokicraft,block/texturequadorv2paper.png,512x512,256x256
+dokidokicraft,item/pngwing.com.png,2267x2267,256x256
+dokidokicraft,painting/quadro.png,1920x1080,512x288
+EvoWaifuCompanions,block/eau_stel.png,512x2048,256x1024
+EvoWaifuCompanions,block/freya_altar.png,1024x1024,256x256
+EvoWaifuCompanions,block/molly_altar.png,512x512,256x256
+EvoWaifuCompanions,block/pierre_bleu.png,262x262,256x256
+EvoWaifuCompanions,block/pierre_vert.png,269x270,256x256
+EvoWaifuCompanions,item/freya_spawn_egg.png,500x500,256x256
+EvoWaifuCompanions,item/kitsune_spawn_egg.png,500x500,256x256
+EvoWaifuCompanions,item/lilith_spawn_egg.png,500x500,256x256
+EvoWaifuCompanions,item/luna_spawn_egg.png,500x500,256x256
+EvoWaifuCompanions,item/molly_spawn_egg.png,500x500,256x256
+EvoWaifuCompanions,item/sakura_spawn_egg.png,500x500,256x256
+FumoFumo,block/cirno_low_u1_v1.png,1024x1024,256x256
+FumoFumo,block/flanfumo_lowdiffusemap.png,1024x1024,256x256
+FumoFumo,block/mokou_low_material_u1_v1_base_color.png,1024x1024,256x256
+FumoFumo,block/reimu_low_material_u1_v1_base_color.png,1024x1024,256x256
+FumoFumo,block/shion_low_material_u1_v1_base_color.png,1024x1024,256x256
+FumoFumo,block/youmu_low_material_u1_v1_base_color.png,1024x1024,256x256
+FumoFumo,block/yuuka_low_u1_v1.png,1024x1024,256x256
+FumoFumo,block/yuyu_low_u1_v1.png,1024x1024,256x256
+miku,item/hatsune_piku.png,600x600,256x256
+My Little Pony Beds 1.3.1,block/black_bed_foot_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/black_bed_head_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/blue_bed_foot_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/blue_bed_head_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/brown_bed_foot_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/brown_bed_head_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/cyan_bed_foot_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/cyan_bed_head_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/light_blue_bed_foot_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/light_blue_bed_head_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/light_gray_bed_foot_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/light_gray_bed_head_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/magenta_bed_foot_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/magenta_bed_head_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/orange_bed_foot_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/orange_bed_head_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/pink_bed_foot_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/pink_bed_head_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/purple_bed_foot_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/purple_bed_head_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/red_bed_foot_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/red_bed_head_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/white_bed_foot_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/white_bed_head_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/yellow_bed_foot_up.png,512x512,256x256
+My Little Pony Beds 1.3.1,block/yellow_bed_head_up.png,512x512,256x256
+[Updated+1.5]DSYPAnimePack+1.19.2,entity/bed/black.png,2048x2048,512x512
+[Updated+1.5]DSYPAnimePack+1.19.2,entity/bed/blue.png,2048x2048,512x512
+[Updated+1.5]DSYPAnimePack+1.19.2,entity/bed/brown.png,2048x2048,512x512
+[Updated+1.5]DSYPAnimePack+1.19.2,entity/bed/cyan.png,2048x2048,512x512
+[Updated+1.5]DSYPAnimePack+1.19.2,entity/bed/gray.png,2048x2048,512x512
+[Updated+1.5]DSYPAnimePack+1.19.2,entity/bed/green.png,2048x2048,512x512
+[Updated+1.5]DSYPAnimePack+1.19.2,entity/bed/light_blue.png,2048x2048,512x512
+[Updated+1.5]DSYPAnimePack+1.19.2,entity/bed/light_gray.png,2048x2048,512x512
+[Updated+1.5]DSYPAnimePack+1.19.2,entity/bed/lime.png,2048x2048,512x512
+[Updated+1.5]DSYPAnimePack+1.19.2,entity/bed/magenta.png,2048x2048,512x512
+[Updated+1.5]DSYPAnimePack+1.19.2,entity/bed/orange.png,2048x2048,512x512
+[Updated+1.5]DSYPAnimePack+1.19.2,entity/bed/pink.png,2048x2048,512x512
+[Updated+1.5]DSYPAnimePack+1.19.2,entity/bed/purple.png,2048x2048,512x512
+[Updated+1.5]DSYPAnimePack+1.19.2,entity/bed/red.png,2048x2048,512x512
+[Updated+1.5]DSYPAnimePack+1.19.2,entity/bed/white.png,2048x2048,512x512
+[Updated+1.5]DSYPAnimePack+1.19.2,entity/bed/yellow.png,2048x2048,512x512
+[Updated+1.5]DSYPAnimePack+1.19.2,gui/container/horse.png,4096x4096,1024x1024
+[Updated+1.5]DSYPAnimePack+1.19.2,gui/container/stonecutter.png,4096x4096,1024x1024
+[Updated+1.5]DSYPAnimePack+1.19.2,item/shotgun.png,1024x1024,256x256
+[Updated+1.5]DSYPAnimePack+1.19.2,painting/courbet.png,800x400,512x256
+[Updated+1.5]DSYPAnimePack+1.19.2,painting/creebet.png,800x400,512x256
+[Updated+1.5]DSYPAnimePack+1.19.2,painting/donkey_kong.png,800x600,512x384
+[Updated+1.5]DSYPAnimePack+1.19.2,painting/fighters.png,800x400,512x256
+[Updated+1.5]DSYPAnimePack+1.19.2,painting/graham.png,400x800,256x512
+[Updated+1.5]DSYPAnimePack+1.19.2,painting/pigscene.png,800x800,512x512
+[Updated+1.5]DSYPAnimePack+1.19.2,painting/pool.png,800x400,512x256
+[Updated+1.5]DSYPAnimePack+1.19.2,painting/sea.png,800x400,512x256
+[Updated+1.5]DSYPAnimePack+1.19.2,painting/skeleton.png,800x600,512x384
+[Updated+1.5]DSYPAnimePack+1.19.2,painting/sunset.png,800x400,512x256
+[Updated+1.5]DSYPAnimePack+1.19.2,painting/wanderer.png,400x800,256x512
+mokels bossfight kinora 1.0,item/nothing.png,1600x1600,256x256
+monstrosteve,painting/monstrosteve_portrait.png,1000x1000,512x512
+OtakoMod [1.20.1],block/df33s2i-c369ae48-9c07-40a2-a8a5-d22873fc45b4.png,320x320,256x256
+OtakoMod [1.20.1],item/df33s2i-c369ae48-9c07-40a2-a8a5-d22873fc45b4.png,320x320,256x256
+placeablemaxwell,block/mars.png,512x512,256x256
+placeablemaxwell,block/maxwell.png,512x512,256x256
+placeablemaxwell,block/poomba.png,512x512,256x256
+placeablemaxwell,block/valenok.png,512x512,256x256
+placeablemaxwell,block/vasilisa.png,512x512,256x256
+placeablemaxwell,block/xmashat.png,512x512,256x256
+rei_plush,block/reiplush.png,500x500,256x256
+rei_plush,item/reiplush.png,500x500,256x256
+stars_good_life,item/hjtl.png,310x310,256x256
+stars_good_life,item/jtl.png,300x300,256x256
+stars_good_life,item/mttl.png,310x310,256x256
+stars_good_life,item/pao_tai_.png,484x449,256x240
+stars_good_life,item/tietl.png,310x310,256x256
+stars_good_life,item/you_zai_ji_jia_.png,508x576,224x256
+stars_good_life,item/zstl.png,310x310,256x256
+tf2buffmod,block/soldier_block.png,1083x1004,256x240
+tf2buffmod,item/soldier_item.png,1083x1004,256x240
+the_freaky_dweller,item/freakynote.png,971x661,256x176
+valentinespepsi,block/screen300.png,512x11776,256x5888
+ychan_herta,block/screenshot_20250220_234309_com_zhiliaoapp_musically_detailactivity_edit_1000958307768814.png,1130x1130,256x256
+ychan_herta,item/hertafood.png,1130x1130,256x256
+ychan_herta,item/screenshot_20250220_234309_com_zhiliaoapp_musically_detailactivity_edit_1000958307768814.png,1130x1130,256x256
