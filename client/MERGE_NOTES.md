@@ -206,8 +206,56 @@ Chisels & Bits, Project Red Illumination and GregTech Molecule Drawings are opti
 
 **Server memory:** use at least **10 GB** (`user_jvm_args.txt`). On 7 GB the server ran out of memory during loading.
 
+## Client memory (Dec 21, 2026)
+Goal: hold the client at **5–7 GB of total RAM** in mid/late-game play.
+
+**What changed in the pack**
+| Change | Why |
+|---|---|
+| New resource pack **Moni x Freak Low-Memory Textures** at the top of the list | Several Freak Craft mods and packs ship 2048–4096 px block, item, painting and bed textures, and one has an 11,776 px animation strip. Minecraft packs these into its texture atlases, so the block atlas and the bed atlas were each 16384×8192. The pack holds downscaled copies of 167 such textures: blocks/items 256 px (animations 256 px per frame), paintings and beds 512 px, vanilla GUI screens 1024 px. The **Freak inventory picture (1024 px) is not changed**. Mod GUIs and mob skins are untouched. |
+| Distant Horizons: worker threads 12 → **4**, LOD radius 256 → **128** chunks | Freak Craft's settings were very heavy. |
+| Vanilla render / simulation distance 16/12 → **12/8** | Distant Horizons draws the far terrain. Fewer real chunks are kept in memory. You can raise these in Video Settings. |
+| `recommendedRam` 10240 → **5120** | Monifactory's 10 GB was far more than the client needs (Freak Craft used 6969). |
+
+Already in the pack and kept: ModernFix (dynamic resources on), FerriteCore, AllTheLeaks, Leaky, GPU Memory Leak Fix, Embeddium, Entity Culling, ImmediatelyFast.
+
+**Texture atlases (from the client log)**
+| Atlas | Before | After |
+|---|---|---|
+| Blocks/items | 16384×8192 (+4 mipmaps) | 8192×4096 |
+| Beds | 16384×8192 (+4 mipmaps) | 4096×2048 |
+| Paintings | 8192×8192 | 8192×4096 |
+
+That is about **1.3 GB less texture memory**. On a dedicated GPU this is mostly VRAM. On integrated graphics (laptops) it comes out of system RAM. The log shows exactly the same texture warnings before and after (3 missing CTM sprites and 52 frame-index warnings, all from existing mods). No new ones.
+
+**Measured (real client on the test server with a mid/late-game base)**
+The base had 4,608 GregTech machines, 40 multiblock controllers, AE2 drives and cables, 1,152 full chests and 150 mobs. The run then explored six far-away points (Lost Cities).
+| Run | Heap limit | Live heap after GC (base / after exploring / back at base) | Highest heap seen | Out of memory |
+|---|---|---|---|---|
+| Old settings | 6 GB | 3,678 / 3,626 / 3,829 MB | 4,844 MB | no |
+| New settings | 6 GB | 3,482 / 3,492 / 3,588 MB | 5,274 MB* | no |
+| New settings + JVM args below | **5 GB** | 3,053 / 3,302 / 3,299 MB | 4,535 MB | no |
+
+\* "Highest heap seen" includes garbage that the collector hasn't cleared yet. With more room, G1 just waits longer before collecting.
+
+With a 5 GB heap, the whole Java process (heap, metaspace, code and GC structures) measured **6.3–6.5 GB**. Graphics-driver memory comes on top of that (typically a few hundred MB on a dedicated GPU). The test machine used software rendering with shaders off, so shader cost and real-GPU driver memory weren't measured. For reference, the dedicated server held the same base in 1.8 GB of live heap.
+
+**Recommended memory settings**
+- Multiplayer (joining your server): **5 GB** (5120 MB). Lands at about 6–7 GB total.
+- Hosting singleplayer/LAN: **6–7 GB**, because the built-in server runs in the same process (estimate: about +1–1.5 GB; not measured).
+- Prism: Instance → Edit → Settings → Java → tick **Memory** and set Minimum and Maximum both to 5120 MB. Setting them equal keeps the heap a fixed size, so usage stays steady.
+- CurseForge: the pack's profile picks up 5120 MB. Under the profile's **Profile Options**, untick "Use system memory settings" to change it.
+- Recommended JVM arguments (Prism: Java arguments; CurseForge: Settings → Minecraft → Additional Arguments). Tested on Java 17:
+  ```
+  -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:G1HeapRegionSize=16M -XX:+UseStringDeduplication
+  ```
+- On join, Distant Horizons prints a chat warning suggesting ZGC/Shenandoah. It's safe to ignore. Those collectors use **more** RAM, so G1 is the right choice for this goal.
+
+**If memory still climbs**
+Lower Distant Horizons' quality (Distant Horizons options → Quality preset). Turn shaders off or lower the shadow distance, which matters most on integrated graphics. Remove the anime/pony bed packs if you don't use them.
+
 ## First launch checklist
-1. Allocate 10–12 GB. The first boot can take **5–10 minutes** while KubeJS and GregTech build recipes. A frozen-looking loading screen is normal.
+1. Allocate **5 GB** (5120 MB; 6–7 GB if you host singleplayer/LAN). See "Client memory" above. The first boot can take **5–10 minutes** while KubeJS and GregTech build recipes. A frozen-looking loading screen is normal.
 2. On the title screen, click **Pack Mode** (bottom-left) if you want Hard or Expert. The game restarts after you switch. Normal is the default.
 3. Create a world and open the quest book. You should see **Monifactory's chapters**.
 4. Run `/kubejs errors` (or check `logs/kubejs/server.log` and `startup.log`). There should be no errors from Monifactory's scripts.

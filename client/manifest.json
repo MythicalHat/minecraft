@@ -7,7 +7,7 @@
         "primary": true
       }
     ],
-    "recommendedRam": 10240
+    "recommendedRam": 5120
   },
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
