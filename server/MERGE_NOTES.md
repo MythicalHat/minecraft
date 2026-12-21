@@ -77,6 +77,7 @@ Sophisticated Backpacks and Core stay on Monifactory's files because Sophisticat
 | Corail Tombstone | Conflicts with Monifactory's Corpse mod: two grave systems fight over death drops. |
 | Inventory Sorter | Duplicates Inventory Tweaks Refoxed. Both sort on middle-click. |
 | Mutant Iceologer | Every player who joins a server gets kicked: the mod sends empty player data at login (`Cannot invoke CompoundTag... because "nbt" is null`). Found in the real client/server join test. |
+| Distant Horizons | Removed on request (Dec 21, 2026) to cut client memory. The vanilla render distance is set to the maximum, 32, instead. |
 | New Cars [Immersive Vehicles] | An add-on for Immersive Vehicles, which neither pack includes, so it never did anything. Its CurseForge download also returns 404, which stops Prism from importing the pack. |
 
 ### From Monifactory (so the look comes from Freak Craft)
@@ -156,7 +157,7 @@ These are mild shortcuts or balance changes that I judged acceptable. Remove any
 
 ## Known risks and incompatibilities
 1. **FancyMenu:** resolved by staying on 3.8.1 (see versions above). If the title screen looks wrong or the Pack Mode button does nothing, send `latest.log`.
-2. **Shaders are on by default** (Solas) and **Distant Horizons** is installed. Combined with GregTech, expect heavy GPU and CPU load. If FPS is poor, toggle shaders off (K by default; see keybinds below) or turn Distant Horizons off in its settings.
+2. **Shaders are on by default** (Solas), and render distance is 32. Combined with GregTech, expect heavy GPU and CPU load. If FPS is poor, toggle shaders off (K by default; see keybinds below) or lower the render distance in Video Settings.
 3. **Keybind clashes from Freak Craft's `options.txt`:** **G** (Curios, Wildfire Gender, Femboy/Laura emotes, Building Gadgets menu), **K** (shader toggle, Laura menu, LegendRelicLib), **C**, **H** and **J** (LegendRelicLib vs JourneyMap). Fix them in Controls (the Controlling mod has a conflict filter).
 4. **Default world type is Lost Cities** (from Monifactory). Freak Craft's structures and mobs still spawn outside the cities.
 5. **Mob density.** Freak Craft adds a lot of mobs. Its Spawn Balance and Spawncap Control configs are kept.
@@ -181,7 +182,6 @@ The pack comes as two zips:
 - Chisels & Bits - For Forge (by AlgorithmX2, OrionOnline, ChiselsAndBits)
 - Cinematic Zoom (by KubePixel)
 - Clapping Cat Meme (by wagenboi)
-- Distant Horizons: A Level of Detail mod (by James_Seibel)
 - Embeddium (by FiniteReality)
 - Enchantment Descriptions (by DarkhaxDev)
 - Enhanced Celestials 2: Shader Support (by Corgi_Taco)
@@ -204,20 +204,24 @@ The pack comes as two zips:
 
 Chisels & Bits, Project Red Illumination and GregTech Molecule Drawings are optional in Monifactory itself. CurseForge installs them disabled, and Monifactory's official server pack leaves them out too.
 
-**Server memory:** use at least **10 GB** (`user_jvm_args.txt`). On 7 GB the server ran out of memory during loading.
+**Server memory:** use at least **12 GB** (`user_jvm_args.txt`, now the default). View distance is 32, the vanilla maximum, so each player loads far more chunks than before. Add about 2 GB per extra player who explores far from the others. To lower it, reduce `view-distance` in `server.properties`.
 
 ## Client memory (Dec 21, 2026)
-Goal: hold the client at **5–7 GB of total RAM** in mid/late-game play.
+Goal: keep the client at **5–7 GB of total RAM** in mid/late-game play, with **render distance 32** (vanilla's maximum) and no Distant Horizons.
 
 **What changed in the pack**
 | Change | Why |
 |---|---|
-| New resource pack **Moni x Freak Low-Memory Textures** at the top of the list | Several Freak Craft mods and packs ship 2048–4096 px block, item, painting and bed textures, and one has an 11,776 px animation strip. Minecraft packs these into its texture atlases, so the block atlas and the bed atlas were each 16384×8192. The pack holds downscaled copies of 166 such textures: blocks/items 256 px (animations 256 px per frame), paintings and beds 512 px, vanilla GUI screens 1024 px. The **Freak inventory picture (1024 px) is not changed**. Mod GUIs and mob skins are untouched. |
-| Distant Horizons: worker threads 12 → **4**, LOD radius 256 → **128** chunks | Freak Craft's settings were very heavy. |
-| Vanilla render / simulation distance 16/12 → **12/8** | Distant Horizons draws the far terrain. Fewer real chunks are kept in memory. You can raise these in Video Settings. |
-| `recommendedRam` 10240 → **5120** | Monifactory's 10 GB was far more than the client needs (Freak Craft used 6969). |
+| New resource pack **Moni x Freak Low-Memory Textures** at the top of the list | Several Freak Craft mods and packs ship 2048–4096 px block, item, painting and bed textures, and one has an 11,776 px animation strip. Minecraft packs these into its texture atlases, so the block atlas and the bed atlas were each 16384×8192. The pack holds downscaled copies of 166 such textures: blocks/items 256 px (animations 256 px per frame), paintings and beds 512 px, vanilla GUI screens 1024 px. The **Freak inventory picture (1024 px) is not changed**. Mod GUIs and mob skins are untouched. `downscaled-textures.csv` in the repo lists them all. |
+| **Distant Horizons removed** | Replaced by plain vanilla render distance. |
+| Render distance **32** (vanilla maximum), simulation distance 8 | Server `view-distance` is 32 too, so the server actually sends 32 chunks. |
+| Added **Saturn** 0.1.3 (client and server) | Memory optimizations and leak fixes (config: `saturn-optimizations.toml`, all on). |
+| Added **MCreator Memory Fix** 1.0.4 (client and server) | Stops 4 of Freak Craft's MCreator mods from creating garbage on every player-data access (Waifucraft, RPG Style More Bosses, Hud Texts, Rei Chikita). Its config `mcreator_mem_fix.json` ships with the pack, so it works from the first launch. |
+| ModernFix: `deduplicate_location` and `nbt_memory_usage` on | Two memory options that were off. `remove_spawn_chunks` stays **off**: it would stop GregTech machines built near spawn from running. |
+| `recommendedRam` 10240 → **5120** | Monifactory's 10 GB was far more than the client needs. |
 
-Already in the pack and kept: ModernFix (dynamic resources on), FerriteCore, AllTheLeaks, Leaky, GPU Memory Leak Fix, Embeddium, Entity Culling, ImmediatelyFast.
+Already in the pack and kept: ModernFix (dynamic resources on), FerriteCore, AllTheLeaks, Leaky, GPU Memory Leak Fix, Embeddium, Entity Culling, ImmediatelyFast, Clumps.
+Looked at and left out: **Memory Leak Fix** (its Forge build is only tagged up to 1.19.4, and ModernFix/AllTheLeaks already cover its fixes) and **Ksyxis** (removes spawn chunks, same problem as above).
 
 **Texture atlases (from the client log)**
 | Atlas | Before | After |
@@ -226,36 +230,35 @@ Already in the pack and kept: ModernFix (dynamic resources on), FerriteCore, All
 | Beds | 16384×8192 (+4 mipmaps) | 4096×2048 |
 | Paintings | 8192×8192 | 8192×4096 |
 
-That is about **1.3 GB less texture memory**. On a dedicated GPU this is mostly VRAM. On integrated graphics (laptops) it comes out of system RAM. The log shows exactly the same texture warnings before and after (3 missing CTM sprites and 52 frame-index warnings, all from existing mods). No new ones.
+That is about **1.3 GB less texture memory**. On a dedicated GPU this is mostly VRAM. On integrated graphics (laptops) it comes out of system RAM. The log shows exactly the same texture warnings before and after. No new ones.
 
 **Measured (real client on the test server with a mid/late-game base)**
-The base had 4,608 GregTech machines, 40 multiblock controllers, AE2 drives and cables, 1,152 full chests and 150 mobs. The run then explored six far-away points (Lost Cities).
-| Run | Heap limit | Live heap after GC (base / after exploring / back at base) | Highest heap seen | Out of memory |
-|---|---|---|---|---|
-| Old settings | 6 GB | 3,678 / 3,626 / 3,829 MB | 4,844 MB | no |
-| New settings | 6 GB | 3,482 / 3,492 / 3,588 MB | 5,274 MB* | no |
-| New settings + JVM args below | **5 GB** | 3,053 / 3,302 / 3,299 MB | 4,535 MB | no |
+The base had 4,608 GregTech machines, 40 multiblock controllers, AE2 drives and cables, 1,152 full chests and 150 mobs.
+| Run | Heap limit | Live heap after GC | Out of memory |
+|---|---|---|---|
+| Original settings (render 16 + Distant Horizons) | 6 GB | 3,626–3,829 MB | no |
+| Texture pack + render 12 + lighter Distant Horizons | 5 GB | 3,053–3,302 MB | no |
+| **Final: render 32, no Distant Horizons, Saturn + MCreator fix** | 6 GB | 3,235 MB (base) / 3,336 MB (~1,260 chunks) / 3,173 MB (~1,600 chunks) | no |
 
-\* "Highest heap seen" includes garbage that the collector hasn't cleared yet. With more room, G1 just waits longer before collecting.
+Chunk data at 32: the test server (2 CPU cores) could only generate about 30 chunks a minute, so the client reached about 1,600 of the 4,225 chunks a full 32-chunk area holds. A heap breakdown at that point showed the loaded chunks take about **130 MB, around 80 KB per chunk**. Most of the heap is EMI's item and recipe index, which doesn't change with render distance. A full 32-chunk area should therefore add about 200 MB more, for an expected **3.4–3.6 GB live heap**. That's an estimate from the measured per-chunk cost, not a full-radius measurement.
 
-With a 5 GB heap, the whole Java process (heap, metaspace, code and GC structures) measured **6.3–6.5 GB**. Graphics-driver memory comes on top of that (typically a few hundred MB on a dedicated GPU). The test machine used software rendering with shaders off, so shader cost and real-GPU driver memory weren't measured. For reference, the dedicated server held the same base in 1.8 GB of live heap.
+With a 5 GB heap the whole Java process measured **6.3–6.5 GB**. Graphics-driver memory comes on top of that, and render distance 32 needs more GPU memory for chunk meshes. On integrated graphics that comes out of system RAM. The test machine used software rendering with shaders off.
 
 **Recommended memory settings**
-- Multiplayer (joining your server): **5 GB** (5120 MB). Lands at about 6–7 GB total.
-- Hosting singleplayer/LAN: **6–7 GB**, because the built-in server runs in the same process (estimate: about +1–1.5 GB; not measured).
+- Multiplayer (joining your server): **5 GB** (5120 MB). Expect about 6.5–7 GB total. If you see stutters at 32 chunks, use 6 GB.
+- Hosting singleplayer/LAN at render distance 32: **7–8 GB**. The built-in server loads the full 32-chunk area with full server data in the same process. This is an estimate; singleplayer wasn't measured.
 - Prism: Instance → Edit → Settings → Java → tick **Memory** and set Minimum and Maximum both to 5120 MB. Setting them equal keeps the heap a fixed size, so usage stays steady.
 - CurseForge: the pack's profile picks up 5120 MB. Under the profile's **Profile Options**, untick "Use system memory settings" to change it.
 - Recommended JVM arguments (Prism: Java arguments; CurseForge: Settings → Minecraft → Additional Arguments). Tested on Java 17:
   ```
   -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:G1HeapRegionSize=16M -XX:+UseStringDeduplication
   ```
-- On join, Distant Horizons prints a chat warning suggesting ZGC/Shenandoah. It's safe to ignore. Those collectors use **more** RAM, so G1 is the right choice for this goal.
 
 **If memory still climbs**
-Lower Distant Horizons' quality (Distant Horizons options → Quality preset). Turn shaders off or lower the shadow distance, which matters most on integrated graphics. Remove the anime/pony bed packs if you don't use them.
+Lower the render distance (24 already halves the chunk count compared to 32). Turn shaders off or lower the shadow distance, which matters most on integrated graphics. Remove the anime/pony bed packs if you don't use them.
 
 ## First launch checklist
-1. Allocate **5 GB** (5120 MB; 6–7 GB if you host singleplayer/LAN). See "Client memory" above. The first boot can take **5–10 minutes** while KubeJS and GregTech build recipes. A frozen-looking loading screen is normal.
+1. Allocate **5 GB** (5120 MB; 7–8 GB if you host singleplayer/LAN at render distance 32). See "Client memory" above. The first boot can take **5–10 minutes** while KubeJS and GregTech build recipes. A frozen-looking loading screen is normal.
 2. On the title screen, click **Pack Mode** (bottom-left) if you want Hard or Expert. The game restarts after you switch. Normal is the default.
 3. Create a world and open the quest book. You should see **Monifactory's chapters**.
 4. Run `/kubejs errors` (or check `logs/kubejs/server.log` and `startup.log`). There should be no errors from Monifactory's scripts.

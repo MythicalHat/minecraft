@@ -9,7 +9,7 @@ case "$1" in
     cd "$D" || exit 1
     [ -p console.in ] || mkfifo console.in
     unset _JAVA_OPTIONS; export PATH=$(ls -d /opt/temurin/jdk-17*/)bin:$PATH
-    (sleep 1000000 > console.in &)            # keeps the fifo open for writing
+    (sleep 1999999 > console.in &)            # keeps the fifo open for writing
     nohup java @user_jvm_args.txt @libraries/net/minecraftforge/forge/1.20.1-47.4.28/unix_args.txt nogui < console.in > console.log 2>&1 &
     for i in $(seq 1 90); do
       grep -qE 'Done \([0-9.]+s\)!' console.log && { echo "server up after $((i*5))s"; exit 0; }
@@ -17,9 +17,10 @@ case "$1" in
       sleep 5
     done; echo "timeout"; exit 1 ;;
   cmd)
-    echo "$3" > "$D/console.in" ;;
+    timeout 10 sh -c 'echo "$1" > "$2"' _ "$3" "$D/console.in" ;;
   stop)
-    echo "stop" > "$D/console.in"
-    for i in $(seq 1 60); do pgrep -f 'unix_args.txt' >/dev/null || { echo stopped; pkill -f 'sleep 1000000'; exit 0; }; sleep 2; done
-    pkill -f unix_args.txt; pkill -f 'sleep 1000000'; echo killed ;;
+    pgrep -f 'unix_args.txt' >/dev/null || { echo "not running"; pkill -f 'sleep 1999999'; exit 0; }
+    timeout 10 sh -c "echo stop > '$D/console.in'"
+    for i in $(seq 1 60); do pgrep -f 'unix_args.txt' >/dev/null || { echo stopped; pkill -f 'sleep 1999999'; exit 0; }; sleep 2; done
+    pkill -f unix_args.txt; pkill -f 'sleep 1999999'; echo killed ;;
 esac
