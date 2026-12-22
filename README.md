@@ -204,7 +204,7 @@ The pack comes as two zips:
 
 Chisels & Bits, Project Red Illumination and GregTech Molecule Drawings are optional in Monifactory itself. CurseForge installs them disabled, and Monifactory's official server pack leaves them out too.
 
-**Server memory:** use at least **12 GB** (`user_jvm_args.txt`, now the default). View distance is 32, the vanilla maximum, so each player loads far more chunks than before. Add about 2 GB per extra player who explores far from the others. To lower it, reduce `view-distance` in `server.properties`.
+**Server memory:** **16 GB** (`user_jvm_args.txt`, the default). View distance is 32, the vanilla maximum. More than about 20 GB brings no benefit and makes garbage-collection pauses longer.
 
 ## Client memory (Dec 21, 2026)
 Goal: keep the client at **5–7 GB of total RAM** in mid/late-game play, with **render distance 32** (vanilla's maximum) and no Distant Horizons.

@@ -2,7 +2,7 @@
 
 **Requirements:**
 - **Java 17.** Get [Temurin 17](https://adoptium.net/temurin/releases/?version=17) if you don't have it.
-- **At least 12 GB of RAM for the server.** View distance is 32 chunks (the vanilla maximum).
+- **16 GB of RAM for the server** (the default in `user_jvm_args.txt`). View distance is 32 chunks (the vanilla maximum).
 - **About 1.2 GB of disk space**, plus your world.
 
 ## Install
@@ -16,7 +16,7 @@
 4. Start it again. The first boot takes a few minutes while KubeJS and GregTech build recipes.
 
 ## Settings
-- **Memory:** edit `user_jvm_args.txt`. The default is `-Xmx12G`. Add about 2G per extra player who explores far from the others. To lower RAM, reduce `view-distance` in `server.properties` (for example 16).
+- **Memory:** edit `user_jvm_args.txt`. The default is `-Xms16G -Xmx16G`. More than about 20G brings no benefit.
 - **World type:** Lost Cities, which is Monifactory's default. It's set in `server.properties` (`level-type=lostcities\:lostcity`). Change it before the first start if you want a normal world.
 - **Pack mode (Normal/Hard/Expert):** the default is Normal. To switch, change it before the first world is created, because changing it later affects existing progress:
   1. Stop the server.

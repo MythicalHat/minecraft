@@ -1,7 +1,7 @@
-# Memory for the server. view-distance is 32 (the vanilla maximum), which loads far more chunks per player.
-# 12G is the recommended minimum; add about 2G per extra player who explores far from the others.
--Xms6G
--Xmx12G
+# Memory for the server. view-distance is 32 (the vanilla maximum).
+# 16G gives plenty of headroom on a 64 GB machine. More than about 20G brings no benefit and makes garbage-collection pauses longer.
+-Xms16G
+-Xmx16G
 -XX:+UseG1GC
 -XX:+ParallelRefProcEnabled
 -XX:MaxGCPauseMillis=200
