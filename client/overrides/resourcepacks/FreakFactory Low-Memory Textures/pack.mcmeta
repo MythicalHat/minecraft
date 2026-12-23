@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "FreakFactory: low-memory copies of oversized textures. Keep at the top."
+  }
+}

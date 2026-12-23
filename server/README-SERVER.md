@@ -1,4 +1,4 @@
-# Monifactory x Freak Craft: dedicated server
+# FreakFactory: dedicated server
 
 **Requirements:**
 - **Java 17.** Get [Temurin 17](https://adoptium.net/temurin/releases/?version=17) if you don't have it.

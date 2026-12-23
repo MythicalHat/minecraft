@@ -1,4 +1,4 @@
-# Monifactory x Freak Craft - server installer (Windows PowerShell)
+# FreakFactory - server installer (Windows PowerShell)
 # Downloads Forge 1.20.1-47.4.28 and every server mod from CurseForge's CDN,
 # checking each file against the exact version that was tested.
 $ErrorActionPreference = "Stop"

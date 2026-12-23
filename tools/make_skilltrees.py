@@ -1,4 +1,4 @@
-"""Generate the Pufferfish's Skills trees for Monifactory x Freak Craft.
+"""Generate the Pufferfish's Skills trees for FreakFactory.
 
 Three categories, all stat-only (vanilla/Forge attributes, no Pufferfish's Attributes needed):
   combat   - melee damage, attack speed

@@ -1,4 +1,4 @@
-# Monifactory x Freak Craft: merge notes
+# FreakFactory (Monifactory x Freak Craft): merge notes
 
 **Sources**
 - **Monifactory Beta 0.14.1:** CurseForge file 10180387.
@@ -8,7 +8,7 @@
 
 **Result:** 401 mods. 220 come from Monifactory and 181 are only in Freak Craft. 38 mods were in both packs; each appears once.
 
-Install it in CurseForge with **Create Custom Profile → Import** and pick `Monifactory-x-Freak-Craft-0.14.1-fc1.0.1.zip`. Give the game **10–12 GB of RAM**.
+Install it in CurseForge with **Create Custom Profile → Import** and pick `FreakFactory-0.14.1-fc1.0.1.zip`. Give the game **10–12 GB of RAM**.
 
 ## What comes from where
 
@@ -212,7 +212,7 @@ Goal: keep the client at **5–7 GB of total RAM** in mid/late-game play, with *
 **What changed in the pack**
 | Change | Why |
 |---|---|
-| New resource pack **Moni x Freak Low-Memory Textures** at the top of the list | Several Freak Craft mods and packs ship 2048–4096 px block, item, painting and bed textures, and one has an 11,776 px animation strip. Minecraft packs these into its texture atlases, so the block atlas and the bed atlas were each 16384×8192. The pack holds downscaled copies of 166 such textures: blocks/items 256 px (animations 256 px per frame), paintings and beds 512 px, vanilla GUI screens 1024 px. The **Freak inventory picture (1024 px) is not changed**. Mod GUIs and mob skins are untouched. `downscaled-textures.csv` in the repo lists them all. |
+| New resource pack **FreakFactory Low-Memory Textures** at the top of the list | Several Freak Craft mods and packs ship 2048–4096 px block, item, painting and bed textures, and one has an 11,776 px animation strip. Minecraft packs these into its texture atlases, so the block atlas and the bed atlas were each 16384×8192. The pack holds downscaled copies of 166 such textures: blocks/items 256 px (animations 256 px per frame), paintings and beds 512 px, vanilla GUI screens 1024 px. The **Freak inventory picture (1024 px) is not changed**. Mod GUIs and mob skins are untouched. `downscaled-textures.csv` in the repo lists them all. |
 | **Distant Horizons removed** | Replaced by plain vanilla render distance. |
 | Render distance **32** (vanilla maximum), simulation distance 8 | Server `view-distance` is 32 too, so the server actually sends 32 chunks. |
 | Added **Saturn** 0.1.3 (client and server) | Memory optimizations and leak fixes (config: `saturn-optimizations.toml`, all on). |
@@ -258,7 +258,7 @@ With a 5 GB heap the whole Java process measured **6.3–6.5 GB**. Graphics-driv
 Lower the render distance (24 already halves the chunk count compared to 32). Turn shaders off or lower the shadow distance, which matters most on integrated graphics. Remove the anime/pony bed packs if you don't use them.
 
 ## Additions: bosses, skills and building (Dec 23, 2026)
-Added on top of Monifactory x Freak Craft to give more to do between GregTech milestones, without touching tech progression.
+Added on top of FreakFactory to give more to do between GregTech milestones, without touching tech progression.
 
 | Mod | Version | Why / what was changed |
 |---|---|---|

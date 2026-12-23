@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Monifactory x Freak Craft - server installer (Linux / macOS)
+# FreakFactory - server installer (Linux / macOS)
 # Downloads Forge 1.20.1-47.4.28 and every server mod from CurseForge's CDN,
 # checking each file against the exact version that was tested.
 set -euo pipefail

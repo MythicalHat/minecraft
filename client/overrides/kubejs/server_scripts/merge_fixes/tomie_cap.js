@@ -1,5 +1,5 @@
 /**
- * Monifactory x Freak Craft merge fix.
+ * FreakFactory merge fix.
  *
  * OtakoMod's Tomie spawns TWO new Tomies every time one dies (TomieinfinitedeathProcedure),
  * with no limit. Mob farms, turrets, lava, the void or a big fight make the count grow

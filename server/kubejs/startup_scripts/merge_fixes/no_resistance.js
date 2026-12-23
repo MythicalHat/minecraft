@@ -1,4 +1,4 @@
-// Monifactory x Freak Craft: players can't get the Resistance effect from any source
+// FreakFactory: players can't get the Resistance effect from any source
 // (potions, beacons, armor/item effects, boss loot, enchanted golden apples).
 // Mobs and bosses keep theirs. To allow Resistance again, delete this file and
 // server_scripts/merge_fixes/no_resistance_backstop.js.

@@ -88,5 +88,5 @@ for path, src in sorted(winner.items()):
 
 (out / "pack.mcmeta").write_text(json.dumps({"pack": {
     "pack_format": 15,
-    "description": "Moni x Freak: low-memory copies of oversized textures. Keep at the top."}}, indent=2))
+    "description": "FreakFactory: low-memory copies of oversized textures. Keep at the top."}}, indent=2))
 print(f"{written} textures downscaled, ~{saved / 2**20:.0f} MB less image data (before mipmaps)")
