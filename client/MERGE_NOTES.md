@@ -257,8 +257,50 @@ With a 5 GB heap the whole Java process measured **6.3–6.5 GB**. Graphics-driv
 **If memory still climbs**
 Lower the render distance (24 already halves the chunk count compared to 32). Turn shaders off or lower the shadow distance, which matters most on integrated graphics. Remove the anime/pony bed packs if you don't use them.
 
+## Additions: bosses, skills and building (Dec 23, 2026)
+Added on top of Monifactory x Freak Craft to give more to do between GregTech milestones, without touching tech progression.
+
+| Mod | Version | Why / what was changed |
+|---|---|---|
+| The Twilight Forest | 4.3.2508 | Early/mid-game boss dimension. **Uncrafting is disabled** (`disableUncrafting = true` in `twilightforest-common.toml`); uncrafting could turn GregTech parts back into raw materials and opens duplication exploits. The table still repairs items. **Ore Magnet:** every ore (2,803 blocks, including 2,740 GregTech ores) is on its ignore list and its recipe is removed; otherwise it pulls GregTech ores out of the ground. |
+| L_Ender's Cataclysm + Lionfish API | 3.31 + 3.0 | Late-game bosses and dungeons. Gear and boss materials only, no ore processing or automation. |
+| Voidscape | 1.5.389 | Void dimension with its own gear tiers. Its ores are its own materials, not GregTech metals. |
+| Pufferfish's Skills | 0.19.2 | Skill trees to help close the gap to modded mobs. See below. **Open with Y** (K was already taken). |
+| Macaw's Roofs, Windows, Doors, Trapdoors, Fences and Walls, Bridges, Lights and Lamps, Furniture, Stairs | latest 1.20.1 | Decoration only. They join Macaw's Paths and Pavings, which was already in the pack. |
+| Handcrafted | 3.0.6 | Decorative furniture. Uses Resourceful Lib, already in the pack. |
+
+**Rules (KubeJS scripts in `kubejs/*/merge_fixes/`):**
+- **Resistance is blocked for players from every source:** potions, beacons, armor or item effects, boss loot. Mobs and bosses keep theirs. `startup_scripts/merge_fixes/no_resistance.js` blocks it, and `server_scripts/merge_fixes/no_resistance_backstop.js` removes it once a second if a player already has it. Delete both files to allow Resistance again.
+- **Enchanted golden apples are disabled:** removed from every loot table and recipe, and they can't be eaten if one turns up anyway. Regular golden apples are unchanged. The script is `server_scripts/merge_fixes/no_gapples.js`.
+
+**Skill trees** (data in `kubejs/data/monifreak/puffish_skills/`, made by `tools/make_skilltrees.py`):
+- **Combat (12 nodes):** melee damage and attack speed.
+- **Defense (13 nodes):** max health, armor, armor toughness, knockback resistance. These are stat bonuses, not the Resistance effect, so they still work.
+- **Mobility (10 nodes):** movement speed, swim speed, block reach.
+- **XP** comes from killing mobs, with farm limits: 15 kills per chunk per 5 minutes.
+- **No mining, fortune, drop or crafting perks**, so GregTech ore output is untouched.
+
+**Tests run (server):**
+- All 15 mods load; the dependency check has nothing new (same 6 known false alarms).
+- KubeJS: 47/47 startup and 162/162 server scripts, **0 errors**. The skill data pack loads ("Data pack `monifreak` loaded successfully").
+- **Bosses:** all 8 Twilight Forest bosses and all 8 Cataclysm bosses summon and stay alive. The Knight Phantom only stays in the Twilight Forest, which is intended.
+- **Voidscape's Corrupted Pawn** removes itself within seconds when summoned with no player nearby (no crash or error). This is probably by design, but **it has not been checked with a player yet**.
+- **Enchanted golden apples:** 0 in 900 chest rolls, including 600 desert temple rolls where about 16 would normally drop. Regular golden apples still drop.
+- **Ore Magnet:** the ignore list holds 2,803 ores.
+- **Structures:** all 10 Twilight Forest structures and 8 of 9 Cataclysm structures were found. Soul Black Smith wasn't within range of the search. The Twilight Forest and Void dimensions generate without errors.
+- **Low-memory textures:** none of the new mods have oversized block, item or painting textures, so the texture pack is unchanged.
+
+**Not tested yet (need a real player):**
+- Resistance actually being refused on a player.
+- The skill screen (Y) and skill rewards.
+- Right-click blocking on an enchanted golden apple.
+- The Corrupted Pawn fight.
+- Client memory with the new mods.
+
+Expect about +0.5–1 GB on the client, so allocate **6 GB** (6144 MB) instead of 5.
+
 ## First launch checklist
-1. Allocate **5 GB** (5120 MB; 7–8 GB if you host singleplayer/LAN at render distance 32). See "Client memory" above. The first boot can take **5–10 minutes** while KubeJS and GregTech build recipes. A frozen-looking loading screen is normal.
+1. Allocate **6 GB** (6144 MB; 8 GB if you host singleplayer/LAN at render distance 32). See "Client memory" above. The first boot can take **5–10 minutes** while KubeJS and GregTech build recipes. A frozen-looking loading screen is normal.
 2. On the title screen, click **Pack Mode** (bottom-left) if you want Hard or Expert. The game restarts after you switch. Normal is the default.
 3. Create a world and open the quest book. You should see **Monifactory's chapters**.
 4. Run `/kubejs errors` (or check `logs/kubejs/server.log` and `startup.log`). There should be no errors from Monifactory's scripts.

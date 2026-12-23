@@ -23,7 +23,10 @@ mods_dir = Path(args[args.index("--mods") + 1])
 rp_dir = Path(args[args.index("--packs") + 1])
 packs = args[args.index("--packs") + 2:]
 
+SKIP_NAMESPACES = ("assets/gtceu/",)  # leave Monifactory/GregTech textures alone
+
 def cap_for(path):
+    if path.startswith(SKIP_NAMESPACES): return None, False
     if re.search(r"/textures/(block|blocks|item|items)/", path): return 256, True
     if "/textures/painting/" in path: return 512, False
     if path.startswith("assets/minecraft/textures/entity/bed/"): return 512, False

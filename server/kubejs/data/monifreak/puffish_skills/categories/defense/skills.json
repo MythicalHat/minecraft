@@ -1,0 +1,68 @@
+{
+  "root": {
+    "x": 0,
+    "y": 0,
+    "definition": "root",
+    "root": true
+  },
+  "b0_1": {
+    "x": 0,
+    "y": -40,
+    "definition": "heart"
+  },
+  "b0_2": {
+    "x": 0,
+    "y": -80,
+    "definition": "heart"
+  },
+  "b0_3": {
+    "x": 0,
+    "y": -120,
+    "definition": "heart"
+  },
+  "b0_4": {
+    "x": 0,
+    "y": -160,
+    "definition": "big"
+  },
+  "b1_1": {
+    "x": 35,
+    "y": 20,
+    "definition": "armor"
+  },
+  "b1_2": {
+    "x": 69,
+    "y": 40,
+    "definition": "armor"
+  },
+  "b1_3": {
+    "x": 104,
+    "y": 60,
+    "definition": "tough"
+  },
+  "b1_4": {
+    "x": 139,
+    "y": 80,
+    "definition": "tough"
+  },
+  "b2_1": {
+    "x": -35,
+    "y": 20,
+    "definition": "kb"
+  },
+  "b2_2": {
+    "x": -69,
+    "y": 40,
+    "definition": "kb"
+  },
+  "b2_3": {
+    "x": -104,
+    "y": 60,
+    "definition": "armor"
+  },
+  "b2_4": {
+    "x": -139,
+    "y": 80,
+    "definition": "tough"
+  }
+}

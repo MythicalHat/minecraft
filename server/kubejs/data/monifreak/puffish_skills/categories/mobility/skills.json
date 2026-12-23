@@ -1,0 +1,53 @@
+{
+  "root": {
+    "x": 0,
+    "y": 0,
+    "definition": "root",
+    "root": true
+  },
+  "b0_1": {
+    "x": 0,
+    "y": -40,
+    "definition": "move"
+  },
+  "b0_2": {
+    "x": 0,
+    "y": -80,
+    "definition": "move"
+  },
+  "b0_3": {
+    "x": 0,
+    "y": -120,
+    "definition": "move"
+  },
+  "b0_4": {
+    "x": 0,
+    "y": -160,
+    "definition": "move"
+  },
+  "b1_1": {
+    "x": 35,
+    "y": 20,
+    "definition": "swim"
+  },
+  "b1_2": {
+    "x": 69,
+    "y": 40,
+    "definition": "swim"
+  },
+  "b1_3": {
+    "x": 104,
+    "y": 60,
+    "definition": "swim"
+  },
+  "b2_1": {
+    "x": -35,
+    "y": 20,
+    "definition": "reach"
+  },
+  "b2_2": {
+    "x": -69,
+    "y": 40,
+    "definition": "reach"
+  }
+}
