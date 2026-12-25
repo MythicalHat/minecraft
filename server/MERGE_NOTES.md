@@ -299,8 +299,38 @@ Added on top of FreakFactory to give more to do between GregTech milestones, wit
 
 Expect about +0.5–1 GB on the client, so allocate **6 GB** (6144 MB) instead of 5.
 
+## Side quests and animations (Dec 25, 2026)
+More adventure content for breaks from GregTech, plus better animations. **No machines, ore processing or automation were added**, so GregTech stays the main game.
+
+| Mod | Version | Notes |
+|---|---|---|
+| The Aether | 1.5.2 | Sky dimension with bronze, silver and gold dungeon bosses. **Portal:** a glowstone frame filled with a water bucket. Its title-screen buttons (menu theme, world preview, quick load, server) are off in `aether-client.toml`, so Freak Craft's title screen stays. |
+| Blue Skies + Structure Gel API | 1.3.31 + 2.16.2 | The Everbright and the Everdawn, with 4 bosses. **Start at the Gatekeeper's house** in the overworld (one was about 600 blocks from spawn in testing): buy a Zeal Lighter and the Blue Journal guide there. |
+| Alex's Caves | 2.0.2 | Six rare cave biomes. **Fix:** its uranium and neodymium-magnet items are taken out of the forge tags GregTech and Almost Unified use (`kubejs/server_scripts/merge_fixes/alexs_caves.js`). Otherwise Toxic Caves uranium would become GregTech uranium and magnet blocks could be ground into GregTech neodymium, both far ahead of their tier. Its sulfur dust still merges with GregTech sulfur (cheap and early anyway). |
+| Better Combat | 1.9.0 | Weapon swing animations, combos and dual wielding. **It changes how melee fights play.** Uses the player animation library and Cloth Config already in the pack. |
+| Not Enough Animations | 1.12.8 | First- and third-person animations: eating, drinking, maps, ladders and so on (client only). |
+| Emotecraft | 2.2.7 (beta, the only 1.20.1 build) | Emotes. **Emote wheel on ;** (B was already taken twice). Installed on the server too, so everyone sees each other's emotes. |
+| Fresh Animations | 1.11.3 (resource pack) | Animated vanilla mobs. Uses EMF/ETF, already in the pack. It sits lowest in the resource pack list, so Freak Craft's mob textures win where both change a mob. |
+
+**Side Quests chapter** (new **Side Quests** group in the quest book, `config/ftbquests/quests/chapters/side_quests.snbt`, made by `tools/make_side_quests.py`):
+- **Structure:** a "Start Here" quest and a skill-tree quest (Y), then one row per mod: Twilight Forest, Aether, Blue Skies, Alex's Caves, Cataclysm, Voidscape. 49 quests in total.
+- **Getting started:** the first quest of each row explains how to get going (portals, where to find things).
+- **Tracking:** quests complete from each mod's **own advancements**, so they track exactly what you've done.
+- **Rewards:** XP levels only, so side content never hands out GregTech materials.
+
+**Tests run (server):**
+- **Scripts:** KubeJS 47/47 startup and 163/163 server scripts, **0 errors**.
+- **Quests:** FTB Quests loaded 16 chapters and 951 quests, including the new chapter. All 41 advancement IDs and the icons were checked against the mod files.
+- **Dimensions:** the Aether, Everbright and Everdawn generate without errors.
+- **Bosses:** Sun Spirit, Summoner, Alchemist, Luxtructosaurus, Magnetron and Tremorzilla summon and stay. The Slider, Valkyrie Queen, Starlit Crusher and Arachnarch remove themselves when summoned outside their dungeons. That looks intended (no error was logged), and they're fought inside their dungeons anyway.
+- **Alex's Caves:** the uranium and neodymium tags hold only GregTech items, and the neodymium block tag lists just `gtceu:neodymium_block`.
+- **Enchanted golden apples:** 0 in 300 more desert temple rolls.
+- **Where things are:** a Gatekeeper house and an Aether bronze dungeon were both found. Alex's Caves biomes are rare by design (900 blocks apart on average); 3 of 6 were within the search radius, and the Cave Biome Map finds the rest.
+
+**Memory:** Blue Skies (84 MB) and Alex's Caves (75 MB) are big. None of the new mods have oversized textures (the low-memory pack is unchanged), but **allocate 7 GB** (7168 MB) on the client now. That's an estimate; it hasn't been measured yet.
+
 ## First launch checklist
-1. Allocate **6 GB** (6144 MB; 8 GB if you host singleplayer/LAN at render distance 32). See "Client memory" above. The first boot can take **5–10 minutes** while KubeJS and GregTech build recipes. A frozen-looking loading screen is normal.
+1. Allocate **7 GB** (7168 MB; 8–9 GB if you host singleplayer/LAN at render distance 32). See "Client memory" above. The first boot can take **5–10 minutes** while KubeJS and GregTech build recipes. A frozen-looking loading screen is normal.
 2. On the title screen, click **Pack Mode** (bottom-left) if you want Hard or Expert. The game restarts after you switch. Normal is the default.
 3. Create a world and open the quest book. You should see **Monifactory's chapters**.
 4. Run `/kubejs errors` (or check `logs/kubejs/server.log` and `startup.log`). There should be no errors from Monifactory's scripts.

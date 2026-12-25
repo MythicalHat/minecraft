@@ -1,0 +1,11 @@
+# FreakFactory: keep Freak Craft's title screen. The Aether's menu-theme, world-preview, quick-load and
+# server buttons are turned off; everything else uses the Aether's defaults (Forge fills in missing values).
+[Gui]
+	enable_aether_menu_button = false
+	enable_world_preview = false
+	enable_world_preview_button = false
+	enable_quick_load_button = false
+
+[Miscellaneous]
+	should_disable_cumulus_button = true
+	enable_server_button = false

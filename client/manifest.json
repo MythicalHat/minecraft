@@ -7,7 +7,7 @@
         "primary": true
       }
     ],
-    "recommendedRam": 6144
+    "recommendedRam": 7168
   },
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
@@ -2098,6 +2098,46 @@
     {
       "projectID": 538214,
       "fileID": 5118729,
+      "required": true
+    },
+    {
+      "projectID": 255308,
+      "fileID": 6134920,
+      "required": true
+    },
+    {
+      "projectID": 312918,
+      "fileID": 5010316,
+      "required": true
+    },
+    {
+      "projectID": 378802,
+      "fileID": 5278429,
+      "required": true
+    },
+    {
+      "projectID": 924854,
+      "fileID": 5848216,
+      "required": true
+    },
+    {
+      "projectID": 639842,
+      "fileID": 7287334,
+      "required": true
+    },
+    {
+      "projectID": 433760,
+      "fileID": 10158108,
+      "required": true
+    },
+    {
+      "projectID": 403422,
+      "fileID": 4632460,
+      "required": true
+    },
+    {
+      "projectID": 453763,
+      "fileID": 10573914,
       "required": true
     }
   ],

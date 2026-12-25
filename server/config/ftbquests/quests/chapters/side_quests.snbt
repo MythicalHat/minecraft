@@ -1,0 +1,1075 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	disable_toast: false
+	filename: "side_quests"
+	group: "5F2E1D0C4B3A2918"
+	icon: "minecraft:compass"
+	id: "9A0847FCC6743B65"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Taking a break from GregTech? Everything in this chapter is optional adventure content."
+				"None of it skips GregTech progression; rewards are XP only."
+				""
+				"Each row is one mod. The first quest in a row tells you how to get started."
+				"Pick whichever looks fun and go explore, alone or with friends."
+				""
+				"&7Rules in this pack: the Resistance effect is disabled for players, and enchanted golden apples are disabled."
+			]
+			icon: "minecraft:compass"
+			id: "1978F4B062392EF4"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "40D351B83A06011B"
+				type: "checkmark"
+			}]
+			title: "&dSide Quests: Start Here"
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1978F4B062392EF4"]
+			description: [
+				"Killing mobs gives skill XP. Press &eY&r to open your skill trees and spend points."
+				""
+				"&cCombat&r: melee damage and attack speed.  &9Defense&r: hearts, armor, toughness.  &aMobility&r: speed, swimming, reach."
+				""
+				"The trees have no mining or crafting perks, so they never speed up GregTech."
+			]
+			icon: "minecraft:experience_bottle"
+			id: "87E1ECDA1DED2443"
+			rewards: [{
+				id: "336CCF073AF7E09C"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "544B026DB715B00E"
+				type: "checkmark"
+			}]
+			title: "&eLevel Up: Skill Trees"
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1978F4B062392EF4"]
+			description: [
+				"A magical forest dimension with a chain of bosses. Each one lifts a curse that blocks the next area."
+				""
+				"&6Getting there:&r dig a 2x2 pool of water, ring it with flowers or saplings, and throw a &bdiamond&r in."
+			]
+			icon: "twilightforest:twilight_portal_miniature_structure"
+			id: "1A3F009864831737"
+			shape: "rsquare"
+			tasks: [{
+				id: "DE8CD2ADB663268B"
+				type: "checkmark"
+			}]
+			title: "&2The Twilight Forest"
+			x: -1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1A3F009864831737"]
+			description: [
+				"Build the portal and step through."
+			]
+			icon: "twilightforest:twilight_portal_miniature_structure"
+			id: "AF3BD26D43942E7C"
+			rewards: [{
+				id: "26A4A0E677DE13F4"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "twilightforest:root"
+				criterion: ""
+				id: "6381890BE96DA33E"
+				type: "advancement"
+			}]
+			title: "Enter the Twilight Forest"
+			x: 0.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["AF3BD26D43942E7C"]
+			description: [
+				"Find the Naga in its stone courtyard. Its scale clears the barrier around the Lich's tower."
+			]
+			icon: "twilightforest:naga_trophy"
+			id: "56F54A1B2A62D7C3"
+			rewards: [{
+				id: "F11A69D7F714A1F0"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				advancement: "twilightforest:progress_naga"
+				criterion: ""
+				id: "4728132F338DC4AF"
+				type: "advancement"
+			}]
+			title: "The Naga"
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["56F54A1B2A62D7C3"]
+			description: [
+				"Climb the Lich Tower. A scepter from the Lich clears the swamp's mosquitoes and the Dark Forest's blindness."
+			]
+			icon: "twilightforest:lich_trophy"
+			id: "EB668622AB97B516"
+			rewards: [{
+				id: "26780BEDB9D91F07"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				advancement: "twilightforest:progress_lich"
+				criterion: ""
+				id: "38708B3D2350BBA2"
+				type: "advancement"
+			}]
+			title: "The Lich"
+			x: 3.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["EB668622AB97B516"]
+			description: [
+				"Deep in the swamp labyrinth. The stroganoff lets you survive the Fire Swamp's heat."
+			]
+			icon: "twilightforest:meef_stroganoff"
+			id: "C9BE6E0AAFE80C68"
+			rewards: [{
+				id: "09AAB9E93F8B436D"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				advancement: "twilightforest:progress_labyrinth"
+				criterion: ""
+				id: "E3085C7A46C0A203"
+				type: "advancement"
+			}]
+			title: "Minoshroom & Meef Stroganoff"
+			x: 5.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["C9BE6E0AAFE80C68"]
+			description: [
+				"The three-headed fire beast in the Fire Swamp."
+			]
+			icon: "twilightforest:hydra_trophy"
+			id: "8DC77B0D1E942120"
+			rewards: [{
+				id: "363307C3B3BD489A"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				advancement: "twilightforest:progress_hydra"
+				criterion: ""
+				id: "6B094273839A70F6"
+				type: "advancement"
+			}]
+			title: "The Hydra"
+			x: 6.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["8DC77B0D1E942120"]
+			description: [
+				"Settle the phantoms in the Dark Forest's knight tomb."
+			]
+			icon: "twilightforest:knight_phantom_trophy"
+			id: "A5B8DB55D54EDCB5"
+			rewards: [{
+				id: "120DB74645F08B9C"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				advancement: "twilightforest:progress_knights"
+				criterion: ""
+				id: "3C105E4CF03EF33E"
+				type: "advancement"
+			}]
+			title: "Knight Phantoms"
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["A5B8DB55D54EDCB5"]
+			description: [
+				"Top of the Dark Tower, after the carminite devices obey you."
+			]
+			icon: "twilightforest:ur_ghast_trophy"
+			id: "6A3FD51B35575D68"
+			rewards: [{
+				id: "95888AF0521410BA"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				advancement: "twilightforest:progress_ur_ghast"
+				criterion: ""
+				id: "429E8455BF513BB5"
+				type: "advancement"
+			}]
+			title: "The Ur-Ghast"
+			x: 9.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6A3FD51B35575D68"]
+			description: [
+				"In the snowy caves. Its fur protects you from the Glacier's cold."
+			]
+			icon: "twilightforest:alpha_yeti_trophy"
+			id: "890EA8C7D7B2A78F"
+			rewards: [{
+				id: "137BDF209C8B60A3"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				advancement: "twilightforest:progress_yeti"
+				criterion: ""
+				id: "83B1AB95864F37AA"
+				type: "advancement"
+			}]
+			title: "The Alpha Yeti"
+			x: 11.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["890EA8C7D7B2A78F"]
+			description: [
+				"At the top of the Aurora Palace."
+			]
+			icon: "twilightforest:snow_queen_trophy"
+			id: "08816F6FA0C6B326"
+			rewards: [{
+				id: "85E32A01466A8F52"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				advancement: "twilightforest:progress_glacier"
+				criterion: ""
+				id: "2B9410C88A559EE8"
+				type: "advancement"
+			}]
+			title: "The Snow Queen"
+			x: 12.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1978F4B062392EF4"]
+			description: [
+				"A sky dimension of floating islands with three dungeons: bronze, silver and gold."
+				""
+				"&6Getting there:&r build a nether-portal-shaped frame out of &eglowstone&r and pour a &bwater bucket&r inside."
+			]
+			icon: "aether:aether_portal_frame"
+			id: "DD14560DBC7058B3"
+			shape: "rsquare"
+			tasks: [{
+				id: "BCF347C0B3284754"
+				type: "checkmark"
+			}]
+			title: "&bThe Aether"
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["DD14560DBC7058B3"]
+			description: [
+				"Build the glowstone portal and step through."
+			]
+			icon: "minecraft:glowstone"
+			id: "F1EFEC9B1610EB28"
+			rewards: [{
+				id: "5B1E069EB6294C53"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "aether:enter_aether"
+				criterion: ""
+				id: "A7217D3BA1C89856"
+				type: "advancement"
+			}]
+			title: "Enter the Aether"
+			x: 0.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["F1EFEC9B1610EB28"]
+			description: [
+				"The Altar enchants and repairs Aether gear."
+			]
+			icon: "aether:altar"
+			id: "A664B3E9DDE12DA7"
+			rewards: [{
+				id: "9405888DB5759D02"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "aether:craft_altar"
+				criterion: ""
+				id: "EEF1006D0C61AAA9"
+				type: "advancement"
+			}]
+			title: "Aether Altar"
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["A664B3E9DDE12DA7"]
+			description: [
+				"Defeat the bronze dungeon's boss."
+			]
+			icon: "aether:bronze_dungeon_key"
+			id: "41DB64B23E7612E4"
+			rewards: [{
+				id: "95DC18EF80BF0EBB"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				advancement: "aether:bronze_dungeon"
+				criterion: ""
+				id: "E53DC0C842436F4E"
+				type: "advancement"
+			}]
+			title: "The Slider"
+			x: 3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["41DB64B23E7612E4"]
+			description: [
+				"Defeat the silver dungeon's boss."
+			]
+			icon: "aether:silver_dungeon_key"
+			id: "0EE36B77F2579B0B"
+			rewards: [{
+				id: "0B908C585821D410"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				advancement: "aether:silver_dungeon"
+				criterion: ""
+				id: "9E9C4AE7271A08AF"
+				type: "advancement"
+			}]
+			title: "The Valkyrie Queen"
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["0EE36B77F2579B0B"]
+			description: [
+				"Defeat the gold dungeon's boss."
+			]
+			icon: "aether:gold_dungeon_key"
+			id: "1056345151952698"
+			rewards: [{
+				id: "7A10DABBDDC7B5BC"
+				type: "xp_levels"
+				xp_levels: 25
+			}]
+			tasks: [{
+				advancement: "aether:gold_dungeon"
+				criterion: ""
+				id: "68EA1E19958C6F5E"
+				type: "advancement"
+			}]
+			title: "The Sun Spirit"
+			x: 6.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1978F4B062392EF4"]
+			description: [
+				"Two whole dimensions, the &bEverbright&r and the &6Everdawn&r, each with its own gear and two bosses."
+				""
+				"&6Getting there:&r find &eThe Gatekeeper's house&r in the overworld. It has a portal built in."
+				"Buy a &eZeal Lighter&r from the Gatekeeper to light it, and grab the &eBlue Journal&r: it's the mod's guide."
+			]
+			icon: "blue_skies:zeal_lighter"
+			id: "984A2B504D0453C9"
+			shape: "rsquare"
+			tasks: [{
+				id: "6DB1D19779649E94"
+				type: "checkmark"
+			}]
+			title: "&9Blue Skies"
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["984A2B504D0453C9"]
+			description: [
+				"Light the portal and enter the Everbright."
+			]
+			icon: "blue_skies:everbright_portal"
+			id: "663651E5534DDB71"
+			rewards: [{
+				id: "E2BF10E3CB7CEF51"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "blue_skies:everbright/enter"
+				criterion: ""
+				id: "54FD34D4A5A75A70"
+				type: "advancement"
+			}]
+			title: "Into the Everbright"
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["663651E5534DDB71"]
+			description: [
+				"Boss of the Everbright's blinding dungeon."
+			]
+			icon: "blue_skies:ethereal_arc"
+			id: "0ACACDF948E4A903"
+			rewards: [{
+				id: "C56EE2B978AF7B22"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				advancement: "blue_skies:everbright/kill_summoner"
+				criterion: ""
+				id: "A4D58137D247A0AD"
+				type: "advancement"
+			}]
+			title: "The Summoner"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0ACACDF948E4A903"]
+			description: [
+				"Boss of the nature dungeon."
+			]
+			icon: "blue_skies:nature_arc"
+			id: "25B29B7F3FF2D6D7"
+			rewards: [{
+				id: "7C66A209B1B5F6FA"
+				type: "xp_levels"
+				xp_levels: 15
+			}]
+			tasks: [{
+				advancement: "blue_skies:everbright/kill_starlit_crusher"
+				criterion: ""
+				id: "AA800352AE75A4DF"
+				type: "advancement"
+			}]
+			title: "The Starlit Crusher"
+			x: 3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["25B29B7F3FF2D6D7"]
+			description: [
+				"Find an Everdawn portal and enter it."
+			]
+			icon: "blue_skies:everdawn_portal"
+			id: "40BA0AE10BA084AC"
+			rewards: [{
+				id: "E29BFA268BDF2E8D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "blue_skies:everdawn/enter"
+				criterion: ""
+				id: "A3F22AFF9A6DCCE1"
+				type: "advancement"
+			}]
+			title: "Into the Everdawn"
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["40BA0AE10BA084AC"]
+			description: [
+				"Boss of the Everdawn's blinding dungeon."
+			]
+			icon: "blue_skies:dusk_arc"
+			id: "FD75511D54AF9E7B"
+			rewards: [{
+				id: "3A5A7AF8572288EC"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				advancement: "blue_skies:everdawn/kill_alchemist"
+				criterion: ""
+				id: "B7D6DFEE8611682A"
+				type: "advancement"
+			}]
+			title: "The Alchemist"
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["FD75511D54AF9E7B"]
+			description: [
+				"Boss of the poison dungeon."
+			]
+			icon: "blue_skies:poison_arc"
+			id: "34289E2B06C58490"
+			rewards: [{
+				id: "FB348E91F22090C8"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				advancement: "blue_skies:everdawn/kill_arachnarch"
+				criterion: ""
+				id: "518295F9BE022EC5"
+				type: "advancement"
+			}]
+			title: "The Arachnarch"
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1978F4B062392EF4"]
+			description: [
+				"Huge, rare cave biomes deep underground, each with its own creatures and gear: magnetic caves, dinosaurs,"
+				"a toxic wasteland, an ocean trench, a haunted hollow and a candy cave."
+				""
+				"&6Getting there:&r find a &eCave Tablet&r in an underground cabin, translate it at a &eSpelunkery Table&r,"
+				"then craft a &eCave Biome Map&r to point you to that biome."
+			]
+			icon: "alexscaves:cave_map"
+			id: "71FB88D6B380262C"
+			shape: "rsquare"
+			tasks: [{
+				id: "E8D9779D8AF34BEC"
+				type: "checkmark"
+			}]
+			title: "&dAlex's Caves"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["71FB88D6B380262C"]
+			description: [
+				"Loot one from an underground cabin."
+			]
+			icon: "alexscaves:cave_tablet"
+			id: "AAE7409C0E188426"
+			rewards: [{
+				id: "1ECEF3F579860222"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "alexscaves:alexscaves/cave_tablet"
+				criterion: ""
+				id: "F961B5F5DFDAD429"
+				type: "advancement"
+			}]
+			title: "Cave Tablet"
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["AAE7409C0E188426"]
+			description: [
+				"Craft a map to a cave biome."
+			]
+			icon: "alexscaves:cave_map"
+			id: "60D068B32DB40D4C"
+			rewards: [{
+				id: "5AB97D0E8E9D3063"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "alexscaves:alexscaves/cave_map"
+				criterion: ""
+				id: "647FE7D2688C6F0B"
+				type: "advancement"
+			}]
+			title: "Cave Biome Map"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["60D068B32DB40D4C"]
+			description: [
+				"Enter the Magnetic Caves."
+			]
+			icon: "alexscaves:scarlet_neodymium_ingot"
+			id: "770C1D73AF32DF61"
+			rewards: [{
+				id: "FD5A88316F7143AA"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				advancement: "alexscaves:alexscaves/discover_magnetic_caves"
+				criterion: ""
+				id: "D05226B0840E3EE0"
+				type: "advancement"
+			}]
+			title: "Magnetic Caves"
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["770C1D73AF32DF61"]
+			description: [
+				"Dinosaurs live here."
+			]
+			icon: "alexscaves:dinosaur_chop"
+			id: "996F08E4B7A1B53C"
+			rewards: [{
+				id: "F9F8BA4C46A8DA76"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				advancement: "alexscaves:alexscaves/discover_primordial_caves"
+				criterion: ""
+				id: "35D005BE07E97118"
+				type: "advancement"
+			}]
+			title: "Primordial Caves"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["996F08E4B7A1B53C"]
+			description: [
+				"Bring protection: it's radioactive."
+			]
+			icon: "alexscaves:radrock"
+			id: "01EDC03A9B5FB50B"
+			rewards: [{
+				id: "E6E202E913231498"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				advancement: "alexscaves:alexscaves/discover_toxic_caves"
+				criterion: ""
+				id: "EAC8B11A4D79438C"
+				type: "advancement"
+			}]
+			title: "Toxic Caves"
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["01EDC03A9B5FB50B"]
+			description: [
+				"A deep-sea trench under the ocean."
+			]
+			icon: "alexscaves:abyssmarine"
+			id: "F9273AC3D41F17C9"
+			rewards: [{
+				id: "0BDFA9C2F95174A1"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				advancement: "alexscaves:alexscaves/discover_abyssal_chasm"
+				criterion: ""
+				id: "5434E025CF26B8FE"
+				type: "advancement"
+			}]
+			title: "Abyssal Chasm"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["F9273AC3D41F17C9"]
+			description: [
+				"Dark, and something is watching."
+			]
+			icon: "alexscaves:guanostone"
+			id: "CCDFFB4BAB35B485"
+			rewards: [{
+				id: "12D1A3489418485E"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				advancement: "alexscaves:alexscaves/discover_forlorn_hollows"
+				criterion: ""
+				id: "D05887C313BBB9C7"
+				type: "advancement"
+			}]
+			title: "Forlorn Hollows"
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["CCDFFB4BAB35B485"]
+			description: [
+				"Everything here is made of sweets."
+			]
+			icon: "alexscaves:candy_cane"
+			id: "F0095E17EC3417AA"
+			rewards: [{
+				id: "91074FE2F59A1AA6"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				advancement: "alexscaves:alexscaves/discover_candy_cavity"
+				criterion: ""
+				id: "527E7426CD554874"
+				type: "advancement"
+			}]
+			title: "Candy Cavity"
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["F0095E17EC3417AA"]
+			description: [
+				"The primordial caves' giant boss."
+			]
+			icon: "alexscaves:tectonic_shard"
+			id: "84DD284FB0BE5AEB"
+			rewards: [{
+				id: "CC02656375D5CDDC"
+				type: "xp_levels"
+				xp_levels: 25
+			}]
+			tasks: [{
+				advancement: "alexscaves:alexscaves/defeat_luxtructosaurus"
+				criterion: ""
+				id: "A227C6FF52165EBB"
+				type: "advancement"
+			}]
+			title: "The Luxtructosaurus"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1978F4B062392EF4"]
+			description: [
+				"Late-game bosses in big dungeons. Bring your best gear and don't fight near your factory."
+				""
+				"&6Where they are:&r Burning Arena (Nether), Soul Forge, Ruined Citadel (End), Ancient Factory, Sunken City (ocean),"
+				"Cursed Pyramid (desert), Acropolis and Frosted Prison."
+			]
+			icon: "cataclysm:the_incinerator"
+			id: "311563510E738DB3"
+			shape: "rsquare"
+			tasks: [{
+				id: "BEDE81D9FFD72C6C"
+				type: "checkmark"
+			}]
+			title: "&cL_Ender's Cataclysm"
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["311563510E738DB3"]
+			description: [
+				"Burning Arena, in the Nether."
+			]
+			icon: "cataclysm:bulwark_of_the_flame"
+			id: "733148B73A2BABA9"
+			rewards: [{
+				id: "82E99E1B792855A8"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				advancement: "cataclysm:kill_ignis"
+				criterion: ""
+				id: "A8C5CA2E9A355F3C"
+				type: "advancement"
+			}]
+			title: "Ignis"
+			x: 0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["733148B73A2BABA9"]
+			description: [
+				"The Soul Forge."
+			]
+			icon: "cataclysm:infernal_forge"
+			id: "9C10C14F30974B15"
+			rewards: [{
+				id: "8FCC37F22BC77C4B"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				advancement: "cataclysm:kill_monstrosity"
+				criterion: ""
+				id: "E57C4E4DD8641AAD"
+				type: "advancement"
+			}]
+			title: "Netherite Monstrosity"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["9C10C14F30974B15"]
+			description: [
+				"Wake it in the Ancient Factory."
+			]
+			icon: "cataclysm:witherite_ingot"
+			id: "0E193950EF1A121E"
+			rewards: [{
+				id: "669E9025E1579B6B"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				advancement: "cataclysm:kill_harbinger"
+				criterion: ""
+				id: "5399DF019F2E97A1"
+				type: "advancement"
+			}]
+			title: "The Harbinger"
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0E193950EF1A121E"]
+			description: [
+				"Dig up the suspicious sand in the Cursed Pyramid to wake it."
+			]
+			icon: "cataclysm:remnant_skull"
+			id: "A2D97908D1133A57"
+			rewards: [{
+				id: "688AB61FF57411DB"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				advancement: "cataclysm:kill_remnant"
+				criterion: ""
+				id: "D830BFAE92494C05"
+				type: "advancement"
+			}]
+			title: "Ancient Remnant"
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["A2D97908D1133A57"]
+			description: [
+				"Sunken City, under the ocean."
+			]
+			icon: "cataclysm:tidal_claws"
+			id: "74636F5E0E4639B7"
+			rewards: [{
+				id: "399CE7968ED67EFE"
+				type: "xp_levels"
+				xp_levels: 25
+			}]
+			tasks: [{
+				advancement: "cataclysm:kill_leviathan"
+				criterion: ""
+				id: "F027004CB2278E94"
+				type: "advancement"
+			}]
+			title: "The Leviathan"
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["74636F5E0E4639B7"]
+			description: [
+				"The Frosted Prison."
+			]
+			icon: "cataclysm:cursed_tombstone"
+			id: "5875F8A9F1EAA8BA"
+			rewards: [{
+				id: "64EDB4C3E1D5A850"
+				type: "xp_levels"
+				xp_levels: 25
+			}]
+			tasks: [{
+				advancement: "cataclysm:kill_maledictus"
+				criterion: ""
+				id: "F88BF1467BDD9F15"
+				type: "advancement"
+			}]
+			title: "Maledictus"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5875F8A9F1EAA8BA"]
+			description: [
+				"The storm empress, at the Acropolis."
+			]
+			icon: "cataclysm:essence_of_the_storm"
+			id: "BF5063F17CC0B22A"
+			rewards: [{
+				id: "2C7CA23994967EC6"
+				type: "xp_levels"
+				xp_levels: 25
+			}]
+			tasks: [{
+				advancement: "cataclysm:kill_scylla"
+				criterion: ""
+				id: "0274718DD2CE4DC1"
+				type: "advancement"
+			}]
+			title: "Scylla"
+			x: 9.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["BF5063F17CC0B22A"]
+			description: [
+				"Ruined Citadel, in the End."
+			]
+			icon: "cataclysm:gauntlet_of_guard"
+			id: "E4403C29D4A9FF55"
+			rewards: [{
+				id: "EAC308331015F800"
+				type: "xp_levels"
+				xp_levels: 25
+			}]
+			tasks: [{
+				advancement: "cataclysm:kill_ender_guardian"
+				criterion: ""
+				id: "8EFA7B20540D26E7"
+				type: "advancement"
+			}]
+			title: "The Ender Guardian"
+			x: 11.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1978F4B062392EF4"]
+			description: [
+				"A creepy void dimension with its own gear tiers. Watch your sanity."
+				""
+				"&6Getting there:&r the Void can pull you in on its own. Later you can open a portal from"
+				"&eVoidic Crystal Blocks&r and a &eCharred Bone&r."
+			]
+			icon: "voidscape:voidic_crystal"
+			id: "1A855EFC23CCAA4F"
+			shape: "rsquare"
+			tasks: [{
+				id: "DA7F14B2E986C24C"
+				type: "checkmark"
+			}]
+			title: "&5Voidscape"
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1A855EFC23CCAA4F"]
+			description: [
+				"Get pulled into the Void."
+			]
+			icon: "voidscape:voidic_crystal"
+			id: "23B224917BB2CD0E"
+			rewards: [{
+				id: "F9B5D49868396723"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				advancement: "voidscape:root"
+				criterion: ""
+				id: "9126A5048B5B3429"
+				type: "advancement"
+			}]
+			title: "Sucked into the Void"
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["23B224917BB2CD0E"]
+			description: [
+				"Voidic armor protects you from the Void's effects."
+			]
+			icon: "voidscape:voidic_crystal_chest"
+			id: "7A07D8CDFD5026A6"
+			rewards: [{
+				id: "F7F78CC26A691542"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				advancement: "voidscape:armor"
+				criterion: ""
+				id: "32345A73CDABB5F1"
+				type: "advancement"
+			}]
+			title: "Voidic Protection"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7A07D8CDFD5026A6"]
+			description: [
+				"Build your own portal to the Void."
+			]
+			icon: "voidscape:voidic_crystal_block"
+			id: "4A69FE3ECC219D79"
+			rewards: [{
+				id: "F1BE959C54F63F04"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				advancement: "voidscape:portal"
+				criterion: ""
+				id: "EFA0F7F71967297B"
+				type: "advancement"
+			}]
+			title: "Dark Arts"
+			x: 3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4A69FE3ECC219D79"]
+			description: [
+				"Survive the psychosis and defeat the Corrupted Pawn."
+			]
+			icon: "voidscape:tendril"
+			id: "D8601956A31B78AF"
+			rewards: [{
+				id: "4A982DAA58A2B20B"
+				type: "xp_levels"
+				xp_levels: 25
+			}]
+			tasks: [{
+				advancement: "voidscape:psychosis"
+				criterion: ""
+				id: "E0A28C2C8DA488D3"
+				type: "advancement"
+			}]
+			title: "The Corrupted Pawn"
+			x: 5.0d
+			y: 4.0d
+		}
+	]
+	title: "&dSide Quests"
+}

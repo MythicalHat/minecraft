@@ -2,5 +2,6 @@
 	chapter_groups: [
 		{ id: "18F0ED1F9A002C08", title: "&9Main Progression&9" }
 		{ id: "0D5BFFD0A5E49312", title: "&9Guides \\& Help&9" }
+		{ id: "5F2E1D0C4B3A2918", title: "&dSide Quests&d" }
 	]
 }
