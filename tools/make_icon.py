@@ -1,5 +1,6 @@
-"""Draw the FreakFactory pack icon (original artwork), Freak-forward:
-a big glossy pink heart pierced by a sword, with a small GregTech-style gear badge in the corner.
+"""Draw the FreakFactory pack icon (original artwork), cheeky version:
+a devil-horned pink heart with a devil tail and a lipstick kiss, pierced by a sword,
+with a small GregTech-style gear badge in the corner. Suggestive, nothing explicit.
 Usage: python3 make_icon.py <out.png> [size]"""
 import math, sys
 import cairocffi as cairo
@@ -9,6 +10,7 @@ surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, S, S)
 c = cairo.Context(surf)
 c.scale(S / 512, S / 512)
 INK = (0.16, 0.05, 0.20)
+HX, HY, HS = 256, 262, 150
 
 def rrect(x, y, w, h, r):
     c.new_sub_path()
@@ -66,8 +68,40 @@ def sword(front):
 
 sword(front=False)
 
+# --- naughty extras: devil horns, devil tail, lipstick kiss ---
+def horn(bx, by, side, k=0.75):
+    c.save(); c.translate(bx, by); c.scale(k, k); c.translate(-bx, -by)
+    c.move_to(bx - 26 * side, by + 10)
+    c.curve_to(bx - 20 * side, by - 40, bx + 10 * side, by - 70, bx + 38 * side, by - 92)
+    c.curve_to(bx + 22 * side, by - 52, bx + 24 * side, by - 22, bx + 28 * side, by + 8)
+    c.close_path()
+    g_ = cairo.LinearGradient(bx, by + 10, bx + 30 * side, by - 90)
+    g_.add_color_stop_rgb(0, 0.55, 0.02, 0.18); g_.add_color_stop_rgb(1, 0.95, 0.15, 0.30)
+    c.set_source(g_); c.fill_preserve(); c.set_source_rgb(*INK); c.set_line_width(7 / k); c.stroke()
+    c.restore()
+
+def tail():
+    c.move_to(HX + 8, HY + 0.93 * HS)
+    c.curve_to(HX + 60, HY + 190, HX + 210, HY + 120, HX + 182, HY + 20)
+    c.set_source_rgb(*INK); c.set_line_width(20); c.stroke_preserve()
+    c.set_source_rgb(0.85, 0.08, 0.28); c.set_line_width(10); c.stroke()
+    c.save(); c.translate(HX + 180, HY + 12); c.rotate(-0.1)
+    c.move_to(0, -34); c.curve_to(26, -14, 24, 10, 0, 6); c.curve_to(-24, 10, -26, -14, 0, -34); c.close_path()
+    c.set_source_rgb(0.85, 0.08, 0.28); c.fill_preserve(); c.set_source_rgb(*INK); c.set_line_width(6); c.stroke()
+    c.restore()
+
+def kiss(x, y, s, ang):
+    c.save(); c.translate(x, y); c.rotate(ang); c.scale(s / 50.0, s / 50.0)
+    c.move_to(-50, 0); c.curve_to(-35, -22, -18, -26, 0, -12); c.curve_to(18, -26, 35, -22, 50, 0)
+    c.curve_to(25, -4, -25, -4, -50, 0); c.close_path()
+    c.move_to(-50, 4); c.curve_to(-25, 6, 25, 6, 50, 4); c.curve_to(32, 32, -32, 32, -50, 4); c.close_path()
+    c.set_source_rgba(0.62, 0.0, 0.16, 0.92); c.fill()
+    c.move_to(-30, 14); c.curve_to(-10, 20, 10, 20, 30, 14); c.set_source_rgba(1, 0.7, 0.8, 0.5); c.set_line_width(3); c.stroke()
+    c.restore()
+
+tail()
+
 # --- big heart ---
-HX, HY, HS = 256, 262, 150
 c.save(); c.translate(6, 10); heart_path(HX, HY, HS); c.set_source_rgba(0.20, 0.02, 0.25, 0.35); c.fill(); c.restore()
 heart_path(HX, HY, HS); c.set_source_rgba(1, 1, 1, 0.9); c.set_line_width(20); c.stroke()
 heart_path(HX, HY, HS)
@@ -81,6 +115,8 @@ c.arc(0, 0, 34, 0, 2 * math.pi); c.restore()
 c.set_source_rgba(1, 1, 1, 0.75); c.fill()
 c.arc(HX - 30, HY - 98, 9, 0, 2 * math.pi); c.set_source_rgba(1, 1, 1, 0.8); c.fill()
 
+horn(HX - 78, HY - 86, -1); horn(HX + 78, HY - 86, 1)
+kiss(HX + 40, HY + 36, 64, -0.25)
 sword(front=True)
 
 # --- gear badge (Monifactory / GregTech nod), bottom-right ---
