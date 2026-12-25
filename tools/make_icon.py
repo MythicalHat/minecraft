@@ -81,22 +81,35 @@ def horn(bx, by, side, k=0.75):
     c.restore()
 
 def tail():
-    c.move_to(HX + 8, HY + 0.93 * HS)
-    c.curve_to(HX + 60, HY + 190, HX + 210, HY + 120, HX + 182, HY + 20)
+    # curls from the heart's tip out to the bottom-right, spade pointing up
+    c.move_to(HX + 4, HY + 0.93 * HS)
+    c.curve_to(HX + 70, HY + 230, HX + 210, HY + 200, HX + 186, HY + 78)
     c.set_source_rgb(*INK); c.set_line_width(20); c.stroke_preserve()
     c.set_source_rgb(0.85, 0.08, 0.28); c.set_line_width(10); c.stroke()
-    c.save(); c.translate(HX + 180, HY + 12); c.rotate(-0.1)
-    c.move_to(0, -34); c.curve_to(26, -14, 24, 10, 0, 6); c.curve_to(-24, 10, -26, -14, 0, -34); c.close_path()
+    c.save(); c.translate(HX + 186, HY + 66); c.rotate(0.15)
+    c.move_to(0, -36); c.curve_to(28, -14, 26, 12, 0, 6); c.curve_to(-26, 12, -28, -14, 0, -36); c.close_path()
     c.set_source_rgb(0.85, 0.08, 0.28); c.fill_preserve(); c.set_source_rgb(*INK); c.set_line_width(6); c.stroke()
     c.restore()
 
 def kiss(x, y, s, ang):
+    # lipstick kiss print: upper lip with a cupid's bow, fuller lower lip, a thin gap between them
     c.save(); c.translate(x, y); c.rotate(ang); c.scale(s / 50.0, s / 50.0)
-    c.move_to(-50, 0); c.curve_to(-35, -22, -18, -26, 0, -12); c.curve_to(18, -26, 35, -22, 50, 0)
-    c.curve_to(25, -4, -25, -4, -50, 0); c.close_path()
-    c.move_to(-50, 4); c.curve_to(-25, 6, 25, 6, 50, 4); c.curve_to(32, 32, -32, 32, -50, 4); c.close_path()
-    c.set_source_rgba(0.62, 0.0, 0.16, 0.92); c.fill()
-    c.move_to(-30, 14); c.curve_to(-10, 20, 10, 20, 30, 14); c.set_source_rgba(1, 0.7, 0.8, 0.5); c.set_line_width(3); c.stroke()
+    red = (0.80, 0.02, 0.18)
+    c.move_to(-50, 2)
+    c.curve_to(-38, -12, -26, -24, -13, -22); c.curve_to(-6, -21, -3, -15, 0, -13)
+    c.curve_to(3, -15, 6, -21, 13, -22); c.curve_to(26, -24, 38, -12, 50, 2)
+    c.curve_to(30, -1, 12, -3, 0, 0); c.curve_to(-12, -3, -30, -1, -50, 2); c.close_path()
+    c.set_source_rgb(*red); c.fill()
+    c.move_to(-50, 6); c.curve_to(-30, 4, -12, 2, 0, 4); c.curve_to(12, 2, 30, 4, 50, 6)
+    c.curve_to(38, 26, 18, 34, 0, 34); c.curve_to(-18, 34, -38, 26, -50, 6); c.close_path()
+    c.set_source_rgb(*red); c.fill()
+    # lip creases
+    c.set_source_rgba(0.45, 0.0, 0.10, 0.6); c.set_line_width(2.2)
+    for xx, y0, y1 in ((-26, 10, 24), (-12, 8, 28), (2, 8, 30), (16, 8, 28), (30, 10, 23), (-20, -14, -4), (20, -14, -4)):
+        c.move_to(xx, y0); c.line_to(xx + 2, y1); c.stroke()
+    # gloss
+    c.save(); c.translate(-14, 20); c.scale(1, 0.35); c.arc(0, 0, 12, 0, 2 * math.pi); c.restore()
+    c.set_source_rgba(1, 1, 1, 0.55); c.fill()
     c.restore()
 
 tail()
@@ -116,11 +129,11 @@ c.set_source_rgba(1, 1, 1, 0.75); c.fill()
 c.arc(HX - 30, HY - 98, 9, 0, 2 * math.pi); c.set_source_rgba(1, 1, 1, 0.8); c.fill()
 
 horn(HX - 78, HY - 86, -1); horn(HX + 78, HY - 86, 1)
-kiss(HX + 40, HY + 36, 64, -0.25)
+kiss(HX + 22, HY + 26, 58, -0.22)
 sword(front=True)
 
-# --- gear badge (Monifactory / GregTech nod), bottom-right ---
-GX, GY, GR, GRI, T = 410, 410, 66, 52, 9
+# --- gear badge (Monifactory / GregTech nod), top-left ---
+GX, GY, GR, GRI, T = 96, 96, 54, 42, 9
 c.arc(GX, GY, GR + 12, 0, 2 * math.pi); c.set_source_rgba(0.20, 0.03, 0.26, 0.55); c.fill()
 c.new_path()
 for i in range(T * 2):
@@ -130,16 +143,16 @@ for i in range(T * 2):
         x, y = GX + rr * math.cos(a), GY + rr * math.sin(a)
         (c.move_to if (i == 0 and k == 0) else c.line_to)(x, y)
 c.close_path()
-c.new_sub_path(); c.arc_negative(GX, GY, 22, 2 * math.pi, 0)
+c.new_sub_path(); c.arc_negative(GX, GY, 18, 2 * math.pi, 0)
 c.set_fill_rule(cairo.FILL_RULE_EVEN_ODD)
 gg = cairo.LinearGradient(GX - 60, GY - 60, GX + 60, GY + 60)
 gg.add_color_stop_rgb(0, 0.92, 0.93, 0.97); gg.add_color_stop_rgb(1, 0.50, 0.52, 0.62)
 c.set_source(gg); c.fill_preserve(); c.set_source_rgb(*INK); c.set_line_width(6); c.stroke()
 c.set_fill_rule(cairo.FILL_RULE_WINDING)
-c.arc(GX, GY, 22, 0, 2 * math.pi); c.set_source_rgb(1.0, 0.40, 0.75); c.fill()
+c.arc(GX, GY, 18, 0, 2 * math.pi); c.set_source_rgb(1.0, 0.40, 0.75); c.fill()
 
 # --- sparkles ---
-sparkle(96, 104, 24); sparkle(418, 92, 30); sparkle(128, 420, 14, 0.85); sparkle(60, 260, 10, 0.8)
+sparkle(418, 92, 30); sparkle(150, 430, 14, 0.85); sparkle(60, 270, 11, 0.8); sparkle(462, 420, 12, 0.85)
 
 surf.write_to_png(out)
 print("wrote", out)
